@@ -21,10 +21,6 @@
             margin: auto;
         }
 
-        header {
-            margin-bottom: 35px;
-        }
-
         h1 {
             color: #89b4fa;
             font-size: 32px;
@@ -38,6 +34,7 @@
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 18px;
+            margin-top: 30px;
         }
 
         .tool {
@@ -53,15 +50,18 @@
         }
 
         .tool h2 {
-            color: #cdd6f4;
             font-size: 19px;
-            margin: 0 0 12px;
+            margin-top: 0;
+        }
+
+        .tool p {
+            color: #a6adc8;
+            font-size: 14px;
         }
 
         .tool a {
             color: #89b4fa;
             text-decoration: none;
-            font-size: 14px;
         }
 
         .tool a:hover {
@@ -70,7 +70,6 @@
 
         #status {
             color: #a6adc8;
-            margin: 20px 0;
             font-size: 14px;
         }
 
@@ -86,10 +85,6 @@
         footer a {
             color: #89b4fa;
             text-decoration: none;
-        }
-
-        footer a:hover {
-            text-decoration: underline;
         }
 
         @media (max-width: 600px) {
@@ -121,75 +116,52 @@
     </footer>
 
     <script>
-        const username = "IdkIndex";
-        const repository = "ai.webtools";
-        const branch = "main";
-
-        const apiURL =
-            `https://api.github.com/repos/${username}/${repository}/contents/tools?ref=${branch}`;
-
         async function loadTools() {
             const gallery = document.getElementById("gallery");
             const status = document.getElementById("status");
 
             try {
-                const response = await fetch(apiURL);
+                const response = await fetch(
+                    "./tools.json?t=" + Date.now()
+                );
 
                 if (!response.ok) {
-                    throw new Error(
-                        `GitHub API error: ${response.status} ${response.statusText}`
-                    );
+                    throw new Error("Could not load tools.json: HTTP " + response.status);
                 }
 
-                const files = await response.json();
-
-                const htmlFiles = files.filter(file =>
-                    file.type === "file" &&
-                    file.name.toLowerCase().endsWith(".html")
-                );
+                const tools = await response.json();
 
                 gallery.innerHTML = "";
 
-                if (htmlFiles.length === 0) {
-                    status.textContent = "No tools found yet.";
+                if (!Array.isArray(tools) || tools.length === 0) {
+                    status.textContent = "No tools available yet.";
                     return;
                 }
 
-                htmlFiles.sort((a, b) =>
-                    a.name.localeCompare(b.name)
-                );
-
-                htmlFiles.forEach(file => {
-                    const name = file.name
-                        .replace(/\.html$/i, "")
-                        .replace(/[-_]/g, " ")
-                        .replace(/\b\w/g, c => c.toUpperCase());
-
+                tools.forEach(tool => {
                     const card = document.createElement("article");
                     card.className = "tool";
 
                     const title = document.createElement("h2");
-                    title.textContent = name;
+                    title.textContent = tool.name;
+
+                    const description = document.createElement("p");
+                    description.textContent = tool.description || "";
 
                     const link = document.createElement("a");
-                    link.href =
-                        `./tools/${encodeURIComponent(file.name)}`;
+                    link.href = "./tools/" + encodeURIComponent(tool.file);
                     link.textContent = "Open tool ↗";
 
-                    card.appendChild(title);
-                    card.appendChild(link);
-
+                    card.append(title, description, link);
                     gallery.appendChild(card);
                 });
 
-                status.textContent =
-                    `${htmlFiles.length} tool(s) available.`;
+                status.textContent = tools.length + " tool(s) available.";
 
             } catch (error) {
                 status.textContent = "Failed to load tools.";
                 gallery.textContent = error.message;
-
-                console.error("Gallery error:", error);
+                console.error(error);
             }
         }
 
