@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini AI Tools</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #1e1e2e;
+            color: white;
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h1 {
+            color: #89b4fa;
+        }
+
+        #gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 30px;
+        }
+
+        .tool {
+            background: #313244;
+            padding: 20px;
+            border-radius: 12px;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .tool:hover {
+            background: #45475a;
+            transform: translateY(-3px);
+        }
+
+        .tool h2 {
+            font-size: 20px;
+            margin-top: 0;
+        }
+
+        .tool a {
+            color: #89b4fa;
+            text-decoration: none;
+        }
+
+        .tool a:hover {
+            text-decoration: underline;
+        }
+
+        .description {
+            color: #bac2de;
+            font-size: 14px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 16px;
+            border-top: 1px solid #45475a;
+            color: #bac2de;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        footer a {
+            color: #89b4fa;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🤖 Mini AI Tools</h1>
+
+    <p>A collection of small, useful AI-powered experiments.</p>
+
+    <div id="gallery">
+        Loading tools...
+    </div>
+
+    <footer>
+        <p>
+            This project is entirely free to use in any way.
+            <a href="https://unlicense.org/" target="_blank" rel="noopener noreferrer">https://unlicense.org/</a>
+        </p>
+    </footer>
+
+    <script>
+        const username = "YOUR_USERNAME";
+        const repository = "mini-ai-tools";
+
+        async function loadTools() {
+            const gallery = document.getElementById("gallery");
+
+            try {
+                const response = await fetch(
+                    `https://api.github.com/repos/${username}/${repository}/contents/tools`
+                );
+
+                if (!response.ok) {
+                    throw new Error("Could not load tools");
+                }
+
+                const files = await response.json();
+
+                gallery.innerHTML = "";
+
+                const htmlFiles = files.filter(file =>
+                    file.type === "file" &&
+                    file.name.toLowerCase().endsWith(".html")
+                );
+
+                if (htmlFiles.length === 0) {
+                    gallery.textContent = "No tools available yet.";
+                    return;
+                }
+
+                htmlFiles.forEach(file => {
+                    const name = file.name
+                        .replace(/\.html$/i, "")
+                        .replace(/[-_]/g, " ")
+                        .replace(/\b\w/g, c => c.toUpperCase());
+
+                    const card = document.createElement("div");
+                    card.className = "tool";
+
+                    const title = document.createElement("h2");
+                    title.textContent = name;
+
+                    const link = document.createElement("a");
+                    link.href = `tools/${encodeURIComponent(file.name)}`;
+                    link.textContent = "Open tool ↗";
+
+                    card.appendChild(title);
+                    card.appendChild(link);
+
+                    gallery.appendChild(card);
+                });
+
+            } catch (error) {
+                gallery.textContent = "Failed to load tools.";
+                console.error(error);
+            }
+        }
+
+        loadTools();
+    </script>
+
+</body>
+</html>
