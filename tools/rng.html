@@ -307,10 +307,42 @@
       background-color: #f8fafc;
 
     }
+
+    .repo-link {
+      position: fixed;
+      top: 18px;
+      left: 20px;
+      color: #007bff;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 1000;
+    }
+
+    .repo-link:hover {
+      color: #0056b3;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 520px) {
+      .repo-link {
+        top: 12px;
+        left: 12px;
+        font-size: 12px;
+      }
+
+      body {
+        padding-top: 54px;
+      }
+    }
+
   </style>
 </head>
 
 <body>
+
+  <a class="repo-link" href="../index.html">IdkIndex/ai.webtools</a>
 
   <div class="card">
     <h2>32-Bit RNG</h2>
