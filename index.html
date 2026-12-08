@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mini AI Tools</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         * {
@@ -13,21 +15,22 @@
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #1e1e2e;
-            color: #cdd6f4;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f4f6f9;
+            color: #333;
             padding: 40px;
             max-width: 1100px;
             margin: auto;
         }
 
         h1 {
-            color: #89b4fa;
+            color: #222;
             font-size: 32px;
+            font-weight: 700;
         }
 
         header p {
-            color: #a6adc8;
+            color: #4b5563;
         }
 
         #gallery {
@@ -38,53 +41,63 @@
         }
 
         .tool {
-            background: #313244;
+            background: #ffffff;
             padding: 22px;
-            border-radius: 12px;
+            border-radius: 0px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
             transition: 0.2s;
         }
 
         .tool:hover {
-            background: #45475a;
+            background: #f8fafc;
             transform: translateY(-4px);
         }
 
         .tool h2 {
             font-size: 19px;
             margin-top: 0;
+            color: #222;
+            font-weight: 700;
         }
 
         .tool p {
-            color: #a6adc8;
+            color: #4b5563;
             font-size: 14px;
         }
 
         .tool a {
-            color: #89b4fa;
+            color: #007bff;
             text-decoration: none;
+            font-weight: 600;
         }
 
         .tool a:hover {
             text-decoration: underline;
+            color: #0056b3;
         }
 
         #status {
-            color: #a6adc8;
+            color: #4b5563;
             font-size: 14px;
         }
 
         footer {
             margin-top: 50px;
             padding-top: 18px;
-            border-top: 1px solid #45475a;
-            color: #a6adc8;
+            border-top: 1px solid #e2e8f0;
+            color: #4b5563;
             font-size: 13px;
             text-align: center;
         }
 
         footer a {
-            color: #89b4fa;
+            color: #007bff;
             text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #0056b3;
+            text-decoration: underline;
         }
 
         @media (max-width: 600px) {
