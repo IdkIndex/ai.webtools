@@ -362,7 +362,7 @@
     <div class="btn-row">
       <button class="btn-generate" onclick="roll()">Generate</button>
 
-			<button class="btn-copy" id="copy-btn" onclick="copyNumber()" title="Copy to clipboard">
+			<button class="btn-copy" id="copy-btn" onclick="copyNumber()" title="Copy to clipboard" aria-label="Copy number to clipboard">
 				<svg id="copy-icon" viewBox="0 0 24 24">
 					<rect x="9" y="9" width="13" height="13"></rect>
 					<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
@@ -370,7 +370,7 @@
 			</button>
     </div>
 
-    <div id="result">--</div>
+    <div id="result" aria-live="polite">--</div>
 
     <details>
       <summary>More Options</summary>
@@ -425,8 +425,8 @@
     }
 
     function roll() {
-      let x = parseInt(document.getElementById('min').value);
-      let y = parseInt(document.getElementById('max').value);
+      let x = parseInt(document.getElementById('min').value, 10);
+      let y = parseInt(document.getElementById('max').value, 10);
 
       if (isNaN(x) || isNaN(y)) {
         document.getElementById('result').innerText = "Empty";
@@ -438,7 +438,21 @@
         return;
       }
 
-      let num = Math.floor(Math.random() * (y - x + 1)) + x;
+      // Cryptographically secure random integer in [x, y] using rejection sampling.
+      const range = y - x + 1;
+      let num;
+      if (range <= 0) {
+        document.getElementById('result').innerText = "Invalid range";
+        return;
+      }
+      const maxUint32 = 0xFFFFFFFF;
+      const limit = Math.floor((maxUint32 + 1) / range) * range - 1;
+      do {
+        const buf = new Uint32Array(1);
+        crypto.getRandomValues(buf);
+        num = buf[0];
+      } while (num > limit);
+      num = x + (num % range);
 
       document.getElementById('result').innerText = num;
 
@@ -548,7 +562,8 @@
       let csvContent = "data:text/csv;charset=utf-8,Result,Min Range,Max Range\n";
 
       globalHistoryLog.forEach(function(row) {
-        csvContent += row.number + "," + row.min + "," + row.max + "\n";
+        const quote = v => '"' + String(v).replace(/"/g, '""') + '"';
+        csvContent += [quote(row.number), quote(row.min), quote(row.max)].join(",") + "\n";
       });
 
       const encodedUri = encodeURI(csvContent);
