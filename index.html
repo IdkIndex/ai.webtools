@@ -1,105 +1,136 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mini AI Tools</title>
+  <title>Mini AI Tools</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #1e1e2e;
-            color: #cdd6f4;
-            padding: 40px;
-            max-width: 1100px;
-            margin: auto;
-        }
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-        h1 {
-            color: #89b4fa;
-            font-size: 32px;
-        }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+      min-height: 100vh;
+      padding: 40px 16px;
+    }
 
-        header p {
-            color: #a6adc8;
-        }
+    .repo-link {
+      position: fixed;
+      top: 18px;
+      left: 20px;
+      color: #007bff;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 1000;
+    }
+    .repo-link:hover { color: #0056b3; text-decoration: underline; }
 
-        #gallery {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 18px;
-            margin-top: 30px;
-        }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
 
-        .tool {
-            background: #313244;
-            padding: 22px;
-            border-radius: 12px;
-            transition: 0.2s;
-        }
+    header {
+      margin-bottom: 28px;
+    }
 
-        .tool:hover {
-            background: #45475a;
-            transform: translateY(-4px);
-        }
+    h1 {
+      color: #222;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
 
-        .tool h2 {
-            font-size: 19px;
-            margin-top: 0;
-        }
+    header p {
+      color: #64748b;
+      font-size: 15px;
+    }
 
-        .tool p {
-            color: #a6adc8;
-            font-size: 14px;
-        }
+    #status {
+      color: #64748b;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
 
-        .tool a {
-            color: #89b4fa;
-            text-decoration: none;
-        }
+    #gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
 
-        .tool a:hover {
-            text-decoration: underline;
-        }
+    .tool {
+      background: #ffffff;
+      padding: 22px;
+      border-radius: 0px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
 
-        #status {
-            color: #a6adc8;
-            font-size: 14px;
-        }
+    .tool:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    }
 
-        footer {
-            margin-top: 50px;
-            padding-top: 18px;
-            border-top: 1px solid #45475a;
-            color: #a6adc8;
-            font-size: 13px;
-            text-align: center;
-        }
+    .tool h2 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #222;
+    }
 
-        footer a {
-            color: #89b4fa;
-            text-decoration: none;
-        }
+    .tool p {
+      color: #64748b;
+      font-size: 14px;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
 
-        @media (max-width: 600px) {
-            body {
-                padding: 20px;
-            }
-        }
-    </style>
+    .tool a {
+      color: #007bff;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .tool a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid #e2e8f0;
+      color: #64748b;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    footer a { color: #007bff; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      body { padding-top: 54px; padding-left: 12px; padding-right: 12px; }
+      .repo-link { top: 12px; left: 12px; font-size: 12px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
 </head>
 
 <body>
 
+  <a class="repo-link" href="https://github.com/Kilo-Org/kilocode" target="_blank" rel="noopener noreferrer">IdkIndex/ai.webtools</a>
+
+  <div class="container">
     <header>
-        <h1>🤖 Mini AI Tools</h1>
-        <p>A collection of small, useful AI-powered experiments.</p>
+      <h1>Mini AI Tools</h1>
+      <p>A collection of small, useful tools.</p>
     </header>
 
     <p id="status">Loading tools...</p>
@@ -107,66 +138,57 @@
     <main id="gallery"></main>
 
     <footer>
-        <p>
-            This project is entirely free to use in any way.
-            <a href="https://unlicense.org/"
-               target="_blank"
-               rel="noopener noreferrer">https://unlicense.org/</a>
-        </p>
+      <p>
+        This project is entirely free to use in any way.
+        <a href="https://unlicense.org/" target="_blank" rel="noopener noreferrer">https://unlicense.org/</a>
+      </p>
     </footer>
+  </div>
 
-    <script>
-        async function loadTools() {
-            const gallery = document.getElementById("gallery");
-            const status = document.getElementById("status");
+  <script>
+    async function loadTools() {
+      const gallery = document.getElementById("gallery");
+      const status = document.getElementById("status");
 
-            try {
-                const response = await fetch(
-                    "./tools.json?t=" + Date.now()
-                );
+      try {
+        const response = await fetch("./tools.json?t=" + Date.now());
+        if (!response.ok) throw new Error("Could not load tools.json: HTTP " + response.status);
+        const tools = await response.json();
+        gallery.innerHTML = "";
 
-                if (!response.ok) {
-                    throw new Error("Could not load tools.json: HTTP " + response.status);
-                }
-
-                const tools = await response.json();
-
-                gallery.innerHTML = "";
-
-                if (!Array.isArray(tools) || tools.length === 0) {
-                    status.textContent = "No tools available yet.";
-                    return;
-                }
-
-                tools.forEach(tool => {
-                    const card = document.createElement("article");
-                    card.className = "tool";
-
-                    const title = document.createElement("h2");
-                    title.textContent = tool.name;
-
-                    const description = document.createElement("p");
-                    description.textContent = tool.description || "";
-
-                    const link = document.createElement("a");
-                    link.href = "./tools/" + encodeURIComponent(tool.file);
-                    link.textContent = "Open tool ↗";
-
-                    card.append(title, description, link);
-                    gallery.appendChild(card);
-                });
-
-                status.textContent = tools.length + " tool(s) available.";
-
-            } catch (error) {
-                status.textContent = "Failed to load tools.";
-                gallery.textContent = error.message;
-                console.error(error);
-            }
+        if (!Array.isArray(tools) || tools.length === 0) {
+          status.textContent = "No tools available yet.";
+          return;
         }
 
-        loadTools();
-    </script>
+        tools.forEach(tool => {
+          const card = document.createElement("article");
+          card.className = "tool";
+
+          const title = document.createElement("h2");
+          title.textContent = tool.name;
+
+          const description = document.createElement("p");
+          description.textContent = tool.description || "";
+
+          const link = document.createElement("a");
+          link.href = "./tools/" + encodeURIComponent(tool.file);
+          link.textContent = "Open tool →";
+
+          card.append(title, description, link);
+          gallery.appendChild(card);
+        });
+
+        status.textContent = tools.length + " tool(s) available.";
+      } catch (error) {
+        status.textContent = "Failed to load tools.";
+        gallery.textContent = error.message;
+        console.error(error);
+      }
+    }
+
+    loadTools();
+  </script>
 
 </body>
 </html>
