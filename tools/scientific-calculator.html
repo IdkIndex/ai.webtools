@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 24px;
+      border-radius: 0px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      width: 100%;
+      max-width: 460px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      color: #222;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .mode-btn {
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #e2e8f0;
+      color: #4a5568;
+      border: none;
+      border-radius: 0px;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+    }
+
+    .mode-btn:hover { background: #cbd5e1; }
+
+    .display {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 14px;
+      margin-bottom: 14px;
+      min-height: 92px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: flex-end;
+      word-break: break-all;
+    }
+
+    .expr {
+      font-size: 15px;
+      color: #64748b;
+      min-height: 20px;
+    }
+
+    .result {
+      font-size: 36px;
+      font-weight: 700;
+      color: #111;
+      margin-top: 4px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    button.key {
+      padding: 14px 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid #e2e8f0;
+      background: #ffffff;
+      color: #334155;
+      border-radius: 0px;
+      cursor: pointer;
+      transition: background 0.15s;
+      user-select: none;
+    }
+
+    button.key:hover { background: #f1f5f9; }
+    button.key:active { background: #e2e8f0; }
+
+    button.key.op { background: #eef2ff; color: #3730a3; }
+    button.key.fn { background: #f0fdf4; color: #166534; font-size: 13px; }
+    button.key.act { background: #fef2f2; color: #991b1b; }
+    button.key.eq { background: #007bff; color: #fff; border-color: #007bff; }
+    button.key.eq:hover { background: #0056b3; }
+
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .actions button {
+      flex: 1;
+      padding: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      color: #475569;
+      border-radius: 0px;
+      cursor: pointer;
+    }
+
+    .actions button:hover { background: #e2e8f0; }
+
+    .history-section {
+      border-top: 1px solid #e5e7eb;
+      padding-top: 12px;
+    }
+
+    .history-section h3 {
+      margin: 0 0 8px 0;
+      font-size: 14px;
+      font-weight: 600;
+      color: #4b5563;
+    }
+
+    .history-table-container {
+      height: 140px;
+      overflow-y: auto;
+    }
+
+    table#history {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      color: #555;
+      table-layout: fixed;
+    }
+
+    table#history th {
+      position: sticky;
+      top: 0;
+      background: #f1f5f9;
+      color: #475569;
+      font-weight: 600;
+      padding: 6px 4px;
+      text-align: center;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    table#history td {
+      padding: 5px 4px;
+      text-align: center;
+      border-bottom: 1px solid #f0f0f0;
+      overflow-wrap: anywhere;
+    }
+
+    .repo-link {
+      position: fixed;
+      top: 18px;
+      left: 20px;
+      color: #007bff;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 1000;
+    }
+    .repo-link:hover { color: #0056b3; text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      body { padding-top: 54px; padding-left: 12px; padding-right: 12px; }
+      .repo-link { top: 12px; left: 12px; font-size: 12px; }
+      .result { font-size: 28px; }
+      button.key { padding: 11px 0; font-size: 14px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="repo-link" href="../index.html">IdkIndex/ai.webtools</a>
+
+  <div class="card">
+    <div class="topbar">
+      <h2>Scientific Calculator</h2>
+      <button class="mode-btn" id="modeBtn" onclick="toggleMode()">DEG</button>
+    </div>
+
+    <div class="display">
+      <div class="expr" id="expr"></div>
+      <div class="result" id="result">0</div>
+    </div>
+
+    <div class="grid">
+      <button class="key fn" onclick="fn('sin')">sin</button>
+      <button class="key fn" onclick="fn('cos')">cos</button>
+      <button class="key fn" onclick="fn('tan')">tan</button>
+      <button class="key fn" onclick="fn('log')">log</button>
+      <button class="key fn" onclick="fn('ln')">ln</button>
+
+      <button class="key fn" onclick="fn('asin')">asin</button>
+      <button class="key fn" onclick="fn('acos')">acos</button>
+      <button class="key fn" onclick="fn('atan')">atan</button>
+      <button class="key fn" onclick="fn('sqrt')">√</button>
+      <button class="key fn" onclick="insert('^2')">x²</button>
+
+      <button class="key" onclick="insert('(')">(</button>
+      <button class="key" onclick="insert(')')">)</button>
+      <button class="key act" onclick="clearAll()">C</button>
+      <button class="key act" onclick="del()">DEL</button>
+      <button class="key fn" onclick="insert('pi')">π</button>
+
+      <button class="key" onclick="insert('7')">7</button>
+      <button class="key" onclick="insert('8')">8</button>
+      <button class="key" onclick="insert('9')">9</button>
+      <button class="key op" onclick="insert('/')">÷</button>
+      <button class="key fn" onclick="insert('^')">x^y</button>
+
+      <button class="key" onclick="insert('4')">4</button>
+      <button class="key" onclick="insert('5')">5</button>
+      <button class="key" onclick="insert('6')">6</button>
+      <button class="key op" onclick="insert('*')">×</button>
+      <button class="key fn" onclick="fn('abs')">|x|</button>
+
+      <button class="key" onclick="insert('1')">1</button>
+      <button class="key" onclick="insert('2')">2</button>
+      <button class="key" onclick="insert('3')">3</button>
+      <button class="key op" onclick="insert('-')">−</button>
+      <button class="key fn" onclick="fn('fact')">n!</button>
+
+      <button class="key" onclick="insert('0')">0</button>
+      <button class="key" onclick="insert('.')">.</button>
+      <button class="key eq" onclick="evaluate()">=</button>
+      <button class="key op" onclick="insert('+')">+</button>
+      <button class="key fn" onclick="insert('e')">e</button>
+    </div>
+
+    <div class="actions">
+      <button onclick="copyResult()">Copy result</button>
+      <button onclick="clearHistory()">Clear history</button>
+    </div>
+
+    <div class="history-section">
+      <h3>History</h3>
+      <div class="history-table-container">
+        <table id="history">
+          <thead><tr><th>#</th><th>Expression</th><th>Result</th></tr></thead>
+          <tbody id="history-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let expr = '';
+    let mode = 'DEG'; // DEG or RAD
+    let historyLog = [];
+
+    const exprEl = document.getElementById('expr');
+    const resultEl = document.getElementById('result');
+    const modeBtn = document.getElementById('modeBtn');
+
+    function insert(tok) { expr += tok; render(); }
+    function fn(name) { expr += name + '('; render(); }
+    function clearAll() { expr = ''; resultEl.textContent = '0'; render(); }
+    function del() { expr = expr.slice(0, -1); render(); }
+    function toggleMode() {
+      mode = mode === 'DEG' ? 'RAD' : 'DEG';
+      modeBtn.textContent = mode;
+    }
+    function render() { exprEl.textContent = expr; }
+
+    function toRad(x) { return mode === 'DEG' ? x * Math.PI / 180 : x; }
+
+    function factorial(n) {
+      if (!Number.isInteger(n) || n < 0) throw new Error('Domain');
+      if (n > 170) return Infinity;
+      let r = 1;
+      for (let i = 2; i <= n; i++) r *= i;
+      return r;
+    }
+
+    // Tokenizer
+    function tokenize(s) {
+      const toks = [];
+      let i = 0;
+      while (i < s.length) {
+        const c = s[i];
+        if (/\s/.test(c)) { i++; continue; }
+        if (/[0-9.]/.test(c)) {
+          let j = i;
+          while (j < s.length && /[0-9.]/.test(s[j])) j++;
+          toks.push({ type: 'num', val: parseFloat(s.slice(i, j)) });
+          i = j; continue;
+        }
+        if (/[a-zA-Z]/.test(c)) {
+          let j = i;
+          while (j < s.length && /[a-zA-Z]/.test(s[j])) j++;
+          const name = s.slice(i, j).toLowerCase();
+          if (name === 'pi') toks.push({ type: 'num', val: Math.PI });
+          else if (name === 'e') toks.push({ type: 'num', val: Math.E });
+          else toks.push({ type: 'fn', name });
+          i = j; continue;
+        }
+        if ('+-*/^%()'.includes(c)) {
+          toks.push({ type: 'op', val: c });
+          i++; continue;
+        }
+        throw new Error('Invalid char');
+      }
+      return toks;
+    }
+
+    // Shunting-yard
+    function toRPN(toks) {
+      const out = [];
+      const ops = [];
+      const prec = { '+': 1, '-': 1, '*': 2, '/': 2, '%': 2, '^': 3 };
+      const rightAssoc = { '^': true };
+      for (const t of toks) {
+        if (t.type === 'num') { out.push(t); continue; }
+        if (t.type === 'fn') { ops.push(t); continue; }
+        if (t.type === 'op') {
+          if (t.val === '(') { ops.push(t); continue; }
+          if (t.val === ')') {
+            while (ops.length && !(ops[ops.length - 1].type === 'op' && ops[ops.length - 1].val === '(')) {
+              out.push(ops.pop());
+            }
+            if (!ops.length) throw new Error('Mismatched parens');
+            ops.pop(); // '('
+            if (ops.length && ops[ops.length - 1].type === 'fn') out.push(ops.pop());
+            continue;
+          }
+          while (ops.length) {
+            const top = ops[ops.length - 1];
+            if (top.type === 'fn') { out.push(ops.pop()); continue; }
+            if (top.type === 'op' && top.val !== '(' &&
+                (prec[top.val] > prec[t.val] || (prec[top.val] === prec[t.val] && !rightAssoc[t.val]))) {
+              out.push(ops.pop()); continue;
+            }
+            break;
+          }
+          ops.push(t);
+        }
+      }
+      while (ops.length) {
+        const top = ops.pop();
+        if (top.type === 'op' && (top.val === '(' || top.val === ')')) throw new Error('Mismatched parens');
+        out.push(top);
+      }
+      return out;
+    }
+
+    function evalRPN(rpn) {
+      const st = [];
+      for (const t of rpn) {
+        if (t.type === 'num') { st.push(t.val); continue; }
+        if (t.type === 'fn') {
+          const a = st.pop();
+          if (a === undefined) throw new Error('Syntax');
+          let r;
+          switch (t.name) {
+            case 'sin': r = Math.sin(toRad(a)); break;
+            case 'cos': r = Math.cos(toRad(a)); break;
+            case 'tan': r = Math.tan(toRad(a)); break;
+            case 'asin': r = mode === 'DEG' ? Math.asin(a) * 180 / Math.PI : Math.asin(a); break;
+            case 'acos': r = mode === 'DEG' ? Math.acos(a) * 180 / Math.PI : Math.acos(a); break;
+            case 'atan': r = mode === 'DEG' ? Math.atan(a) * 180 / Math.PI : Math.atan(a); break;
+            case 'log': if (a <= 0) throw new Error('Domain'); r = Math.log10(a); break;
+            case 'ln': if (a <= 0) throw new Error('Domain'); r = Math.log(a); break;
+            case 'sqrt': if (a < 0) throw new Error('Domain'); r = Math.sqrt(a); break;
+            case 'abs': r = Math.abs(a); break;
+            case 'fact': r = factorial(a); break;
+            default: throw new Error('Unknown fn');
+          }
+          if (!isFinite(r)) throw new Error('Domain');
+          st.push(r); continue;
+        }
+        if (t.type === 'op') {
+          if (t.val === 'u-') { // unary not used; handle below
+            const a = st.pop(); st.push(-a); continue;
+          }
+          if (t.val === '%') { const a = st.pop(); st.push(a / 100); continue; }
+          const b = st.pop();
+          const a = st.pop();
+          if (a === undefined || b === undefined) throw new Error('Syntax');
+          let r;
+          switch (t.val) {
+            case '+': r = a + b; break;
+            case '-': r = a - b; break;
+            case '*': r = a * b; break;
+            case '/': if (b === 0) throw new Error('DivByZero'); r = a / b; break;
+            case '^': r = Math.pow(a, b); break;
+          }
+          if (!isFinite(r)) throw new Error('Domain');
+          st.push(r);
+        }
+      }
+      if (st.length !== 1) throw new Error('Syntax');
+      return st[0];
+    }
+
+    function evaluate() {
+      if (!expr.trim()) return;
+      try {
+        // handle unary minus: insert 0 before leading - or after (
+        let s = expr.replace(/\(\-/g, '(0-').replace(/^\-/g, '0-');
+        const toks = tokenize(s);
+        // implicit multiplication: number followed by fn or '(' ; fn followed by '(' already
+        const rpn = toRPN(toks);
+        const val = evalRPN(rpn);
+        const formatted = Number.isInteger(val) ? val : parseFloat(val.toPrecision(12));
+        resultEl.textContent = formatted;
+        historyLog.unshift({ expr, result: formatted });
+        const tbody = document.getElementById('history-body');
+        const row = tbody.insertRow(0);
+        row.innerHTML = `<td>${historyLog.length}</td><td>${expr}</td><td>${formatted}</td>`;
+        Array.from(tbody.rows).forEach((r, i) => { r.cells[0].innerText = i + 1; });
+      } catch (e) {
+        resultEl.textContent = 'Error';
+      }
+    }
+
+    function copyResult() {
+      const v = resultEl.textContent;
+      if (v === 'Error' || v === '0' && expr === '') return;
+      navigator.clipboard.writeText(v).catch(() => {});
+    }
+
+    function clearHistory() {
+      historyLog = [];
+      document.getElementById('history-body').innerHTML = '';
+    }
+
+    // Keyboard support
+    document.addEventListener('keydown', (e) => {
+      const k = e.key;
+      if (/[0-9]/.test(k)) { insert(k); e.preventDefault(); }
+      else if (k === '.') { insert('.'); e.preventDefault(); }
+      else if (k === '+') { insert('+'); e.preventDefault(); }
+      else if (k === '-') { insert('-'); e.preventDefault(); }
+      else if (k === '*') { insert('*'); e.preventDefault(); }
+      else if (k === '/') { insert('/'); e.preventDefault(); }
+      else if (k === '(') { insert('('); e.preventDefault(); }
+      else if (k === ')') { insert(')'); e.preventDefault(); }
+      else if (k === '^') { insert('^'); e.preventDefault(); }
+      else if (k === 'Enter' || k === '=') { evaluate(); e.preventDefault(); }
+      else if (k === 'Backspace') { del(); e.preventDefault(); }
+      else if (k === 'Escape') { clearAll(); e.preventDefault(); }
+    });
+
+    render();
+  </script>
+
+</body>
+</html>
