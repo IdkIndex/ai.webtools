@@ -256,7 +256,7 @@
 
       <button class="key" onclick="insert('0')">0</button>
       <button class="key" onclick="insert('.')">.</button>
-      <button class="key eq" onclick="evaluate()">=</button>
+      <button class="key eq" onclick="calculate()">=</button>
       <button class="key op" onclick="insert('+')">+</button>
       <button class="key fn" onclick="insert('e')">e</button>
     </div>
@@ -426,7 +426,7 @@
       return st[0];
     }
 
-    function evaluate() {
+    function calculate() {
       if (!expr.trim()) return;
       try {
         // handle unary minus: insert 0 before leading - or after (
@@ -470,7 +470,7 @@
       else if (k === '(') { insert('('); e.preventDefault(); }
       else if (k === ')') { insert(')'); e.preventDefault(); }
       else if (k === '^') { insert('^'); e.preventDefault(); }
-      else if (k === 'Enter' || k === '=') { evaluate(); e.preventDefault(); }
+      else if (k === 'Enter' || k === '=') { calculate(); e.preventDefault(); }
       else if (k === 'Backspace') { del(); e.preventDefault(); }
       else if (k === 'Escape') { clearAll(); e.preventDefault(); }
     });
