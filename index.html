@@ -95,13 +95,30 @@
     }
 
     .tool a {
-      color: #007bff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      background: #007bff;
+      color: #fff;
       font-weight: 600;
       text-decoration: none;
-      font-size: 14px;
+      font-size: 13px;
+      border-radius: 0px;
+      transition: background 0.15s;
     }
 
-    .tool a:hover { text-decoration: underline; }
+    .tool a:hover { background: #0056b3; text-decoration: none; }
+
+    .tool a svg {
+      width: 14px;
+      height: 14px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
 
     footer {
       margin-top: 40px;
@@ -173,7 +190,7 @@
 
           const link = document.createElement("a");
           link.href = "./tools/" + encodeURIComponent(tool.file);
-          link.textContent = "Open tool →";
+          link.innerHTML = 'Open tool <svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="M13 5l7 7-7 7"></path></svg>';
 
           card.append(title, description, link);
           gallery.appendChild(card);
