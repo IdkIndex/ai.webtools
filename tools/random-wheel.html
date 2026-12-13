@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Wheel Spinner</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+      min-height: 100vh;
+      padding: 40px 16px;
+    }
+
+    .repo-link {
+      position: fixed;
+      top: 18px;
+      left: 20px;
+      color: #007bff;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 1000;
+    }
+    .repo-link:hover { color: #0056b3; text-decoration: underline; }
+
+    .layout {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .page-head { margin-bottom: 24px; }
+
+    h1 {
+      color: #222;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+
+    .page-head p {
+      color: #64748b;
+      font-size: 15px;
+    }
+
+    .columns {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 24px;
+      border-radius: 0px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      color: #222;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    button {
+      font-family: 'Inter', sans-serif;
+      border-radius: 0px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    button:disabled { cursor: not-allowed; opacity: 0.55; }
+
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid #007bff;
+      outline-offset: 2px;
+    }
+
+    /* Wheel */
+
+    .wheel-stage {
+      position: relative;
+      width: min(100%, 560px);
+      aspect-ratio: 1;
+      margin: 6px auto 14px;
+    }
+
+    #wheel {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18);
+      will-change: transform;
+    }
+
+    .pointer {
+      position: absolute;
+      top: -2px;
+      left: 50%;
+      width: 0;
+      height: 0;
+      border-left: 14px solid transparent;
+      border-right: 14px solid transparent;
+      border-top: 24px solid #111827;
+      transform: translateX(-50%);
+      transform-origin: 50% 0;
+      transition: transform 0.07s ease-out;
+      filter: drop-shadow(0 2px 2px rgba(15, 23, 42, 0.35));
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .pointer.tick { transform: translateX(-50%) rotate(-18deg); }
+
+    .hub {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 26%;
+      min-width: 88px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid #007bff;
+      color: #007bff;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+      z-index: 5;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .hub:hover:not(:disabled) { background: #eef6ff; }
+    .hub:disabled { color: #94a3b8; border-color: #cbd5e1; background: #f8fafc; opacity: 1; }
+
+    .spin-hint {
+      text-align: center;
+      color: #64748b;
+      font-size: 14px;
+      min-height: 20px;
+    }
+
+    .last-winner {
+      text-align: center;
+      color: #475569;
+      font-size: 14px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 9px 12px;
+      margin-top: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .last-winner strong { color: #111827; font-size: 15px; }
+
+    /* Editor */
+
+    .editor-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .entry-count {
+      color: #64748b;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    fieldset#editorFieldset {
+      border: 0;
+      margin: 0;
+      padding: 0;
+      min-width: 0;
+    }
+
+    .add-form {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    input[type="text"] {
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 0px;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    input[type="text"]:focus {
+      border-color: #007bff;
+      outline: none;
+      background-color: #fff;
+    }
+
+    .add-form input { flex: 1; min-width: 0; padding: 10px; }
+
+    .btn-primary {
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      background-color: #007bff;
+      color: #fff;
+    }
+    .btn-primary:hover:not(:disabled) { background-color: #0056b3; }
+
+    .feedback {
+      color: #92400e;
+      font-size: 13px;
+      min-height: 18px;
+      margin-bottom: 6px;
+    }
+
+    #entryList {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 320px;
+      overflow-y: auto;
+      margin-bottom: 14px;
+      padding-right: 2px;
+    }
+
+    .entry-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      flex: 0 0 auto;
+      box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.12);
+    }
+
+    .entry-input {
+      flex: 1;
+      min-width: 0;
+      padding: 9px 10px;
+      font-size: 15px;
+    }
+
+    .remove-btn {
+      width: 38px;
+      height: 38px;
+      flex: 0 0 auto;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      color: #64748b;
+      font-size: 19px;
+      line-height: 1;
+    }
+    .remove-btn:hover:not(:disabled) { background: #fef2f2; color: #991b1b; border-color: #fecaca; }
+
+    .empty-state {
+      color: #64748b;
+      font-size: 14px;
+      line-height: 1.5;
+      text-align: center;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      padding: 16px 12px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .btn-secondary {
+      flex: 1;
+      padding: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      color: #475569;
+    }
+    .btn-secondary:hover:not(:disabled) { background: #e2e8f0; }
+
+    details.options {
+      text-align: left;
+      margin-bottom: 14px;
+      background: #f8fafc;
+      padding: 10px;
+      border-radius: 0px;
+      border: 1px solid #e2e8f0;
+    }
+
+    details.options summary {
+      font-size: 13px;
+      font-weight: 600;
+      color: #4a5568;
+      cursor: pointer;
+      outline: none;
+      user-select: none;
+    }
+
+    .options-body {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .opt-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: #334155;
+      cursor: pointer;
+      min-height: 24px;
+    }
+
+    .opt-row input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      accent-color: #007bff;
+      flex: 0 0 auto;
+    }
+
+    .theme-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 14px;
+      color: #334155;
+    }
+
+    .theme-row select {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      padding: 7px 10px;
+      border: 1px solid #ccc;
+      border-radius: 0px;
+      background-color: #fff;
+      color: #333;
+    }
+
+    .hint {
+      color: #64748b;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    /* Winner dialog */
+
+    dialog#winnerDialog {
+      border: none;
+      padding: 28px 24px 24px;
+      width: min(92vw, 420px);
+      border-radius: 0px;
+      box-shadow: 0 12px 40px rgba(15, 23, 42, 0.25);
+      text-align: center;
+      margin: auto;
+    }
+
+    dialog#winnerDialog::backdrop { background: rgba(15, 23, 42, 0.45); }
+
+    .winner-label {
+      color: #007bff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .winner-text {
+      color: #111827;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.5px;
+      overflow-wrap: anywhere;
+      margin-bottom: 10px;
+    }
+
+    .winner-note {
+      color: #64748b;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .dialog-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .dialog-actions .btn-primary,
+    .dialog-actions .btn-secondary { padding: 12px 10px; font-size: 14px; }
+
+    .btn-ghost {
+      padding: 12px 10px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      background: transparent;
+      color: #64748b;
+    }
+    .btn-ghost:hover:not(:disabled) { color: #334155; background: #f1f5f9; }
+
+    /* Confetti (adapted from rng.html) */
+
+    .confetti {
+      position: fixed;
+      width: 9px;
+      height: 9px;
+      pointer-events: none;
+      z-index: 9999;
+      animation: confetti-fall 1.4s cubic-bezier(.15,.6,.35,1) forwards;
+    }
+
+    .confetti.circle { border-radius: 50%; }
+
+    .confetti.triangle {
+      width: 0;
+      height: 0;
+      background: transparent !important;
+      border-left: 5px solid transparent;
+      border-right: 5px solid transparent;
+      border-bottom: 10px solid var(--confetti-color);
+    }
+
+    @keyframes confetti-fall {
+      0% {
+        transform: translate(0, 0) rotate(0deg) scale(0.5);
+        opacity: 1;
+      }
+      25% { opacity: 1; }
+      100% {
+        transform:
+          translate(var(--x), var(--y))
+          rotate(var(--rotation))
+          scale(1);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .columns { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 520px) {
+      body { padding-top: 54px; padding-left: 12px; padding-right: 12px; }
+      .repo-link { top: 12px; left: 12px; font-size: 12px; }
+      h1 { font-size: 24px; }
+      .card { padding: 18px; }
+      .hub { min-width: 80px; font-size: 16px; }
+      .winner-text { font-size: 26px; }
+      .dialog-actions { flex-direction: column; }
+      .dialog-actions button { width: 100%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="repo-link" href="../index.html">IdkIndex/ai.webtools</a>
+
+  <main class="layout">
+    <header class="page-head">
+      <h1>Random Wheel Spinner</h1>
+      <p>Enter names, spin the wheel, pick a winner.</p>
+    </header>
+
+    <div class="columns">
+      <section class="card wheel-card" aria-label="Spinner wheel">
+        <div class="wheel-stage" id="wheelStage">
+          <canvas id="wheel" aria-label="Entry wheel"></canvas>
+          <div class="pointer" id="pointer" aria-hidden="true"></div>
+          <button type="button" class="hub" id="spinBtn" aria-label="Spin the wheel">SPIN</button>
+        </div>
+        <p class="spin-hint" id="spinHint" role="status" aria-live="polite"></p>
+        <p class="last-winner" id="lastWinner" hidden>Last winner: <strong id="lastWinnerText"></strong></p>
+      </section>
+
+      <aside class="card editor-card" aria-label="Entry editor">
+        <div class="editor-head">
+          <h2>Entries</h2>
+          <span class="entry-count" id="entryCount"></span>
+        </div>
+
+        <fieldset id="editorFieldset">
+          <form class="add-form" id="addForm">
+            <input type="text" id="newEntry" maxlength="40" autocomplete="off" spellcheck="false"
+                   placeholder="Add an entry… e.g. Alex" aria-label="New entry">
+            <button type="submit" class="btn-primary" id="addBtn">Add</button>
+          </form>
+
+          <p class="feedback" id="feedback" role="status" aria-live="polite" hidden></p>
+
+          <ul id="entryList"></ul>
+
+          <div class="actions">
+            <button type="button" class="btn-secondary" id="shuffleBtn">Shuffle</button>
+            <button type="button" class="btn-secondary" id="resetBtn">Reset</button>
+            <button type="button" class="btn-secondary" id="clearBtn">Clear all</button>
+          </div>
+
+          <details class="options">
+            <summary>Options</summary>
+            <div class="options-body">
+              <label class="opt-row"><input type="checkbox" id="optSound" checked> Sound effects</label>
+              <label class="opt-row"><input type="checkbox" id="optConfetti" checked> Confetti</label>
+              <label class="opt-row"><input type="checkbox" id="optRemove"> Remove winner after spin</label>
+              <label class="theme-row">Color theme
+                <select id="themeSelect" aria-label="Color theme">
+                  <option value="default">Default</option>
+                  <option value="ocean">Ocean</option>
+                  <option value="sunset">Sunset</option>
+                </select>
+              </label>
+            </div>
+          </details>
+
+          <p class="hint">Duplicates are separate entries — each one gets its own segment. Add at least 2 entries to spin.</p>
+        </fieldset>
+      </aside>
+    </div>
+  </main>
+
+  <dialog id="winnerDialog" aria-labelledby="winnerTitle">
+    <p class="winner-label" id="winnerTitle">Winner</p>
+    <p class="winner-text" id="winnerText"></p>
+    <p class="winner-note" id="winnerNote" hidden></p>
+    <div class="dialog-actions">
+      <button type="button" class="btn-primary" id="spinAgainBtn">Spin again</button>
+      <button type="button" class="btn-secondary" id="removeWinnerBtn">Remove winner</button>
+      <button type="button" class="btn-ghost" id="closeDialogBtn">Close</button>
+    </div>
+  </dialog>
+
+  <script>
+    var THEMES = {
+      default: [
+        { bg: '#2563eb', fg: '#ffffff' }, { bg: '#dc2626', fg: '#ffffff' },
+        { bg: '#16a34a', fg: '#ffffff' }, { bg: '#f59e0b', fg: '#111827' },
+        { bg: '#9333ea', fg: '#ffffff' }, { bg: '#0891b2', fg: '#ffffff' },
+        { bg: '#db2777', fg: '#ffffff' }, { bg: '#475569', fg: '#ffffff' }
+      ],
+      ocean: [
+        { bg: '#0c4a6e', fg: '#ffffff' }, { bg: '#0369a1', fg: '#ffffff' },
+        { bg: '#0891b2', fg: '#ffffff' }, { bg: '#0f766e', fg: '#ffffff' },
+        { bg: '#059669', fg: '#ffffff' }, { bg: '#0284c7', fg: '#ffffff' },
+        { bg: '#1d4ed8', fg: '#ffffff' }, { bg: '#155e75', fg: '#ffffff' }
+      ],
+      sunset: [
+        { bg: '#dc2626', fg: '#ffffff' }, { bg: '#ea580c', fg: '#ffffff' },
+        { bg: '#f59e0b', fg: '#111827' }, { bg: '#eab308', fg: '#111827' },
+        { bg: '#db2777', fg: '#ffffff' }, { bg: '#9333ea', fg: '#ffffff' },
+        { bg: '#7c3aed', fg: '#ffffff' }, { bg: '#991b1b', fg: '#ffffff' }
+      ]
+    };
+
+    var SAMPLES = ['Alex', 'Jamie', 'Sam', 'Taylor', 'Jordan', 'Casey'];
+    var STORAGE_KEY = 'ai-webtools:random-wheel:v1';
+    var MAX_ENTRIES = 100;
+    var MAX_LABEL_LENGTH = 40;
+
+    var entries = [];
+    var nextId = 1;
+    var nextColor = 0;
+    var rotation = 0;
+    var spinning = false;
+    var finishing = false;
+    var winnerIndex = -1;
+    var resetSnapshot = null;
+    var lastTickIndex = -1;
+    var lastTickEffectAt = 0;
+    var pointerTickTimer = null;
+    var feedbackTimer = null;
+    var audioCtx = null;
+
+    var options = { sound: true, confetti: true, removeWinner: false, theme: 'default' };
+
+    var wheelStage = document.getElementById('wheelStage');
+    var canvas = document.getElementById('wheel');
+    var ctx = canvas.getContext('2d');
+    var pointerEl = document.getElementById('pointer');
+    var spinBtn = document.getElementById('spinBtn');
+    var spinHint = document.getElementById('spinHint');
+    var lastWinnerEl = document.getElementById('lastWinner');
+    var lastWinnerText = document.getElementById('lastWinnerText');
+    var entryCountEl = document.getElementById('entryCount');
+    var editorFieldset = document.getElementById('editorFieldset');
+    var addForm = document.getElementById('addForm');
+    var newEntryInput = document.getElementById('newEntry');
+    var feedbackEl = document.getElementById('feedback');
+    var entryListEl = document.getElementById('entryList');
+    var shuffleBtn = document.getElementById('shuffleBtn');
+    var resetBtn = document.getElementById('resetBtn');
+    var clearBtn = document.getElementById('clearBtn');
+    var optSound = document.getElementById('optSound');
+    var optConfetti = document.getElementById('optConfetti');
+    var optRemove = document.getElementById('optRemove');
+    var themeSelect = document.getElementById('themeSelect');
+    var winnerDialog = document.getElementById('winnerDialog');
+    var winnerTextEl = document.getElementById('winnerText');
+    var winnerNoteEl = document.getElementById('winnerNote');
+    var spinAgainBtn = document.getElementById('spinAgainBtn');
+    var removeWinnerBtn = document.getElementById('removeWinnerBtn');
+    var closeDialogBtn = document.getElementById('closeDialogBtn');
+
+    function themeColors() {
+      return THEMES[options.theme] || THEMES.default;
+    }
+
+    function colorFor(entry) {
+      var colors = themeColors();
+      var idx = ((entry.colorIndex % colors.length) + colors.length) % colors.length;
+      return colors[idx];
+    }
+
+    function deepCloneEntries(list) {
+      return list.map(function (e) { return { id: e.id, label: e.label, colorIndex: e.colorIndex }; });
+    }
+
+    function refreshResetSnapshot() {
+      resetSnapshot = {
+        entries: deepCloneEntries(entries),
+        nextId: nextId,
+        nextColor: nextColor
+      };
+    }
+
+    function isReducedMotion() {
+      return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    }
+
+    /* ---------- Persistence ---------- */
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          version: 1,
+          entries: entries,
+          nextId: nextId,
+          nextColor: nextColor,
+          options: options
+        }));
+      } catch (err) { /* in-memory session still works */ }
+    }
+
+    function loadState() {
+      var loaded = null;
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) loaded = JSON.parse(raw);
+      } catch (err) { loaded = null; }
+
+      if (loaded && Array.isArray(loaded.entries)) {
+        entries = loaded.entries
+          .filter(function (e) { return e && typeof e.label === 'string' && e.label.trim() !== ''; })
+          .slice(0, MAX_ENTRIES)
+          .map(function (e, i) {
+            return {
+              id: Number.isFinite(e.id) ? e.id : i + 1,
+              label: e.label.trim().slice(0, MAX_LABEL_LENGTH),
+              colorIndex: Number.isFinite(e.colorIndex) ? e.colorIndex : i
+            };
+          });
+        nextId = Number.isFinite(loaded.nextId) && loaded.nextId > 0 ? loaded.nextId : entries.length + 1;
+        nextColor = Number.isFinite(loaded.nextColor) && loaded.nextColor > 0 ? loaded.nextColor : entries.length;
+        entries.forEach(function (e) { if (e.id >= nextId) nextId = e.id + 1; });
+        if (loaded.options && typeof loaded.options === 'object') {
+          options = {
+            sound: loaded.options.sound !== false,
+            confetti: loaded.options.confetti !== false,
+            removeWinner: !!loaded.options.removeWinner,
+            theme: THEMES[loaded.options.theme] ? loaded.options.theme : 'default'
+          };
+        }
+        return;
+      }
+
+      entries = SAMPLES.map(function (label, i) {
+        return { id: i + 1, label: label, colorIndex: i };
+      });
+      nextId = SAMPLES.length + 1;
+      nextColor = SAMPLES.length;
+    }
+
+    /* ---------- Feedback / hints ---------- */
+
+    function showFeedback(message) {
+      feedbackEl.textContent = message;
+      feedbackEl.hidden = false;
+      if (feedbackTimer) clearTimeout(feedbackTimer);
+      feedbackTimer = setTimeout(function () { feedbackEl.hidden = true; }, 3000);
+    }
+
+    function updateHint() {
+      if (spinning || finishing) {
+        spinHint.textContent = 'Spinning…';
+      } else if (entries.length < 2) {
+        spinHint.textContent = 'Add at least 2 entries to spin.';
+      } else {
+        spinHint.textContent = "Click SPIN when you're ready.";
+      }
+    }
+
+    function setSpinningUI() {
+      editorFieldset.disabled = spinning || finishing;
+      spinBtn.disabled = spinning || finishing || entries.length < 2;
+      updateHint();
+    }
+
+    /* ---------- Entry list ---------- */
+
+    function renderEntries() {
+      entryListEl.textContent = '';
+      entryCountEl.textContent = entries.length === 1 ? '1 entry' : entries.length + ' entries';
+
+      if (entries.length === 0) {
+        var empty = document.createElement('li');
+        empty.className = 'empty-state';
+        empty.textContent = 'No entries yet. Add at least two names to spin.';
+        entryListEl.appendChild(empty);
+      } else {
+        entries.forEach(function (entry, index) {
+          var row = document.createElement('li');
+          row.className = 'entry-row';
+
+          var swatch = document.createElement('span');
+          swatch.className = 'swatch';
+          swatch.style.backgroundColor = colorFor(entry).bg;
+          swatch.setAttribute('aria-hidden', 'true');
+
+          var input = document.createElement('input');
+          input.type = 'text';
+          input.className = 'entry-input';
+          input.value = entry.label;
+          input.maxLength = MAX_LABEL_LENGTH;
+          input.autocomplete = 'off';
+          input.spellcheck = false;
+          input.dataset.index = String(index);
+          input.setAttribute('aria-label', 'Entry ' + (index + 1));
+
+          var removeBtn = document.createElement('button');
+          removeBtn.type = 'button';
+          removeBtn.className = 'remove-btn';
+          removeBtn.textContent = '×';
+          removeBtn.dataset.index = String(index);
+          removeBtn.setAttribute('aria-label', 'Remove ' + entry.label);
+          removeBtn.title = 'Remove ' + entry.label;
+
+          row.appendChild(swatch);
+          row.appendChild(input);
+          row.appendChild(removeBtn);
+          entryListEl.appendChild(row);
+        });
+      }
+
+      updateHint();
+      spinBtn.disabled = spinning || finishing || entries.length < 2;
+    }
+
+    function commitEdit(input) {
+      var index = parseInt(input.dataset.index, 10);
+      if (isNaN(index) || !entries[index]) return;
+      var trimmed = input.value.trim();
+      if (trimmed === '' || trimmed === entries[index].label) {
+        input.value = entries[index].label;
+        return;
+      }
+      entries[index].label = trimmed.slice(0, MAX_LABEL_LENGTH);
+      input.value = entries[index].label;
+      var row = input.closest('.entry-row');
+      if (row) {
+        var btn = row.querySelector('.remove-btn');
+        if (btn) {
+          btn.setAttribute('aria-label', 'Remove ' + entries[index].label);
+          btn.title = 'Remove ' + entries[index].label;
+        }
+      }
+      drawWheel();
+      saveState();
+      refreshResetSnapshot();
+    }
+
+    function removeEntryAt(index, manual) {
+      if (spinning || index < 0 || index >= entries.length) return;
+      entries.splice(index, 1);
+      renderEntries();
+      drawWheel();
+      saveState();
+      if (manual) refreshResetSnapshot();
+    }
+
+    /* ---------- Wheel geometry (pure, console-testable) ---------- */
+
+    function winnerIndexAtPointer(rotDeg, n) {
+      var seg = 360 / n;
+      var local = ((-rotDeg) % 360 + 360) % 360;
+      return Math.floor(local / seg) % n;
+    }
+
+    function computeTargetRotation(current, winnerIdx, n, fullTurns) {
+      var seg = 360 / n;
+      var center = winnerIdx * seg + seg / 2;
+      var desired = ((360 - center) % 360 + 360) % 360;
+      var curMod = ((current % 360) + 360) % 360;
+      var delta = ((desired - curMod) % 360 + 360) % 360;
+      return current + fullTurns * 360 + delta;
+    }
+
+    /* ---------- Canvas rendering ---------- */
+
+    function fitLabel(text, maxWidth, baseSize) {
+      var size = baseSize;
+      ctx.font = '700 ' + size + 'px Inter, sans-serif';
+      while (size > 10 && ctx.measureText(text).width > maxWidth) {
+        size -= 1;
+        ctx.font = '700 ' + size + 'px Inter, sans-serif';
+      }
+      var display = text;
+      if (ctx.measureText(display).width > maxWidth) {
+        while (display.length > 1 && ctx.measureText(display + '…').width > maxWidth) {
+          display = display.slice(0, -1);
+        }
+        display += '…';
+      }
+      return { text: display, size: size };
+    }
+
+    function drawWheel() {
+      var size = canvas.clientWidth;
+      if (!size) return;
+      var dpr = window.devicePixelRatio || 1;
+      var pixelSize = Math.round(size * dpr);
+      if (canvas.width !== pixelSize) {
+        canvas.width = pixelSize;
+        canvas.height = pixelSize;
+      }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      var cx = size / 2;
+      var cy = size / 2;
+      var radius = size / 2;
+      var n = entries.length;
+
+      ctx.clearRect(0, 0, size, size);
+
+      if (n === 0) {
+        ctx.beginPath();
+        ctx.arc(cx, cy, radius - 1, 0, Math.PI * 2);
+        ctx.fillStyle = '#e2e8f0';
+        ctx.fill();
+        ctx.fillStyle = '#64748b';
+        ctx.font = '600 16px Inter, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('Add entries to start', cx, cy + radius * 0.55);
+        return;
+      }
+
+      var segRad = (Math.PI * 2) / n;
+
+      entries.forEach(function (entry, i) {
+        var start = -Math.PI / 2 + i * segRad;
+        var end = start + segRad;
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.arc(cx, cy, radius, start, end);
+        ctx.closePath();
+        ctx.fillStyle = colorFor(entry).bg;
+        ctx.fill();
+        if (n > 1) {
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+        }
+        if (i === winnerIndex && (!spinning || finishing)) {
+          ctx.beginPath();
+          ctx.moveTo(cx, cy);
+          ctx.arc(cx, cy, radius, start, end);
+          ctx.closePath();
+          ctx.strokeStyle = 'rgba(17, 24, 39, 0.85)';
+          ctx.lineWidth = 4;
+          ctx.stroke();
+        }
+      });
+
+      if (n === 1) {
+        var single = fitLabel(entries[0].label, size * 0.72, 20);
+        ctx.font = '700 ' + single.size + 'px Inter, sans-serif';
+        ctx.fillStyle = colorFor(entries[0]).fg;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(single.text, cx, cy + radius * 0.58);
+      } else {
+        var arcPx = segRad * radius;
+        var baseSize = Math.max(10, Math.min(radius * 0.055, 22, arcPx * 0.75));
+        entries.forEach(function (entry, i) {
+          var mid = -Math.PI / 2 + (i + 0.5) * segRad;
+          var fitted = fitLabel(entry.label, radius * 0.58, baseSize);
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.rotate(mid);
+          ctx.font = '700 ' + fitted.size + 'px Inter, sans-serif';
+          ctx.fillStyle = colorFor(entry).fg;
+          ctx.textAlign = 'right';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(fitted.text, radius - 16, 0);
+          ctx.restore();
+        });
+      }
+
+      ctx.beginPath();
+      ctx.arc(cx, cy, radius - 1.5, 0, Math.PI * 2);
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(cx, cy, radius * 0.16, 0, Math.PI * 2);
+      ctx.fillStyle = '#ffffff';
+      ctx.fill();
+    }
+
+    function applyRotation() {
+      canvas.style.transform = 'rotate(' + rotation + 'deg)';
+    }
+
+    /* ---------- Sound ---------- */
+
+    function getAudioContext() {
+      try {
+        if (!audioCtx) {
+          var AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return null;
+          audioCtx = new AC();
+        }
+        if (audioCtx.state === 'suspended') audioCtx.resume().catch(function () {});
+        return audioCtx;
+      } catch (err) {
+        return null;
+      }
+    }
+
+    function playTone(freq, offset, duration, type, volume) {
+      var ac = getAudioContext();
+      if (!ac) return;
+      try {
+        var osc = ac.createOscillator();
+        var gain = ac.createGain();
+        var t = ac.currentTime + offset;
+        osc.type = type;
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(volume, t);
+        gain.gain.exponentialRampToValueAtTime(0.001, t + duration);
+        osc.connect(gain);
+        gain.connect(ac.destination);
+        osc.start(t);
+        osc.stop(t + duration + 0.02);
+      } catch (err) { /* audio must never break a spin */ }
+    }
+
+    function playTick() {
+      if (!options.sound) return;
+      playTone(1400, 0, 0.03, 'square', 0.06);
+    }
+
+    function playWinSound() {
+      if (!options.sound) return;
+      playTone(523, 0, 0.14, 'sine', 0.12);
+      playTone(784, 0.09, 0.2, 'sine', 0.12);
+    }
+
+    /* ---------- Confetti (adapted from rng.html) ---------- */
+
+    function confettiBurst(originX, originY, colors) {
+      if (isReducedMotion()) return;
+      for (var i = 0; i < 60; i++) {
+        var particle = document.createElement('div');
+        particle.className = 'confetti';
+
+        var roll = Math.random();
+        if (roll < 0.2) particle.classList.add('circle');
+        else if (roll < 0.35) particle.classList.add('triangle');
+
+        var x = (Math.random() - 0.5) * 320;
+        var y = -40 + Math.random() * 280;
+        var color = colors[Math.floor(Math.random() * colors.length)];
+
+        particle.style.left = originX + 'px';
+        particle.style.top = originY + 'px';
+        particle.style.width = (5 + Math.random() * 6) + 'px';
+        particle.style.height = (8 + Math.random() * 9) + 'px';
+        particle.style.backgroundColor = color;
+        particle.style.setProperty('--confetti-color', color);
+        particle.style.setProperty('--x', x + 'px');
+        particle.style.setProperty('--y', y + 'px');
+        particle.style.setProperty('--rotation', (Math.random() * 1080) + 'deg');
+        particle.style.animationDelay = (Math.random() * 150) + 'ms';
+
+        document.body.appendChild(particle);
+        particle.addEventListener('animationend', function () { particle.remove(); });
+        setTimeout(function () { particle.remove(); }, 2200);
+      }
+    }
+
+    /* ---------- Spinning ---------- */
+
+    function flickPointer(reduced) {
+      if (reduced) return;
+      pointerEl.classList.remove('tick');
+      void pointerEl.offsetWidth;
+      pointerEl.classList.add('tick');
+      if (pointerTickTimer) clearTimeout(pointerTickTimer);
+      pointerTickTimer = setTimeout(function () { pointerEl.classList.remove('tick'); }, 80);
+    }
+
+    function startSpin() {
+      if (spinning || finishing || entries.length < 2) return;
+
+      var n = entries.length;
+      var picked = Math.floor(Math.random() * n);
+      var reduced = isReducedMotion();
+      var fullTurns = reduced ? 2 : 5 + Math.floor(Math.random() * 3);
+      var startRot = rotation;
+      var target = computeTargetRotation(startRot, picked, n, fullTurns);
+      var duration = reduced ? 1500 : 6000;
+
+      spinning = true;
+      winnerIndex = -1;
+      lastTickIndex = winnerIndexAtPointer(startRot, n);
+      lastTickEffectAt = 0;
+      setSpinningUI();
+      drawWheel();
+      getAudioContext();
+
+      var startTime = performance.now();
+
+      function frame(now) {
+        var t = Math.min((now - startTime) / duration, 1);
+        var eased = 1 - Math.pow(1 - t, 5);
+        var rot = startRot + (target - startRot) * eased;
+        rotation = rot;
+        canvas.style.transform = 'rotate(' + rot + 'deg)';
+
+        var idx = winnerIndexAtPointer(rot, n);
+        if (idx !== lastTickIndex) {
+          lastTickIndex = idx;
+          if (now - lastTickEffectAt > 35) {
+            lastTickEffectAt = now;
+            playTick();
+            flickPointer(reduced);
+          }
+        }
+
+        if (t < 1) {
+          requestAnimationFrame(frame);
+        } else {
+          finishSpin(picked, target);
+        }
+      }
+
+      requestAnimationFrame(frame);
+    }
+
+    function finishSpin(picked, target) {
+      rotation = ((target % 360) + 360) % 360;
+      finishing = true;
+
+      var derived = winnerIndexAtPointer(rotation, entries.length);
+      winnerIndex = derived;
+      if (derived !== picked) {
+        console.warn('Wheel: picked index and pointer index differ', picked, derived);
+      }
+
+      applyRotation();
+      setSpinningUI();
+      drawWheel();
+
+      var winnerEntry = entries[winnerIndex];
+      if (!winnerEntry) return;
+
+      var winnerLabel = winnerEntry.label;
+      var winnerColor = colorFor(winnerEntry).bg;
+      var winnerId = winnerEntry.id;
+
+      lastWinnerText.textContent = winnerLabel;
+      lastWinnerEl.hidden = false;
+
+      playWinSound();
+
+      if (options.confetti && !isReducedMotion()) {
+        var rect = canvas.getBoundingClientRect();
+        var palette = themeColors().map(function (c) { return c.bg; });
+        palette.push(winnerColor);
+        confettiBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, palette);
+      }
+
+      setTimeout(function () {
+        finishing = false;
+        spinning = false;
+        setSpinningUI();
+
+        var autoRemoved = false;
+        if (options.removeWinner) {
+          var removeIdx = -1;
+          entries.forEach(function (e, idx) { if (e.id === winnerId) removeIdx = idx; });
+          if (removeIdx >= 0) {
+            entries.splice(removeIdx, 1);
+            winnerIndex = -1;
+            autoRemoved = true;
+            renderEntries();
+            drawWheel();
+            saveState();
+          }
+        }
+
+        winnerTextEl.textContent = winnerLabel;
+        winnerNoteEl.textContent = winnerLabel + ' was removed from the wheel.';
+        winnerNoteEl.hidden = !autoRemoved;
+        removeWinnerBtn.hidden = autoRemoved;
+        spinAgainBtn.disabled = entries.length < 2;
+
+        if (typeof winnerDialog.showModal === 'function') {
+          if (!winnerDialog.open) winnerDialog.showModal();
+        } else {
+          winnerDialog.setAttribute('open', '');
+        }
+      }, 450);
+    }
+
+    function closeWinnerDialog() {
+      if (typeof winnerDialog.close === 'function' && winnerDialog.open) {
+        winnerDialog.close();
+      } else {
+        winnerDialog.removeAttribute('open');
+      }
+    }
+
+    /* ---------- Events ---------- */
+
+    spinBtn.addEventListener('click', startSpin);
+
+    addForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (spinning) return;
+      var label = newEntryInput.value.trim().slice(0, MAX_LABEL_LENGTH);
+      if (label === '') {
+        showFeedback('Enter a name first.');
+        newEntryInput.focus();
+        return;
+      }
+      if (entries.length >= MAX_ENTRIES) {
+        showFeedback('Maximum ' + MAX_ENTRIES + ' entries.');
+        return;
+      }
+      entries.push({ id: nextId++, label: label, colorIndex: nextColor++ });
+      newEntryInput.value = '';
+      renderEntries();
+      drawWheel();
+      saveState();
+      refreshResetSnapshot();
+      newEntryInput.focus();
+    });
+
+    entryListEl.addEventListener('click', function (event) {
+      var btn = event.target.closest('.remove-btn');
+      if (!btn) return;
+      removeEntryAt(parseInt(btn.dataset.index, 10), true);
+    });
+
+    entryListEl.addEventListener('change', function (event) {
+      if (!event.target.classList.contains('entry-input')) return;
+      commitEdit(event.target);
+    });
+
+    shuffleBtn.addEventListener('click', function () {
+      if (spinning || entries.length < 2) return;
+      for (var i = entries.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = entries[i];
+        entries[i] = entries[j];
+        entries[j] = tmp;
+      }
+      renderEntries();
+      drawWheel();
+      saveState();
+      refreshResetSnapshot();
+    });
+
+    clearBtn.addEventListener('click', function () {
+      if (spinning || entries.length === 0) return;
+      entries = [];
+      winnerIndex = -1;
+      renderEntries();
+      drawWheel();
+      saveState();
+      showFeedback('All entries cleared. Reset can bring them back.');
+    });
+
+    resetBtn.addEventListener('click', function () {
+      if (spinning || !resetSnapshot) return;
+      entries = deepCloneEntries(resetSnapshot.entries);
+      nextId = resetSnapshot.nextId;
+      nextColor = resetSnapshot.nextColor;
+      rotation = 0;
+      winnerIndex = -1;
+      applyRotation();
+      lastWinnerEl.hidden = true;
+      renderEntries();
+      drawWheel();
+      saveState();
+      showFeedback('Wheel reset.');
+    });
+
+    optSound.addEventListener('change', function () {
+      options.sound = optSound.checked;
+      saveState();
+    });
+
+    optConfetti.addEventListener('change', function () {
+      options.confetti = optConfetti.checked;
+      saveState();
+    });
+
+    optRemove.addEventListener('change', function () {
+      options.removeWinner = optRemove.checked;
+      saveState();
+    });
+
+    themeSelect.addEventListener('change', function () {
+      options.theme = THEMES[themeSelect.value] ? themeSelect.value : 'default';
+      renderEntries();
+      drawWheel();
+      saveState();
+    });
+
+    spinAgainBtn.addEventListener('click', function () {
+      closeWinnerDialog();
+      startSpin();
+    });
+
+    removeWinnerBtn.addEventListener('click', function () {
+      if (winnerIndex < 0) { closeWinnerDialog(); return; }
+      entries.splice(winnerIndex, 1);
+      winnerIndex = -1;
+      renderEntries();
+      drawWheel();
+      saveState();
+      closeWinnerDialog();
+    });
+
+    closeDialogBtn.addEventListener('click', closeWinnerDialog);
+
+    winnerDialog.addEventListener('click', function (event) {
+      if (event.target === winnerDialog) closeWinnerDialog();
+    });
+
+    winnerDialog.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && typeof winnerDialog.showModal !== 'function') {
+        closeWinnerDialog();
+      }
+    });
+
+    if (typeof ResizeObserver === 'function') {
+      new ResizeObserver(function () { drawWheel(); }).observe(wheelStage);
+    }
+    window.addEventListener('resize', drawWheel);
+
+    /* ---------- Init ---------- */
+
+    loadState();
+    refreshResetSnapshot();
+
+    optSound.checked = options.sound;
+    optConfetti.checked = options.confetti;
+    optRemove.checked = options.removeWinner;
+    themeSelect.value = options.theme;
+
+    renderEntries();
+    applyRotation();
+    drawWheel();
+
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () { drawWheel(); }).catch(function () {});
+    }
+  </script>
+
+</body>
+</html>
