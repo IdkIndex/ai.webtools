@@ -29,6 +29,7 @@
     </div>
 
     <p class="feedback" id="feedback" role="status" aria-live="polite" hidden></p>
+    <div class="toast" id="toast" hidden></div>
 
     <table class="results-table" id="resultsTable">
       <thead>
@@ -64,6 +65,7 @@
     var urlInput = document.getElementById('urlInput');
     var resultsBody = document.getElementById('resultsBody');
     var feedbackEl = document.getElementById('feedback');
+    var toastEl = document.getElementById('toast');
     var copyAllBtn = document.getElementById('copyAllBtn');
     var clearBtn = document.getElementById('clearBtn');
     var downloadBtn = document.getElementById('downloadBtn');
@@ -205,12 +207,27 @@
       feedbackEl.hidden = !msg;
     }
 
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.hidden = false;
+      toastEl.classList.remove('hide');
+      void toastEl.offsetWidth;
+      toastEl.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        toastEl.classList.remove('show');
+        toastEl.classList.add('hide');
+        setTimeout(function () { toastEl.hidden = true; }, 300);
+      }, 1800);
+    }
+
+    var toastTimer = null;
+
     function copyText(text) {
       navigator.clipboard.writeText(text).then(function () {
-        setFeedback('Copied.');
-        setTimeout(function () { setFeedback(''); }, 1500);
+        showToast('Copied.');
       }, function () {
-        setFeedback('Copy failed.');
+        showToast('Copy failed.');
       });
     }
 
@@ -280,10 +297,9 @@
     function copyAll() {
       if (lastCleaned.length === 0) return;
       navigator.clipboard.writeText(lastCleaned.join('\n')).then(function () {
-        setFeedback('Copied ' + lastCleaned.length + ' URL(s).');
-        setTimeout(function () { setFeedback(''); }, 1500);
+        showToast('Copied ' + lastCleaned.length + ' URL(s).');
       }, function () {
-        setFeedback('Copy failed.');
+        showToast('Copy failed.');
       });
     }
 
@@ -308,6 +324,9 @@
 
     copyAllBtn.addEventListener('click', copyAll);
     clearBtn.addEventListener('click', function () {
+      if (toastTimer) clearTimeout(toastTimer);
+      toastEl.classList.remove('show');
+      toastEl.hidden = true;
       urlInput.value = '';
       resultsBody.innerHTML = '';
       lastCleaned = [];
