@@ -510,12 +510,12 @@ table#history tbody tr:hover { background: var(--muted); }
   color: var(--text-weak);
   font-weight: 600;
   text-align: left;
-  padding: 6px 8px;
+  padding: 5px 8px;
   border-bottom: 1px solid var(--border-base);
   width: 50%;
 }
 .results-table td {
-  padding: 6px 8px;
+  padding: 5px 8px;
   border-bottom: 1px solid var(--border-weak-base);
   overflow-wrap: anywhere;
   vertical-align: top;
@@ -526,9 +526,33 @@ table#history tbody tr:hover { background: var(--muted); }
   font-family: var(--font-mono);
   font-size: 12px;
   word-break: break-all;
-  display: block;
-  margin-bottom: 6px;
+  flex: 1;
+  min-width: 0;
 }
+.copy-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  word-break: break-all;
+}
+.copy-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  padding: 0;
+  border: 1px solid var(--border-base);
+  background: var(--button-secondary-base);
+  color: var(--secondary-foreground);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.15s;
+}
+.copy-icon-btn:hover:not(:disabled) { background: var(--button-secondary-hover); }
+.copy-icon-btn svg { width: 14px; height: 14px; }
 
 /* Dialog */
 dialog#winnerDialog {
