@@ -147,6 +147,8 @@ p { color: var(--text-weak); font-size: 15px; }
 
 .wheel-card, .editor-card { max-width: none; margin: 0; }
 
+.url-cleaner-card { max-width: min(92vw, 1024px); width: 100%; }
+
 .tool:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
@@ -170,6 +172,7 @@ button {
   font-family: var(--font-sans);
   border-radius: var(--radius-md);
   cursor: pointer;
+  text-align: center;
   transition: background 0.15s, color 0.15s, border-color 0.15s;
 }
 
@@ -209,7 +212,7 @@ summary:focus-visible {
   stroke-linejoin: round;
 }
 
-.btn-primary { padding: 10px 16px; font-size: 14px; }
+.btn-primary { padding: 10px 16px; font-size: 14px; justify-content: center; }
 
 .btn-secondary {
   flex: 1;
@@ -409,6 +412,7 @@ input[type="text"]:focus { border-color: var(--primary); outline: none; backgrou
   font-weight: 700;
   margin: 20px 0;
   color: var(--text-strong);
+  text-align: center;
   word-break: break-all;
   letter-spacing: -1px;
 }
@@ -497,6 +501,7 @@ table#history tbody tr:hover { background: var(--muted); }
 .results-table {
   width: 100%;
   border-collapse: collapse;
+  table-layout: fixed;
   margin-top: 12px;
   font-size: 13px;
 }
@@ -507,12 +512,14 @@ table#history tbody tr:hover { background: var(--muted); }
   text-align: left;
   padding: 6px 8px;
   border-bottom: 1px solid var(--border-base);
+  width: 50%;
 }
 .results-table td {
   padding: 6px 8px;
   border-bottom: 1px solid var(--border-weak-base);
   overflow-wrap: anywhere;
   vertical-align: top;
+  width: 50%;
 }
 .results-table tr:hover { background: var(--muted); }
 .clean-url {
