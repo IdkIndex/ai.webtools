@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Cleaner</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+  <a class="repo-link" href="../index.html">IdkIndex/ai.webtools</a>
+
+  <div class="card">
+    <h2>URL Cleaner</h2>
+    <p>Paste URLs (one per line) to remove tracking parameters and other unnecessary components. Cleaning happens entirely in your browser.</p>
+
+    <textarea id="urlInput" rows="10" placeholder="Paste URLs here, one per line…"></textarea>
+
+    <div class="actions">
+      <button type="button" class="btn-primary" id="copyAllBtn" disabled>Copy All</button>
+      <button type="button" class="btn-secondary" id="clearBtn">Clear All</button>
+      <button type="button" class="btn-ghost" id="downloadBtn" disabled>Download .txt</button>
+    </div>
+
+    <p class="feedback" id="feedback" role="status" aria-live="polite" hidden></p>
+
+    <table class="results-table" id="resultsTable">
+      <thead>
+        <tr><th>Original URL</th><th>Cleaned URL</th></tr>
+      </thead>
+      <tbody id="resultsBody"></tbody>
+    </table>
+
+    <details class="options">
+      <summary>Settings</summary>
+      <div class="options-body">
+        <label class="opt-row"><input type="checkbox" id="optRemoveWww" checked> Remove www.</label>
+        <label class="opt-row"><input type="checkbox" id="optRemoveHttp" checked> Remove http://</label>
+        <label class="opt-row"><input type="checkbox" id="optRemoveTracking" checked> Remove tracking parameters</label>
+        <label class="opt-row"><input type="checkbox" id="optRemoveIndex" checked> Remove index filenames</label>
+        <label class="opt-row"><input type="checkbox" id="optRemoveTrailingSlash"> Remove trailing slashes</label>
+        <label class="opt-row"><input type="checkbox" id="optLowercase" checked> Convert domains to lowercase</label>
+        <label class="opt-row"><input type="checkbox" id="optPreserveHttps" checked> Preserve HTTPS</label>
+
+        <div style="margin-top:8px;">
+          <label class="opt-row">Custom tracking parameters
+            <input type="text" id="customTracking" placeholder="utm_foo, ref" aria-label="Custom tracking parameters">
+          </label>
+          <p class="hint">Comma-separated parameter names to remove in addition to the defaults.</p>
+        </div>
+      </div>
+    </details>
+
+    <p class="hint">Empty lines are ignored. Invalid URLs are shown individually and excluded from Copy All and downloads. No URLs are sent to any server.</p>
+  </div>
+
+  <script>
+    var urlInput = document.getElementById('urlInput');
+    var resultsBody = document.getElementById('resultsBody');
+    var feedbackEl = document.getElementById('feedback');
+    var copyAllBtn = document.getElementById('copyAllBtn');
+    var clearBtn = document.getElementById('clearBtn');
+    var downloadBtn = document.getElementById('downloadBtn');
+
+    var optRemoveWww = document.getElementById('optRemoveWww');
+    var optRemoveHttp = document.getElementById('optRemoveHttp');
+    var optRemoveTracking = document.getElementById('optRemoveTracking');
+    var optRemoveIndex = document.getElementById('optRemoveIndex');
+    var optRemoveTrailingSlash = document.getElementById('optRemoveTrailingSlash');
+    var optLowercase = document.getElementById('optLowercase');
+    var optPreserveHttps = document.getElementById('optPreserveHttps');
+    var customTrackingInput = document.getElementById('customTracking');
+
+    var DEFAULT_TRACKING = ['fbclid', 'gclid', 'mc_cid', 'mc_eid'];
+    var YOUTUBE_KEEP = new Set(['v', 'list', 't', 'index', 'si']);
+    var YOUTUBE_HOSTS = new Set([
+      'youtube.com', 'www.youtube.com', 'm.youtube.com', 'music.youtube.com',
+      'youtube-nocookie.com', 'www.youtube-nocookie.com', 'youtu.be', 'www.youtu.be'
+    ]);
+    var lastCleaned = [];
+
+    function getOpts() {
+      var custom = customTrackingInput.value.split(',').map(function (s) {
+        return s.trim().toLowerCase();
+      }).filter(function (s) {
+        return s !== '';
+      });
+      return {
+        removeWww: optRemoveWww.checked,
+        removeHttp: optRemoveHttp.checked,
+        removeTracking: optRemoveTracking.checked,
+        removeIndex: optRemoveIndex.checked,
+        removeTrailingSlash: optRemoveTrailingSlash.checked,
+        lowercaseDomains: optLowercase.checked,
+        preserveHttps: optPreserveHttps.checked,
+        customTracking: custom
+      };
+    }
+
+    function isTrackingParam(name, custom) {
+      var l = name.toLowerCase();
+      if (l.indexOf('utm_') === 0) return true;
+      if (DEFAULT_TRACKING.indexOf(l) !== -1) return true;
+      if (custom.indexOf(l) !== -1) return true;
+      return false;
+    }
+
+    function isYoutube(host) {
+      return YOUTUBE_HOSTS.has(host);
+    }
+
+    function cleanUrl(raw, opts) {
+      var trimmed = raw.trim();
+      if (trimmed === '') return { valid: true, empty: true, original: raw };
+
+      var input = trimmed;
+      if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:\/\//.test(input)) {
+        input = 'https://' + input;
+      }
+
+      var url;
+      try {
+        url = new URL(input);
+      } catch (err) {
+        return { valid: false, original: raw, error: 'Invalid URL' };
+      }
+
+      var host = url.hostname;
+      var isYt = isYoutube(host);
+
+      var params = [];
+      for (var entry of url.searchParams) {
+        var key = entry[0];
+        var value = entry[1];
+        if (opts.removeTracking) {
+          var lk = key.toLowerCase();
+          if (isYt && YOUTUBE_KEEP.has(lk)) {
+            params.push([key, value]);
+          } else if (isTrackingParam(key, opts.customTracking)) {
+            continue;
+          } else {
+            params.push([key, value]);
+          }
+        } else {
+          params.push([key, value]);
+        }
+      }
+
+      var pathname = url.pathname;
+      if (opts.removeIndex) {
+        var lp = pathname.toLowerCase();
+        ['/index.html', '/index.htm', '/index.php'].forEach(function (suffix) {
+          if (lp !== '' && lp.lastIndexOf(suffix) !== -1 && lp.lastIndexOf(suffix) === lp.length - suffix.length) {
+            pathname = pathname.slice(0, pathname.length - suffix.length);
+          }
+        });
+        if (pathname === '') {
+          pathname = '/';
+        }
+      }
+      if (opts.removeTrailingSlash && pathname.length > 1 && pathname.charAt(pathname.length - 1) === '/') {
+        pathname = pathname.slice(0, -1);
+      }
+
+      var scheme = '';
+      if (url.protocol === 'https:') {
+        scheme = opts.preserveHttps ? 'https://' : '';
+      } else if (url.protocol === 'http:') {
+        scheme = opts.removeHttp ? '' : 'http://';
+      } else {
+        scheme = opts.preserveHttps ? 'https://' : '';
+      }
+
+      var hostOut = host;
+      if (opts.removeWww && hostOut.slice(0, 4) === 'www.') {
+        hostOut = hostOut.slice(4);
+      }
+      if (opts.lowercaseDomains) {
+        hostOut = hostOut.toLowerCase();
+      }
+
+      var search = '';
+      if (params.length > 0) {
+        search = '?' + params.map(function (p) {
+          return encodeURIComponent(p[0]) + '=' + encodeURIComponent(p[1]);
+        }).join('&');
+      }
+      var hash = url.hash;
+
+      return {
+        valid: true,
+        original: raw,
+        cleaned: scheme + hostOut + pathname + search + hash
+      };
+    }
+
+    function setFeedback(msg) {
+      feedbackEl.textContent = msg;
+      feedbackEl.hidden = !msg;
+    }
+
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(function () {
+        setFeedback('Copied.');
+        setTimeout(function () { setFeedback(''); }, 1500);
+      }, function () {
+        setFeedback('Copy failed.');
+      });
+    }
+
+    function render() {
+      var opts = getOpts();
+      var lines = urlInput.value.split('\n');
+      resultsBody.innerHTML = '';
+      lastCleaned = [];
+      var validCount = 0;
+      var invalidCount = 0;
+
+      lines.forEach(function (line) {
+        var res = cleanUrl(line, opts);
+        if (res.empty) return;
+
+        var tr = document.createElement('tr');
+
+        var tdOrig = document.createElement('td');
+        tdOrig.textContent = res.original;
+        tr.appendChild(tdOrig);
+
+        var tdClean = document.createElement('td');
+        if (!res.valid) {
+          tdClean.textContent = res.error || 'Invalid URL';
+          tdClean.style.color = 'var(--destructive)';
+          invalidCount++;
+        } else {
+          validCount++;
+          lastCleaned.push(res.cleaned);
+
+          var cleanDiv = document.createElement('div');
+          cleanDiv.className = 'clean-url';
+          cleanDiv.textContent = res.cleaned;
+          tdClean.appendChild(cleanDiv);
+
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn-ghost';
+          btn.textContent = 'Copy';
+          btn.title = 'Copy cleaned URL';
+          btn.addEventListener('click', function () {
+            copyText(res.cleaned);
+          });
+          tdClean.appendChild(btn);
+        }
+        tr.appendChild(tdClean);
+        resultsBody.appendChild(tr);
+      });
+
+      if (validCount === 0 && invalidCount === 0) {
+        setFeedback('');
+      } else {
+        var msg = validCount + ' URL(s) cleaned';
+        if (invalidCount) msg += ' (' + invalidCount + ' invalid)';
+        setFeedback(msg);
+      }
+
+      copyAllBtn.disabled = lastCleaned.length === 0;
+      downloadBtn.disabled = lastCleaned.length === 0;
+    }
+
+    function copyAll() {
+      if (lastCleaned.length === 0) return;
+      navigator.clipboard.writeText(lastCleaned.join('\n')).then(function () {
+        setFeedback('Copied ' + lastCleaned.length + ' URL(s).');
+        setTimeout(function () { setFeedback(''); }, 1500);
+      }, function () {
+        setFeedback('Copy failed.');
+      });
+    }
+
+    function download() {
+      if (lastCleaned.length === 0) return;
+      var blob = new Blob([lastCleaned.join('\n') + '\n'], { type: 'text/plain' });
+      var blobUrl = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = blobUrl;
+      a.download = 'url-cleaned-urls.txt';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(blobUrl);
+    }
+
+    urlInput.addEventListener('input', render);
+    [optRemoveWww, optRemoveHttp, optRemoveTracking, optRemoveIndex, optRemoveTrailingSlash, optLowercase, optPreserveHttps].forEach(function (el) {
+      el.addEventListener('change', render);
+    });
+    customTrackingInput.addEventListener('input', render);
+
+    copyAllBtn.addEventListener('click', copyAll);
+    clearBtn.addEventListener('click', function () {
+      urlInput.value = '';
+      resultsBody.innerHTML = '';
+      lastCleaned = [];
+      setFeedback('');
+      copyAllBtn.disabled = true;
+      downloadBtn.disabled = true;
+    });
+    downloadBtn.addEventListener('click', download);
+
+    render();
+  </script>
+
+</body>
+</html>
