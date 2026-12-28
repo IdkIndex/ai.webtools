@@ -24,8 +24,13 @@
     .hsc-name { font-weight: 600; }
     .hsc-status { font-size: 11px; padding: 2px 6px; border-radius: var(--radius-xs); background: var(--muted); }
     .hsc-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-    .hsc-item .hsc-more { padding: 0 12px 12px; }
+    .hsc-item > summary::after { content: ""; width: 8px; height: 8px; margin-left: auto; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); transition: transform .2s ease; }
+    .hsc-item[open] > summary::after { transform: rotate(225deg) translateY(-2px); }
+    .hsc-item .hsc-more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .25s ease; }
+    .hsc-item[open] .hsc-more { grid-template-rows: 1fr; }
+    .hsc-more-inner { overflow: hidden; min-height: 0; padding: 0 12px 12px; }
     .hsc-item .hsc-more p { margin: 6px 0 0; }
+    @media (prefers-reduced-motion: reduce) { .hsc-item > summary::after, .hsc-item .hsc-more { transition: none; } }
     .hsc-empty { text-align: center; padding: 24px; color: var(--text-weak); }
     .toast { position: fixed; bottom: 20px; right: 20px; background: var(--primary); color: #fff; padding: 8px 12px; border-radius: var(--radius); font-size: 13px; }
     [hidden] { display: none !important; }
@@ -115,12 +120,12 @@
         var d = document.createElement('details');
         d.className = 'hsc-item';
         d.innerHTML = '<summary><span class="hsc-code">' + e.code + '</span><span class="hsc-name">' + e.name + '</span><span class="hsc-status">' + e.status + '</span></summary>' +
-          '<div class="hsc-more"><p>Category: ' + e.cat + '</p><p>Status: ' + e.status + '</p><p>Reference: ' + e.rfc + '</p><p>' + e.explanation + '</p>' +
+          '<div class="hsc-more"><div class="hsc-more-inner"><p>Category: ' + e.cat + '</p><p>Status: ' + e.status + '</p><p>Reference: ' + e.rfc + '</p><p>' + e.explanation + '</p>' +
           '<div class="hsc-actions">' +
           '<button type="button" data-copy="code" class="btn-primary">Copy code</button>' +
           '<button type="button" data-copy="name" class="btn-secondary">Copy name</button>' +
           '<button type="button" data-copy="both" class="btn-secondary">Copy code + name</button>' +
-          '</div></div>';
+          '</div></div></div>';
         d.querySelector('[data-copy="code"]').addEventListener('click', function(){ copyText(String(e.code)); });
         d.querySelector('[data-copy="name"]').addEventListener('click', function(){ copyText(e.name); });
         d.querySelector('[data-copy="both"]').addEventListener('click', function(){ copyText(e.code + ' ' + e.name); });
