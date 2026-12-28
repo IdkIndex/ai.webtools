@@ -24,6 +24,9 @@
     .hsc-detail-card { background: var(--card); border-radius: var(--radius-lg); padding: 20px; max-width: 520px; width: 100%; max-height: 80vh; overflow: auto; }
     .hsc-detail-card h3 { font-size: 24px; margin-bottom: 8px; }
     .hsc-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    .hsc-more { margin-top: 12px; }
+    .hsc-more summary { cursor: pointer; font-weight: 600; }
+    .hsc-more p { margin: 8px 0 0; }
     .hsc-empty { text-align: center; padding: 24px; color: var(--text-weak); }
     .toast { position: fixed; bottom: 20px; right: 20px; background: var(--primary); color: #fff; padding: 8px 12px; border-radius: var(--radius); font-size: 13px; }
     [hidden] { display: none !important; }
@@ -48,10 +51,13 @@
     <div class="hsc-detail-card">
       <h3 id="dcode"></h3>
       <p id="dname"></p>
-      <p id="dcat"></p>
-      <p id="dstatus"></p>
-      <p id="drfc"></p>
-      <p id="dexpl"></p>
+      <details class="hsc-more">
+        <summary>More info</summary>
+        <p id="dcat"></p>
+        <p id="dstatus"></p>
+        <p id="drfc"></p>
+        <p id="dexpl"></p>
+      </details>
       <div class="hsc-actions">
         <button id="copyCode" class="btn-primary">Copy code</button>
         <button id="copyName" class="btn-secondary">Copy name</button>
@@ -138,6 +144,7 @@
 
     function openDetail(e) {
       current = e;
+      document.querySelector('.hsc-more').open = false;
       document.getElementById('dcode').textContent = e.code;
       document.getElementById('dname').textContent = e.name;
       document.getElementById('dcat').textContent = 'Category: ' + e.cat;
