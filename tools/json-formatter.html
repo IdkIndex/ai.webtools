@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON Formatter</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .json-editor-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 18px 0;
+    }
+    .json-editor {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .json-editor-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .json-editor-head h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-strong);
+      margin: 0;
+    }
+    .json-count {
+      font-size: 12px;
+      color: var(--text-weak);
+    }
+    textarea.json-area {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      resize: vertical;
+      min-height: 340px;
+    }
+    .json-status {
+      font-size: 12px;
+      font-weight: 600;
+      margin: 0;
+    }
+    .json-status.valid { color: #15803d; }
+    .json-status.invalid { color: #b91c1c; }
+    .indent-group {
+      display: flex;
+      gap: 6px;
+      border: 1px solid var(--border-base);
+      border-radius: var(--radius-md);
+      background: var(--card);
+      padding: 4px;
+    }
+    .indent-group input { display: none; }
+    .indent-group label {
+      font-size: 12px;
+      padding: 7px 12px;
+      cursor: pointer;
+      border-radius: var(--radius-xs);
+      color: var(--text-weak);
+      user-select: none;
+    }
+    .indent-group input:checked + label {
+      background: var(--secondary);
+      color: var(--secondary-foreground);
+      font-weight: 600;
+    }
+    .json-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 18px 0 8px;
+    }
+    .json-actions button {
+      font-size: 13px;
+      padding: 10px 14px;
+    }
+    .json-empty {
+      color: var(--text-weak);
+      font-size: 13px;
+      text-align: center;
+      padding: 40px 20px;
+      border: 1px dashed var(--border-base);
+      border-radius: var(--radius-md);
+      background: var(--muted);
+    }
+    .json-hint {
+      font-size: 12px;
+      color: var(--text-weak);
+      margin-top: 6px;
+      min-height: 18px;
+    }
+    @media (max-width: 640px) {
+      .json-editor-wrap { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="repo-link" href="../index.html">IdkIndex/ai.webtools</a>
+
+  <div class="card json-formatter-card">
+    <div class="topbar">
+      <h2>JSON Formatter</h2>
+      <p class="hint">Format, minify, and validate JSON entirely in your browser. Nothing is sent to any server.</p>
+    </div>
+
+    <div class="json-editor-wrap">
+      <div class="json-editor">
+        <div class="json-editor-head">
+          <h3>Input</h3>
+          <span class="json-count" id="jsonInputCount">0 chars</span>
+        </div>
+        <textarea id="jsonInput" class="json-area" rows="14" spellcheck="false" placeholder="Paste JSON here…"></textarea>
+        <p class="json-status" id="jsonStatus"></p>
+      </div>
+
+      <div class="json-editor">
+        <div class="json-editor-head">
+          <h3>Output</h3>
+          <span class="json-count" id="jsonOutputCount">0 chars</span>
+        </div>
+        <textarea id="jsonOutput" class="json-area" rows="14" spellcheck="false" readonly placeholder="Formatted JSON will appear here."></textarea>
+        <div class="json-empty" id="jsonEmpty" hidden>No output yet. Paste JSON into the input editor and click Format or Minify.</div>
+      </div>
+    </div>
+
+    <div class="indent-group" role="radiogroup" aria-label="Indentation">
+      <input type="radio" name="jsonIndent" id="jsonIndent2" value="2" checked>
+      <label for="jsonIndent2">2 spaces</label>
+      <input type="radio" name="jsonIndent" id="jsonIndent4" value="4">
+      <label for="jsonIndent4">4 spaces</label>
+      <input type="radio" name="jsonIndent" id="jsonIndentTab" value="tab">
+      <label for="jsonIndentTab">Tab</label>
+    </div>
+
+    <div class="json-actions">
+      <button type="button" class="btn-primary" id="jsonBtnFormat">Format</button>
+      <button type="button" class="btn-secondary" id="jsonBtnMinify">Minify</button>
+      <button type="button" class="btn-secondary" id="jsonBtnCopy" disabled>Copy output</button>
+      <button type="button" class="btn-ghost" id="jsonBtnClear">Clear</button>
+      <button type="button" class="btn-ghost" id="jsonBtnSample">Load sample</button>
+      <button type="button" class="btn-secondary" id="jsonBtnDownload" disabled>Download .json</button>
+    </div>
+
+    <p class="json-hint" id="jsonHint"></p>
+
+    <div class="toast" id="jsonToast" hidden></div>
+  </div>
+
+  <script>
+    var jsonInput = document.getElementById('jsonInput');
+    var jsonOutput = document.getElementById('jsonOutput');
+    var jsonStatus = document.getElementById('jsonStatus');
+    var jsonInputCount = document.getElementById('jsonInputCount');
+    var jsonOutputCount = document.getElementById('jsonOutputCount');
+    var jsonEmpty = document.getElementById('jsonEmpty');
+    var jsonHint = document.getElementById('jsonHint');
+    var jsonBtnFormat = document.getElementById('jsonBtnFormat');
+    var jsonBtnMinify = document.getElementById('jsonBtnMinify');
+    var jsonBtnCopy = document.getElementById('jsonBtnCopy');
+    var jsonBtnClear = document.getElementById('jsonBtnClear');
+    var jsonBtnSample = document.getElementById('jsonBtnSample');
+    var jsonBtnDownload = document.getElementById('jsonBtnDownload');
+    var jsonIndent2 = document.getElementById('jsonIndent2');
+    var jsonIndent4 = document.getElementById('jsonIndent4');
+    var jsonIndentTab = document.getElementById('jsonIndentTab');
+    var jsonToast = document.getElementById('jsonToast');
+
+    var toastTimer = null;
+    var lastMode = null;
+
+    var SAMPLE = JSON.stringify({
+      name: "AI Webtools",
+      version: "1.0.0",
+      description: "A collection of small, useful browser tools.",
+      tools: [
+        { name: "Number gen", file: "rng.html" },
+        { name: "URL Cleaner", file: "url-cleaner.html" },
+        { name: "JSON Formatter", file: "json-formatter.html" }
+      ],
+      settings: {
+        theme: "light",
+        indent: 2,
+        notifications: true
+      }
+    }, null, 2);
+
+    function getIndent() {
+      if (jsonIndentTab.checked) return '\t';
+      if (jsonIndent4.checked) return '    ';
+      return '  ';
+    }
+
+    function locateError(text, message) {
+      var match = String(message).match(/\bposition\s*(\d+)/i);
+      var pos = match ? parseInt(match[1], 10) : -1;
+      if (pos < 0 || pos > text.length) return null;
+      var before = text.slice(0, pos);
+      var line = (before.match(/\n/g) || []).length + 1;
+      var column = pos - before.lastIndexOf('\n');
+      return { line: line, column: column };
+    }
+
+    function validate(text) {
+      var trimmed = text.trim();
+      if (trimmed === '') {
+        return { valid: null, empty: true };
+      }
+      try {
+        JSON.parse(text);
+        return { valid: true };
+      } catch (err) {
+        return { valid: false, error: err.message, loc: locateError(text, err.message) };
+      }
+    }
+
+    function updateButtonStates() {
+      var hasOutput = jsonOutput.value.length > 0;
+      jsonBtnCopy.disabled = !hasOutput;
+      jsonBtnDownload.disabled = !hasOutput;
+    }
+
+    function render() {
+      var text = jsonInput.value;
+      var result = validate(text);
+
+      jsonInputCount.textContent = text.length + ' char' + (text.length === 1 ? '' : 's');
+
+      if (result.empty) {
+        jsonStatus.textContent = '';
+        jsonStatus.className = 'json-status';
+        jsonBtnFormat.disabled = true;
+        jsonBtnMinify.disabled = true;
+        jsonHint.textContent = 'Paste JSON into the input editor to get started.';
+        return;
+      }
+
+      if (result.valid) {
+        jsonStatus.textContent = 'Valid JSON';
+        jsonStatus.className = 'json-status valid';
+        jsonBtnFormat.disabled = false;
+        jsonBtnMinify.disabled = false;
+        jsonHint.textContent = '';
+      } else {
+        var msg = 'Invalid JSON: ' + result.error;
+        if (result.loc) {
+          msg += ' (line ' + result.loc.line + ', column ' + result.loc.column + ')';
+        }
+        jsonStatus.textContent = msg;
+        jsonStatus.className = 'json-status invalid';
+        jsonBtnFormat.disabled = true;
+        jsonBtnMinify.disabled = true;
+        jsonHint.textContent = 'Fix the errors above before formatting.';
+      }
+    }
+
+    function transform(mode) {
+      var text = jsonInput.value;
+      var result = validate(text);
+      if (!result.valid) return;
+
+      var out;
+      if (mode === 'minify') {
+        out = JSON.stringify(JSON.parse(text));
+      } else {
+        out = JSON.stringify(JSON.parse(text), null, getIndent());
+      }
+
+      jsonOutput.value = out;
+      jsonOutputCount.textContent = out.length + ' char' + (out.length === 1 ? '' : 's');
+      jsonEmpty.hidden = true;
+      lastMode = mode;
+      updateButtonStates();
+    }
+
+    function showToast(msg) {
+      jsonToast.textContent = msg;
+      jsonToast.hidden = false;
+      jsonToast.classList.remove('hide');
+      void jsonToast.offsetWidth;
+      jsonToast.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        jsonToast.classList.remove('show');
+        jsonToast.classList.add('hide');
+        setTimeout(function () { jsonToast.hidden = true; }, 300);
+      }, 1800);
+    }
+
+    jsonBtnFormat.addEventListener('click', function () { transform('format'); });
+    jsonBtnMinify.addEventListener('click', function () { transform('minify'); });
+
+    jsonBtnCopy.addEventListener('click', function () {
+      var out = jsonOutput.value;
+      if (out.length === 0) return;
+      navigator.clipboard.writeText(out).then(function () {
+        showToast('Output copied.');
+      }, function () {
+        showToast('Copy failed.');
+      });
+    });
+
+    jsonBtnDownload.addEventListener('click', function () {
+      var out = jsonOutput.value;
+      if (out.length === 0) return;
+      var blob = new Blob([out], { type: 'application/json' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = 'formatted.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+
+    jsonBtnClear.addEventListener('click', function () {
+      jsonInput.value = '';
+      jsonOutput.value = '';
+      jsonEmpty.hidden = true;
+      jsonOutputCount.textContent = '0 chars';
+      lastMode = null;
+      updateButtonStates();
+      render();
+      jsonInput.focus();
+    });
+
+    jsonBtnSample.addEventListener('click', function () {
+      jsonInput.value = SAMPLE;
+      render();
+      jsonInput.focus();
+    });
+
+    [jsonIndent2, jsonIndent4, jsonIndentTab].forEach(function (el) {
+      el.addEventListener('change', function () {
+        if (lastMode && jsonOutput.value.length > 0) {
+          transform(lastMode);
+        }
+      });
+    });
+
+    jsonInput.addEventListener('input', render);
+
+    render();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTTP Status Code Lookup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .hsc { max-width: 900px; margin: 0 auto; }
+    .hsc-search { width: 100%; padding: 10px 12px; margin: 12px 0; border: 1px solid var(--border); border-radius: var(--radius); font-size: 14px; }
+    .hsc-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+    .hsc-filters button { padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--secondary); cursor: pointer; font-size: 13px; }
+    .hsc-filters button.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .hsc-sort { margin: 8px 0; }
+    .hsc-list { list-style: none; margin-top: 12px; }
+    .hsc-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 6px; cursor: pointer; }
+    .hsc-code { font-family: var(--font-mono); font-size: 18px; font-weight: 700; color: var(--primary); min-width: 48px; }
+    .hsc-name { font-weight: 600; }
+    .hsc-status { font-size: 11px; padding: 2px 6px; border-radius: var(--radius-xs); background: var(--muted); }
+    .hsc-detail { position: fixed; inset: 0; background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; padding: 16px; }
+    .hsc-detail-card { background: var(--card); border-radius: var(--radius-lg); padding: 20px; max-width: 520px; width: 100%; max-height: 80vh; overflow: auto; }
+    .hsc-detail-card h3 { font-size: 24px; margin-bottom: 8px; }
+    .hsc-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    .hsc-empty { text-align: center; padding: 24px; color: var(--text-weak); }
+    .toast { position: fixed; bottom: 20px; right: 20px; background: var(--primary); color: #fff; padding: 8px 12px; border-radius: var(--radius); font-size: 13px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <a class="repo-link" href="../index.html">IdkIndex/ai.webtools</a>
+  <div class="card hsc">
+    <h2>HTTP Status Code Lookup</h2>
+    <p>Searchable reference of HTTP status codes from the IANA registry.</p>
+    <input id="search" class="hsc-search" type="text" placeholder="Search code, name, description..." aria-label="Search">
+    <div class="hsc-filters" id="cats"></div>
+    <div class="hsc-filters" id="statuses"></div>
+    <div class="hsc-sort">
+      <label>Sort: <select id="sort"><option value="asc">Ascending</option><option value="desc">Descending</option></select></label>
+      <button id="reset" type="button" class="btn-ghost">Reset filters</button>
+    </div>
+    <ul class="hsc-list" id="list"></ul>
+    <p class="hsc-empty" id="empty" hidden>No matching status codes.</p>
+  </div>
+  <div class="hsc-detail" id="detail" hidden>
+    <div class="hsc-detail-card">
+      <h3 id="dcode"></h3>
+      <p id="dname"></p>
+      <p id="dcat"></p>
+      <p id="dstatus"></p>
+      <p id="drfc"></p>
+      <p id="dexpl"></p>
+      <div class="hsc-actions">
+        <button id="copyCode" class="btn-primary">Copy code</button>
+        <button id="copyName" class="btn-secondary">Copy name</button>
+        <button id="copyBoth" class="btn-secondary">Copy code + name</button>
+        <button id="closeDetail" class="btn-ghost">Close</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" hidden></div>
+  <script src="http-status-codes-data.js"></script>
+  <script>
+    var data = window.HTTP_STATUS_CODES || [];
+    var searchEl = document.getElementById('search');
+    var listEl = document.getElementById('list');
+    var emptyEl = document.getElementById('empty');
+    var catsEl = document.getElementById('cats');
+    var statusesEl = document.getElementById('statuses');
+    var sortEl = document.getElementById('sort');
+    var detailEl = document.getElementById('detail');
+    var toastEl = document.getElementById('toast');
+
+    var state = { cat: 'All', status: 'All', sort: 'asc', query: '' };
+    var current = null;
+
+    var categories = ['All','1xx','2xx','3xx','4xx','5xx'];
+    var catLabels = {'All':'All','1xx':'1xx Informational','2xx':'2xx Success','3xx':'3xx Redirection','4xx':'4xx Client Error','5xx':'5xx Server Error'};
+    var statuses = ['All','Active','Temporary','Unused','Obsoleted'];
+
+    function countCat(c, st, q) {
+      return data.filter(function(e){
+        if (c !== 'All' && e.cat !== c) return false;
+        if (st !== 'All' && e.status !== st) return false;
+        if (q) {
+          var t = (e.code + ' ' + e.name + ' ' + e.explanation + ' ' + e.status).toLowerCase();
+          if (t.indexOf(q.toLowerCase()) === -1) return false;
+        }
+        return true;
+      }).length;
+    }
+
+    function renderFilters() {
+      catsEl.innerHTML = '';
+      categories.forEach(function(c){
+        var b = document.createElement('button');
+        b.textContent = catLabels[c] + ' (' + countCat(c, state.status, state.query) + ')';
+        if (state.cat === c) b.classList.add('active');
+        b.addEventListener('click', function(){ state.cat = c; render(); });
+        catsEl.appendChild(b);
+      });
+      statusesEl.innerHTML = '';
+      statuses.forEach(function(s){
+        var b = document.createElement('button');
+        b.textContent = s + ' (' + countCat(state.cat, s, state.query) + ')';
+        if (state.status === s) b.classList.add('active');
+        b.addEventListener('click', function(){ state.status = s; render(); });
+        statusesEl.appendChild(b);
+      });
+    }
+
+    function render() {
+      state.query = searchEl.value.trim();
+      renderFilters();
+      var filtered = data.filter(function(e){
+        if (state.cat !== 'All' && e.cat !== state.cat) return false;
+        if (state.status !== 'All' && e.status !== state.status) return false;
+        if (state.query) {
+          var t = (e.code + ' ' + e.name + ' ' + e.explanation + ' ' + e.status + ' ' + e.rfc).toLowerCase();
+          if (t.indexOf(state.query.toLowerCase()) === -1) return false;
+        }
+        return true;
+      });
+      filtered.sort(function(a,b){ return state.sort === 'asc' ? a.code - b.code : b.code - a.code; });
+      listEl.innerHTML = '';
+      if (filtered.length === 0) { emptyEl.hidden = false; return; }
+      emptyEl.hidden = true;
+      filtered.forEach(function(e){
+        var li = document.createElement('li');
+        li.className = 'hsc-item';
+        li.innerHTML = '<span class="hsc-code">' + e.code + '</span><span class="hsc-name">' + e.name + '</span><span class="hsc-status">' + e.status + '</span>';
+        li.addEventListener('click', function(){ openDetail(e); });
+        listEl.appendChild(li);
+      });
+    }
+
+    function openDetail(e) {
+      current = e;
+      document.getElementById('dcode').textContent = e.code;
+      document.getElementById('dname').textContent = e.name;
+      document.getElementById('dcat').textContent = 'Category: ' + e.cat;
+      document.getElementById('dstatus').textContent = 'Status: ' + e.status;
+      document.getElementById('drfc').textContent = 'Reference: ' + e.rfc;
+      document.getElementById('dexpl').textContent = e.explanation;
+      detailEl.hidden = false;
+    }
+
+    function closeDetail() { detailEl.hidden = true; current = null; }
+    document.getElementById('closeDetail').addEventListener('click', closeDetail);
+    detailEl.addEventListener('click', function(ev){ if (ev.target === detailEl) closeDetail(); });
+
+    function showToast(msg) {
+      toastEl.textContent = msg; toastEl.hidden = false;
+      setTimeout(function(){ toastEl.hidden = true; }, 1200);
+    }
+    function copyText(t) { navigator.clipboard.writeText(t).then(function(){ showToast('Copied'); }); }
+
+    document.getElementById('copyCode').addEventListener('click', function(){ if(current) copyText(String(current.code)); });
+    document.getElementById('copyName').addEventListener('click', function(){ if(current) copyText(current.name); });
+    document.getElementById('copyBoth').addEventListener('click', function(){ if(current) copyText(current.code + ' ' + current.name); });
+
+    searchEl.addEventListener('input', render);
+    sortEl.addEventListener('change', function(){ state.sort = sortEl.value; render(); });
+    document.getElementById('reset').addEventListener('click', function(){
+      state = { cat: 'All', status: 'All', sort: 'asc', query: '' };
+      searchEl.value = ''; sortEl.value = 'asc'; render();
+    });
+
+    render();
+  </script>
+</body>
+</html>
