@@ -16,17 +16,16 @@
     .hsc-filters button.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .hsc-sort { margin: 8px 0; }
     .hsc-list { list-style: none; margin-top: 12px; }
-    .hsc-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 6px; cursor: pointer; }
+    .hsc-item { border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 6px; }
+    .hsc-item > summary { display: flex; align-items: center; gap: 12px; padding: 10px 12px; cursor: pointer; list-style: none; }
+    .hsc-item > summary::-webkit-details-marker { display: none; }
+    .hsc-item[open] { background: var(--secondary); }
     .hsc-code { font-family: var(--font-mono); font-size: 18px; font-weight: 700; color: var(--primary); min-width: 48px; }
     .hsc-name { font-weight: 600; }
     .hsc-status { font-size: 11px; padding: 2px 6px; border-radius: var(--radius-xs); background: var(--muted); }
-    .hsc-detail { position: fixed; inset: 0; background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; padding: 16px; }
-    .hsc-detail-card { background: var(--card); border-radius: var(--radius-lg); padding: 20px; max-width: 520px; width: 100%; max-height: 80vh; overflow: auto; }
-    .hsc-detail-card h3 { font-size: 24px; margin-bottom: 8px; }
     .hsc-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-    .hsc-more { margin-top: 12px; }
-    .hsc-more summary { cursor: pointer; font-weight: 600; }
-    .hsc-more p { margin: 8px 0 0; }
+    .hsc-item .hsc-more { padding: 0 12px 12px; }
+    .hsc-item .hsc-more p { margin: 6px 0 0; }
     .hsc-empty { text-align: center; padding: 24px; color: var(--text-weak); }
     .toast { position: fixed; bottom: 20px; right: 20px; background: var(--primary); color: #fff; padding: 8px 12px; border-radius: var(--radius); font-size: 13px; }
     [hidden] { display: none !important; }
@@ -44,27 +43,8 @@
       <label>Sort: <select id="sort"><option value="asc">Ascending</option><option value="desc">Descending</option></select></label>
       <button id="reset" type="button" class="btn-ghost">Reset filters</button>
     </div>
-    <ul class="hsc-list" id="list"></ul>
+    <div class="hsc-list" id="list"></div>
     <p class="hsc-empty" id="empty" hidden>No matching status codes.</p>
-  </div>
-  <div class="hsc-detail" id="detail" hidden>
-    <div class="hsc-detail-card">
-      <h3 id="dcode"></h3>
-      <p id="dname"></p>
-      <details class="hsc-more">
-        <summary>More info</summary>
-        <p id="dcat"></p>
-        <p id="dstatus"></p>
-        <p id="drfc"></p>
-        <p id="dexpl"></p>
-      </details>
-      <div class="hsc-actions">
-        <button id="copyCode" class="btn-primary">Copy code</button>
-        <button id="copyName" class="btn-secondary">Copy name</button>
-        <button id="copyBoth" class="btn-secondary">Copy code + name</button>
-        <button id="closeDetail" class="btn-ghost">Close</button>
-      </div>
-    </div>
   </div>
   <div class="toast" id="toast" hidden></div>
   <script src="http-status-codes-data.js"></script>
@@ -76,11 +56,9 @@
     var catsEl = document.getElementById('cats');
     var statusesEl = document.getElementById('statuses');
     var sortEl = document.getElementById('sort');
-    var detailEl = document.getElementById('detail');
     var toastEl = document.getElementById('toast');
 
     var state = { cat: 'All', status: 'All', sort: 'asc', query: '' };
-    var current = null;
 
     var categories = ['All','1xx','2xx','3xx','4xx','5xx'];
     var catLabels = {'All':'All','1xx':'1xx Informational','2xx':'2xx Success','3xx':'3xx Redirection','4xx':'4xx Client Error','5xx':'5xx Server Error'};
@@ -134,39 +112,27 @@
       if (filtered.length === 0) { emptyEl.hidden = false; return; }
       emptyEl.hidden = true;
       filtered.forEach(function(e){
-        var li = document.createElement('li');
-        li.className = 'hsc-item';
-        li.innerHTML = '<span class="hsc-code">' + e.code + '</span><span class="hsc-name">' + e.name + '</span><span class="hsc-status">' + e.status + '</span>';
-        li.addEventListener('click', function(){ openDetail(e); });
-        listEl.appendChild(li);
+        var d = document.createElement('details');
+        d.className = 'hsc-item';
+        d.innerHTML = '<summary><span class="hsc-code">' + e.code + '</span><span class="hsc-name">' + e.name + '</span><span class="hsc-status">' + e.status + '</span></summary>' +
+          '<div class="hsc-more"><p>Category: ' + e.cat + '</p><p>Status: ' + e.status + '</p><p>Reference: ' + e.rfc + '</p><p>' + e.explanation + '</p>' +
+          '<div class="hsc-actions">' +
+          '<button type="button" data-copy="code" class="btn-primary">Copy code</button>' +
+          '<button type="button" data-copy="name" class="btn-secondary">Copy name</button>' +
+          '<button type="button" data-copy="both" class="btn-secondary">Copy code + name</button>' +
+          '</div></div>';
+        d.querySelector('[data-copy="code"]').addEventListener('click', function(){ copyText(String(e.code)); });
+        d.querySelector('[data-copy="name"]').addEventListener('click', function(){ copyText(e.name); });
+        d.querySelector('[data-copy="both"]').addEventListener('click', function(){ copyText(e.code + ' ' + e.name); });
+        listEl.appendChild(d);
       });
     }
-
-    function openDetail(e) {
-      current = e;
-      document.querySelector('.hsc-more').open = false;
-      document.getElementById('dcode').textContent = e.code;
-      document.getElementById('dname').textContent = e.name;
-      document.getElementById('dcat').textContent = 'Category: ' + e.cat;
-      document.getElementById('dstatus').textContent = 'Status: ' + e.status;
-      document.getElementById('drfc').textContent = 'Reference: ' + e.rfc;
-      document.getElementById('dexpl').textContent = e.explanation;
-      detailEl.hidden = false;
-    }
-
-    function closeDetail() { detailEl.hidden = true; current = null; }
-    document.getElementById('closeDetail').addEventListener('click', closeDetail);
-    detailEl.addEventListener('click', function(ev){ if (ev.target === detailEl) closeDetail(); });
 
     function showToast(msg) {
       toastEl.textContent = msg; toastEl.hidden = false;
       setTimeout(function(){ toastEl.hidden = true; }, 1200);
     }
     function copyText(t) { navigator.clipboard.writeText(t).then(function(){ showToast('Copied'); }); }
-
-    document.getElementById('copyCode').addEventListener('click', function(){ if(current) copyText(String(current.code)); });
-    document.getElementById('copyName').addEventListener('click', function(){ if(current) copyText(current.name); });
-    document.getElementById('copyBoth').addEventListener('click', function(){ if(current) copyText(current.code + ' ' + current.name); });
 
     searchEl.addEventListener('input', render);
     sortEl.addEventListener('change', function(){ state.sort = sortEl.value; render(); });
