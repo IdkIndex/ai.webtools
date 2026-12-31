@@ -1,0 +1,2513 @@
+{
+  "block": "Hiragana",
+  "start": "U+3040",
+  "end": "U+309F",
+  "version": "18.0.0",
+  "record_count": 96,
+  "assigned_count": 93,
+  "private_use_count": 0,
+  "unassigned_count": 3,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": null,
+      "code": "U+3040",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hiragana",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぁ",
+      "code": "U+3041",
+      "name": "HIRAGANA LETTER SMALL A",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "あ",
+      "code": "U+3042",
+      "name": "HIRAGANA LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぃ",
+      "code": "U+3043",
+      "name": "HIRAGANA LETTER SMALL I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "い",
+      "code": "U+3044",
+      "name": "HIRAGANA LETTER I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぅ",
+      "code": "U+3045",
+      "name": "HIRAGANA LETTER SMALL U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "う",
+      "code": "U+3046",
+      "name": "HIRAGANA LETTER U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぇ",
+      "code": "U+3047",
+      "name": "HIRAGANA LETTER SMALL E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "え",
+      "code": "U+3048",
+      "name": "HIRAGANA LETTER E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぉ",
+      "code": "U+3049",
+      "name": "HIRAGANA LETTER SMALL O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "お",
+      "code": "U+304A",
+      "name": "HIRAGANA LETTER O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "か",
+      "code": "U+304B",
+      "name": "HIRAGANA LETTER KA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "が",
+      "code": "U+304C",
+      "name": "HIRAGANA LETTER GA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "き",
+      "code": "U+304D",
+      "name": "HIRAGANA LETTER KI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぎ",
+      "code": "U+304E",
+      "name": "HIRAGANA LETTER GI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "く",
+      "code": "U+304F",
+      "name": "HIRAGANA LETTER KU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぐ",
+      "code": "U+3050",
+      "name": "HIRAGANA LETTER GU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "け",
+      "code": "U+3051",
+      "name": "HIRAGANA LETTER KE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "げ",
+      "code": "U+3052",
+      "name": "HIRAGANA LETTER GE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "こ",
+      "code": "U+3053",
+      "name": "HIRAGANA LETTER KO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ご",
+      "code": "U+3054",
+      "name": "HIRAGANA LETTER GO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "さ",
+      "code": "U+3055",
+      "name": "HIRAGANA LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ざ",
+      "code": "U+3056",
+      "name": "HIRAGANA LETTER ZA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "し",
+      "code": "U+3057",
+      "name": "HIRAGANA LETTER SI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "じ",
+      "code": "U+3058",
+      "name": "HIRAGANA LETTER ZI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "す",
+      "code": "U+3059",
+      "name": "HIRAGANA LETTER SU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ず",
+      "code": "U+305A",
+      "name": "HIRAGANA LETTER ZU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "せ",
+      "code": "U+305B",
+      "name": "HIRAGANA LETTER SE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぜ",
+      "code": "U+305C",
+      "name": "HIRAGANA LETTER ZE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "そ",
+      "code": "U+305D",
+      "name": "HIRAGANA LETTER SO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぞ",
+      "code": "U+305E",
+      "name": "HIRAGANA LETTER ZO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "た",
+      "code": "U+305F",
+      "name": "HIRAGANA LETTER TA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "だ",
+      "code": "U+3060",
+      "name": "HIRAGANA LETTER DA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ち",
+      "code": "U+3061",
+      "name": "HIRAGANA LETTER TI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぢ",
+      "code": "U+3062",
+      "name": "HIRAGANA LETTER DI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "っ",
+      "code": "U+3063",
+      "name": "HIRAGANA LETTER SMALL TU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "つ",
+      "code": "U+3064",
+      "name": "HIRAGANA LETTER TU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "づ",
+      "code": "U+3065",
+      "name": "HIRAGANA LETTER DU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "て",
+      "code": "U+3066",
+      "name": "HIRAGANA LETTER TE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "で",
+      "code": "U+3067",
+      "name": "HIRAGANA LETTER DE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "と",
+      "code": "U+3068",
+      "name": "HIRAGANA LETTER TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ど",
+      "code": "U+3069",
+      "name": "HIRAGANA LETTER DO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "な",
+      "code": "U+306A",
+      "name": "HIRAGANA LETTER NA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "に",
+      "code": "U+306B",
+      "name": "HIRAGANA LETTER NI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぬ",
+      "code": "U+306C",
+      "name": "HIRAGANA LETTER NU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ね",
+      "code": "U+306D",
+      "name": "HIRAGANA LETTER NE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "の",
+      "code": "U+306E",
+      "name": "HIRAGANA LETTER NO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "は",
+      "code": "U+306F",
+      "name": "HIRAGANA LETTER HA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ば",
+      "code": "U+3070",
+      "name": "HIRAGANA LETTER BA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぱ",
+      "code": "U+3071",
+      "name": "HIRAGANA LETTER PA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ひ",
+      "code": "U+3072",
+      "name": "HIRAGANA LETTER HI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "び",
+      "code": "U+3073",
+      "name": "HIRAGANA LETTER BI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぴ",
+      "code": "U+3074",
+      "name": "HIRAGANA LETTER PI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ふ",
+      "code": "U+3075",
+      "name": "HIRAGANA LETTER HU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぶ",
+      "code": "U+3076",
+      "name": "HIRAGANA LETTER BU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぷ",
+      "code": "U+3077",
+      "name": "HIRAGANA LETTER PU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "へ",
+      "code": "U+3078",
+      "name": "HIRAGANA LETTER HE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "べ",
+      "code": "U+3079",
+      "name": "HIRAGANA LETTER BE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぺ",
+      "code": "U+307A",
+      "name": "HIRAGANA LETTER PE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ほ",
+      "code": "U+307B",
+      "name": "HIRAGANA LETTER HO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぼ",
+      "code": "U+307C",
+      "name": "HIRAGANA LETTER BO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ぽ",
+      "code": "U+307D",
+      "name": "HIRAGANA LETTER PO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ま",
+      "code": "U+307E",
+      "name": "HIRAGANA LETTER MA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "み",
+      "code": "U+307F",
+      "name": "HIRAGANA LETTER MI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "む",
+      "code": "U+3080",
+      "name": "HIRAGANA LETTER MU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "め",
+      "code": "U+3081",
+      "name": "HIRAGANA LETTER ME",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "も",
+      "code": "U+3082",
+      "name": "HIRAGANA LETTER MO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゃ",
+      "code": "U+3083",
+      "name": "HIRAGANA LETTER SMALL YA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "や",
+      "code": "U+3084",
+      "name": "HIRAGANA LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゅ",
+      "code": "U+3085",
+      "name": "HIRAGANA LETTER SMALL YU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゆ",
+      "code": "U+3086",
+      "name": "HIRAGANA LETTER YU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ょ",
+      "code": "U+3087",
+      "name": "HIRAGANA LETTER SMALL YO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "よ",
+      "code": "U+3088",
+      "name": "HIRAGANA LETTER YO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ら",
+      "code": "U+3089",
+      "name": "HIRAGANA LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "り",
+      "code": "U+308A",
+      "name": "HIRAGANA LETTER RI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "る",
+      "code": "U+308B",
+      "name": "HIRAGANA LETTER RU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "れ",
+      "code": "U+308C",
+      "name": "HIRAGANA LETTER RE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ろ",
+      "code": "U+308D",
+      "name": "HIRAGANA LETTER RO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゎ",
+      "code": "U+308E",
+      "name": "HIRAGANA LETTER SMALL WA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "わ",
+      "code": "U+308F",
+      "name": "HIRAGANA LETTER WA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゐ",
+      "code": "U+3090",
+      "name": "HIRAGANA LETTER WI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゑ",
+      "code": "U+3091",
+      "name": "HIRAGANA LETTER WE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "を",
+      "code": "U+3092",
+      "name": "HIRAGANA LETTER WO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ん",
+      "code": "U+3093",
+      "name": "HIRAGANA LETTER N",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゔ",
+      "code": "U+3094",
+      "name": "HIRAGANA LETTER VU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゕ",
+      "code": "U+3095",
+      "name": "HIRAGANA LETTER SMALL KA",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゖ",
+      "code": "U+3096",
+      "name": "HIRAGANA LETTER SMALL KE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+3097",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hiragana",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+3098",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hiragana",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "゙",
+      "code": "U+3099",
+      "name": "COMBINING KATAKANA-HIRAGANA VOICED SOUND MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Hira",
+        "Kana"
+      ],
+      "block": "Hiragana",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/3099.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "゚",
+      "code": "U+309A",
+      "name": "COMBINING KATAKANA-HIRAGANA SEMI-VOICED SOUND MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Hira",
+        "Kana"
+      ],
+      "block": "Hiragana",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/309A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "゛",
+      "code": "U+309B",
+      "name": "KATAKANA-HIRAGANA VOICED SOUND MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Hira",
+        "Kana"
+      ],
+      "block": "Hiragana",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/309B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "゜",
+      "code": "U+309C",
+      "name": "KATAKANA-HIRAGANA SEMI-VOICED SOUND MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Hira",
+        "Kana"
+      ],
+      "block": "Hiragana",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/309C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゝ",
+      "code": "U+309D",
+      "name": "HIRAGANA ITERATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゞ",
+      "code": "U+309E",
+      "name": "HIRAGANA VOICED ITERATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ゟ",
+      "code": "U+309F",
+      "name": "HIRAGANA DIGRAPH YORI",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Hiragana"
+      ],
+      "block": "Hiragana",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

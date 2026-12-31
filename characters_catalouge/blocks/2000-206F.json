@@ -1,0 +1,2974 @@
+{
+  "block": "General Punctuation",
+  "start": "U+2000",
+  "end": "U+206F",
+  "version": "18.0.0",
+  "record_count": 112,
+  "assigned_count": 111,
+  "private_use_count": 0,
+  "unassigned_count": 1,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": " ",
+      "code": "U+2000",
+      "name": "EN QUAD",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2000.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2001",
+      "name": "EM QUAD",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2001.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2002",
+      "name": "EN SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2002.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2003",
+      "name": "EM SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2003.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2004",
+      "name": "THREE-PER-EM SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2004.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2005",
+      "name": "FOUR-PER-EM SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2005.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2006",
+      "name": "SIX-PER-EM SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2006.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2007",
+      "name": "FIGURE SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2007.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2008",
+      "name": "PUNCTUATION SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2008.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2009",
+      "name": "THIN SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/2009.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+200A",
+      "name": "HAIR SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/200A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "​",
+      "code": "U+200B",
+      "name": "ZERO WIDTH SPACE",
+      "aliases": [
+        "ZWSP"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/200B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‌",
+      "code": "U+200C",
+      "name": "ZERO WIDTH NON-JOINER",
+      "aliases": [
+        "ZWNJ"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/200C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‍",
+      "code": "U+200D",
+      "name": "ZERO WIDTH JOINER",
+      "aliases": [
+        "ZWJ"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/200D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‎",
+      "code": "U+200E",
+      "name": "LEFT-TO-RIGHT MARK",
+      "aliases": [
+        "LRM"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/200E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‏",
+      "code": "U+200F",
+      "name": "RIGHT-TO-LEFT MARK",
+      "aliases": [
+        "RLM"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/200F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‐",
+      "code": "U+2010",
+      "name": "HYPHEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2010.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‑",
+      "code": "U+2011",
+      "name": "NON-BREAKING HYPHEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2011.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‒",
+      "code": "U+2012",
+      "name": "FIGURE DASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2012.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "–",
+      "code": "U+2013",
+      "name": "EN DASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2013.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "—",
+      "code": "U+2014",
+      "name": "EM DASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2014.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "―",
+      "code": "U+2015",
+      "name": "HORIZONTAL BAR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2015.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‖",
+      "code": "U+2016",
+      "name": "DOUBLE VERTICAL LINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2016.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‗",
+      "code": "U+2017",
+      "name": "DOUBLE LOW LINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2017.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‘",
+      "code": "U+2018",
+      "name": "LEFT SINGLE QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pi",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2018.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "’",
+      "code": "U+2019",
+      "name": "RIGHT SINGLE QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pf",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2019.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‚",
+      "code": "U+201A",
+      "name": "SINGLE LOW-9 QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/201A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‛",
+      "code": "U+201B",
+      "name": "SINGLE HIGH-REVERSED-9 QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pi",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/201B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "“",
+      "code": "U+201C",
+      "name": "LEFT DOUBLE QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pi",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/201C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "”",
+      "code": "U+201D",
+      "name": "RIGHT DOUBLE QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pf",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/201D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "„",
+      "code": "U+201E",
+      "name": "DOUBLE LOW-9 QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/201E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‟",
+      "code": "U+201F",
+      "name": "DOUBLE HIGH-REVERSED-9 QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pi",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/201F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "†",
+      "code": "U+2020",
+      "name": "DAGGER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2020.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‡",
+      "code": "U+2021",
+      "name": "DOUBLE DAGGER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2021.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "•",
+      "code": "U+2022",
+      "name": "BULLET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2022.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‣",
+      "code": "U+2023",
+      "name": "TRIANGULAR BULLET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2023.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "․",
+      "code": "U+2024",
+      "name": "ONE DOT LEADER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2024.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‥",
+      "code": "U+2025",
+      "name": "TWO DOT LEADER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2025.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "…",
+      "code": "U+2026",
+      "name": "HORIZONTAL ELLIPSIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2026.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‧",
+      "code": "U+2027",
+      "name": "HYPHENATION POINT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2027.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2028",
+      "name": "LINE SEPARATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zl",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Separator character.",
+      "image": "images/symbols/2028.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+2029",
+      "name": "PARAGRAPH SEPARATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zp",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Separator character.",
+      "image": "images/symbols/2029.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‪",
+      "code": "U+202A",
+      "name": "LEFT-TO-RIGHT EMBEDDING",
+      "aliases": [
+        "LRE"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/202A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‫",
+      "code": "U+202B",
+      "name": "RIGHT-TO-LEFT EMBEDDING",
+      "aliases": [
+        "RLE"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/202B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‬",
+      "code": "U+202C",
+      "name": "POP DIRECTIONAL FORMATTING",
+      "aliases": [
+        "PDF"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/202C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‭",
+      "code": "U+202D",
+      "name": "LEFT-TO-RIGHT OVERRIDE",
+      "aliases": [
+        "LRO"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/202D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‮",
+      "code": "U+202E",
+      "name": "RIGHT-TO-LEFT OVERRIDE",
+      "aliases": [
+        "RLO"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/202E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+202F",
+      "name": "NARROW NO-BREAK SPACE",
+      "aliases": [
+        "NNBSP"
+      ],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common",
+        "Latn",
+        "Mong",
+        "Phag"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/202F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‰",
+      "code": "U+2030",
+      "name": "PER MILLE SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2030.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‱",
+      "code": "U+2031",
+      "name": "PER TEN THOUSAND SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2031.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "′",
+      "code": "U+2032",
+      "name": "PRIME",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2032.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "″",
+      "code": "U+2033",
+      "name": "DOUBLE PRIME",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2033.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‴",
+      "code": "U+2034",
+      "name": "TRIPLE PRIME",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2034.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‵",
+      "code": "U+2035",
+      "name": "REVERSED PRIME",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2035.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‶",
+      "code": "U+2036",
+      "name": "REVERSED DOUBLE PRIME",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2036.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‷",
+      "code": "U+2037",
+      "name": "REVERSED TRIPLE PRIME",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2037.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‸",
+      "code": "U+2038",
+      "name": "CARET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2038.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‹",
+      "code": "U+2039",
+      "name": "SINGLE LEFT-POINTING ANGLE QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pi",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2039.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "›",
+      "code": "U+203A",
+      "name": "SINGLE RIGHT-POINTING ANGLE QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pf",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/203A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "※",
+      "code": "U+203B",
+      "name": "REFERENCE MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/203B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‼",
+      "code": "U+203C",
+      "name": "DOUBLE EXCLAMATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/203C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‽",
+      "code": "U+203D",
+      "name": "INTERROBANG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/203D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‾",
+      "code": "U+203E",
+      "name": "OVERLINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/203E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "‿",
+      "code": "U+203F",
+      "name": "UNDERTIE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pc",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/203F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁀",
+      "code": "U+2040",
+      "name": "CHARACTER TIE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pc",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2040.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁁",
+      "code": "U+2041",
+      "name": "CARET INSERTION POINT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2041.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁂",
+      "code": "U+2042",
+      "name": "ASTERISM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2042.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁃",
+      "code": "U+2043",
+      "name": "HYPHEN BULLET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2043.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁄",
+      "code": "U+2044",
+      "name": "FRACTION SLASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2044.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁅",
+      "code": "U+2045",
+      "name": "LEFT SQUARE BRACKET WITH QUILL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2045.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁆",
+      "code": "U+2046",
+      "name": "RIGHT SQUARE BRACKET WITH QUILL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2046.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁇",
+      "code": "U+2047",
+      "name": "DOUBLE QUESTION MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2047.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁈",
+      "code": "U+2048",
+      "name": "QUESTION EXCLAMATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2048.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁉",
+      "code": "U+2049",
+      "name": "EXCLAMATION QUESTION MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2049.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁊",
+      "code": "U+204A",
+      "name": "TIRONIAN SIGN ET",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/204A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁋",
+      "code": "U+204B",
+      "name": "REVERSED PILCROW SIGN",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/204B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁌",
+      "code": "U+204C",
+      "name": "BLACK LEFTWARDS BULLET",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/204C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁍",
+      "code": "U+204D",
+      "name": "BLACK RIGHTWARDS BULLET",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/204D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁎",
+      "code": "U+204E",
+      "name": "LOW ASTERISK",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/204E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁏",
+      "code": "U+204F",
+      "name": "REVERSED SEMICOLON",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Adlm",
+        "Arab"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/204F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁐",
+      "code": "U+2050",
+      "name": "CLOSE UP",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2050.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁑",
+      "code": "U+2051",
+      "name": "TWO ASTERISKS ALIGNED VERTICALLY",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2051.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁒",
+      "code": "U+2052",
+      "name": "COMMERCIAL MINUS SIGN",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2052.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁓",
+      "code": "U+2053",
+      "name": "SWUNG DASH",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2053.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁔",
+      "code": "U+2054",
+      "name": "INVERTED UNDERTIE",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Pc",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2054.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁕",
+      "code": "U+2055",
+      "name": "FLOWER PUNCTUATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2055.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁖",
+      "code": "U+2056",
+      "name": "THREE DOT PUNCTUATION",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2056.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁗",
+      "code": "U+2057",
+      "name": "QUADRUPLE PRIME",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2057.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁘",
+      "code": "U+2058",
+      "name": "FOUR DOT PUNCTUATION",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2058.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁙",
+      "code": "U+2059",
+      "name": "FIVE DOT PUNCTUATION",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/2059.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁚",
+      "code": "U+205A",
+      "name": "TWO DOT PUNCTUATION",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Cari",
+        "Geor",
+        "Glag",
+        "Hung",
+        "Lyci",
+        "Orkh"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/205A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁛",
+      "code": "U+205B",
+      "name": "FOUR DOT MARK",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/205B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁜",
+      "code": "U+205C",
+      "name": "DOTTED CROSS",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/205C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁝",
+      "code": "U+205D",
+      "name": "TRICOLON",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Cari",
+        "Grek",
+        "Hung",
+        "Mero"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/205D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁞",
+      "code": "U+205E",
+      "name": "VERTICAL FOUR DOTS",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/205E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+205F",
+      "name": "MEDIUM MATHEMATICAL SPACE",
+      "aliases": [
+        "MMSP"
+      ],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/205F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁠",
+      "code": "U+2060",
+      "name": "WORD JOINER",
+      "aliases": [
+        "WJ"
+      ],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/2060.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁡",
+      "code": "U+2061",
+      "name": "FUNCTION APPLICATION",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/2061.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁢",
+      "code": "U+2062",
+      "name": "INVISIBLE TIMES",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/2062.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁣",
+      "code": "U+2063",
+      "name": "INVISIBLE SEPARATOR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/2063.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁤",
+      "code": "U+2064",
+      "name": "INVISIBLE PLUS",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/2064.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+2065",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "General Punctuation",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁦",
+      "code": "U+2066",
+      "name": "LEFT-TO-RIGHT ISOLATE",
+      "aliases": [
+        "LRI"
+      ],
+      "added_on": "Unicode 6.3",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/2066.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁧",
+      "code": "U+2067",
+      "name": "RIGHT-TO-LEFT ISOLATE",
+      "aliases": [
+        "RLI"
+      ],
+      "added_on": "Unicode 6.3",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/2067.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁨",
+      "code": "U+2068",
+      "name": "FIRST STRONG ISOLATE",
+      "aliases": [
+        "FSI"
+      ],
+      "added_on": "Unicode 6.3",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/2068.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁩",
+      "code": "U+2069",
+      "name": "POP DIRECTIONAL ISOLATE",
+      "aliases": [
+        "PDI"
+      ],
+      "added_on": "Unicode 6.3",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/2069.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁪",
+      "code": "U+206A",
+      "name": "INHIBIT SYMMETRIC SWAPPING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/206A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁫",
+      "code": "U+206B",
+      "name": "ACTIVATE SYMMETRIC SWAPPING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/206B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁬",
+      "code": "U+206C",
+      "name": "INHIBIT ARABIC FORM SHAPING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/206C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁭",
+      "code": "U+206D",
+      "name": "ACTIVATE ARABIC FORM SHAPING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/206D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁮",
+      "code": "U+206E",
+      "name": "NATIONAL DIGIT SHAPES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/206E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⁯",
+      "code": "U+206F",
+      "name": "NOMINAL DIGIT SHAPES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "General Punctuation",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/206F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

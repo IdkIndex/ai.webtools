@@ -1,0 +1,857 @@
+{
+  "block": "CJK Compatibility Forms",
+  "start": "U+FE30",
+  "end": "U+FE4F",
+  "version": "18.0.0",
+  "record_count": 32,
+  "assigned_count": 32,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "︰",
+      "code": "U+FE30",
+      "name": "PRESENTATION FORM FOR VERTICAL TWO DOT LEADER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE30.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︱",
+      "code": "U+FE31",
+      "name": "PRESENTATION FORM FOR VERTICAL EM DASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE31.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︲",
+      "code": "U+FE32",
+      "name": "PRESENTATION FORM FOR VERTICAL EN DASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE32.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︳",
+      "code": "U+FE33",
+      "name": "PRESENTATION FORM FOR VERTICAL LOW LINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pc",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE33.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︴",
+      "code": "U+FE34",
+      "name": "PRESENTATION FORM FOR VERTICAL WAVY LOW LINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pc",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE34.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︵",
+      "code": "U+FE35",
+      "name": "PRESENTATION FORM FOR VERTICAL LEFT PARENTHESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE35.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︶",
+      "code": "U+FE36",
+      "name": "PRESENTATION FORM FOR VERTICAL RIGHT PARENTHESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE36.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︷",
+      "code": "U+FE37",
+      "name": "PRESENTATION FORM FOR VERTICAL LEFT CURLY BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE37.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︸",
+      "code": "U+FE38",
+      "name": "PRESENTATION FORM FOR VERTICAL RIGHT CURLY BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE38.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︹",
+      "code": "U+FE39",
+      "name": "PRESENTATION FORM FOR VERTICAL LEFT TORTOISE SHELL BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE39.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︺",
+      "code": "U+FE3A",
+      "name": "PRESENTATION FORM FOR VERTICAL RIGHT TORTOISE SHELL BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE3A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︻",
+      "code": "U+FE3B",
+      "name": "PRESENTATION FORM FOR VERTICAL LEFT BLACK LENTICULAR BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE3B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︼",
+      "code": "U+FE3C",
+      "name": "PRESENTATION FORM FOR VERTICAL RIGHT BLACK LENTICULAR BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE3C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︽",
+      "code": "U+FE3D",
+      "name": "PRESENTATION FORM FOR VERTICAL LEFT DOUBLE ANGLE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE3D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︾",
+      "code": "U+FE3E",
+      "name": "PRESENTATION FORM FOR VERTICAL RIGHT DOUBLE ANGLE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE3E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "︿",
+      "code": "U+FE3F",
+      "name": "PRESENTATION FORM FOR VERTICAL LEFT ANGLE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE3F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹀",
+      "code": "U+FE40",
+      "name": "PRESENTATION FORM FOR VERTICAL RIGHT ANGLE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE40.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹁",
+      "code": "U+FE41",
+      "name": "PRESENTATION FORM FOR VERTICAL LEFT CORNER BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE41.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹂",
+      "code": "U+FE42",
+      "name": "PRESENTATION FORM FOR VERTICAL RIGHT CORNER BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE42.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹃",
+      "code": "U+FE43",
+      "name": "PRESENTATION FORM FOR VERTICAL LEFT WHITE CORNER BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE43.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹄",
+      "code": "U+FE44",
+      "name": "PRESENTATION FORM FOR VERTICAL RIGHT WHITE CORNER BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE44.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹅",
+      "code": "U+FE45",
+      "name": "SESAME DOT",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE45.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹆",
+      "code": "U+FE46",
+      "name": "WHITE SESAME DOT",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE46.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹇",
+      "code": "U+FE47",
+      "name": "PRESENTATION FORM FOR VERTICAL LEFT SQUARE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE47.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹈",
+      "code": "U+FE48",
+      "name": "PRESENTATION FORM FOR VERTICAL RIGHT SQUARE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE48.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹉",
+      "code": "U+FE49",
+      "name": "DASHED OVERLINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE49.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹊",
+      "code": "U+FE4A",
+      "name": "CENTRELINE OVERLINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE4A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹋",
+      "code": "U+FE4B",
+      "name": "WAVY OVERLINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE4B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹌",
+      "code": "U+FE4C",
+      "name": "DOUBLE WAVY OVERLINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE4C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹍",
+      "code": "U+FE4D",
+      "name": "DASHED LOW LINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pc",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE4D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹎",
+      "code": "U+FE4E",
+      "name": "CENTRELINE LOW LINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pc",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE4E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "﹏",
+      "code": "U+FE4F",
+      "name": "WAVY LOW LINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pc",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Compatibility Forms",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/FE4F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2091 @@
+{
+  "block": "Syriac",
+  "start": "U+0700",
+  "end": "U+074F",
+  "version": "18.0.0",
+  "record_count": 80,
+  "assigned_count": 77,
+  "private_use_count": 0,
+  "unassigned_count": 3,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "܀",
+      "code": "U+0700",
+      "name": "SYRIAC END OF PARAGRAPH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0700.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܁",
+      "code": "U+0701",
+      "name": "SYRIAC SUPRALINEAR FULL STOP",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0701.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܂",
+      "code": "U+0702",
+      "name": "SYRIAC SUBLINEAR FULL STOP",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0702.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܃",
+      "code": "U+0703",
+      "name": "SYRIAC SUPRALINEAR COLON",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0703.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܄",
+      "code": "U+0704",
+      "name": "SYRIAC SUBLINEAR COLON",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0704.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܅",
+      "code": "U+0705",
+      "name": "SYRIAC HORIZONTAL COLON",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0705.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܆",
+      "code": "U+0706",
+      "name": "SYRIAC COLON SKEWED LEFT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0706.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܇",
+      "code": "U+0707",
+      "name": "SYRIAC COLON SKEWED RIGHT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0707.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܈",
+      "code": "U+0708",
+      "name": "SYRIAC SUPRALINEAR COLON SKEWED LEFT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0708.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܉",
+      "code": "U+0709",
+      "name": "SYRIAC SUBLINEAR COLON SKEWED RIGHT",
+      "aliases": [
+        "SYRIAC SUBLINEAR COLON SKEWED LEFT"
+      ],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0709.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܊",
+      "code": "U+070A",
+      "name": "SYRIAC CONTRACTION",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/070A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܋",
+      "code": "U+070B",
+      "name": "SYRIAC HARKLEAN OBELUS",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/070B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܌",
+      "code": "U+070C",
+      "name": "SYRIAC HARKLEAN METOBELUS",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/070C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܍",
+      "code": "U+070D",
+      "name": "SYRIAC HARKLEAN ASTERISCUS",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Punctuation character.",
+      "image": "images/historic/070D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+070E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Syriac",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "܏",
+      "code": "U+070F",
+      "name": "SYRIAC ABBREVIATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/070F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܐ",
+      "code": "U+0710",
+      "name": "SYRIAC LETTER ALAPH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܑ",
+      "code": "U+0711",
+      "name": "SYRIAC LETTER SUPERSCRIPT ALAPH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0711.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܒ",
+      "code": "U+0712",
+      "name": "SYRIAC LETTER BETH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܓ",
+      "code": "U+0713",
+      "name": "SYRIAC LETTER GAMAL",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܔ",
+      "code": "U+0714",
+      "name": "SYRIAC LETTER GAMAL GARSHUNI",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܕ",
+      "code": "U+0715",
+      "name": "SYRIAC LETTER DALATH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܖ",
+      "code": "U+0716",
+      "name": "SYRIAC LETTER DOTLESS DALATH RISH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܗ",
+      "code": "U+0717",
+      "name": "SYRIAC LETTER HE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܘ",
+      "code": "U+0718",
+      "name": "SYRIAC LETTER WAW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܙ",
+      "code": "U+0719",
+      "name": "SYRIAC LETTER ZAIN",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܚ",
+      "code": "U+071A",
+      "name": "SYRIAC LETTER HETH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܛ",
+      "code": "U+071B",
+      "name": "SYRIAC LETTER TETH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܜ",
+      "code": "U+071C",
+      "name": "SYRIAC LETTER TETH GARSHUNI",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܝ",
+      "code": "U+071D",
+      "name": "SYRIAC LETTER YUDH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܞ",
+      "code": "U+071E",
+      "name": "SYRIAC LETTER YUDH HE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܟ",
+      "code": "U+071F",
+      "name": "SYRIAC LETTER KAPH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܠ",
+      "code": "U+0720",
+      "name": "SYRIAC LETTER LAMADH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܡ",
+      "code": "U+0721",
+      "name": "SYRIAC LETTER MIM",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܢ",
+      "code": "U+0722",
+      "name": "SYRIAC LETTER NUN",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܣ",
+      "code": "U+0723",
+      "name": "SYRIAC LETTER SEMKATH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܤ",
+      "code": "U+0724",
+      "name": "SYRIAC LETTER FINAL SEMKATH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܥ",
+      "code": "U+0725",
+      "name": "SYRIAC LETTER E",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܦ",
+      "code": "U+0726",
+      "name": "SYRIAC LETTER PE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܧ",
+      "code": "U+0727",
+      "name": "SYRIAC LETTER REVERSED PE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܨ",
+      "code": "U+0728",
+      "name": "SYRIAC LETTER SADHE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܩ",
+      "code": "U+0729",
+      "name": "SYRIAC LETTER QAPH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܪ",
+      "code": "U+072A",
+      "name": "SYRIAC LETTER RISH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܫ",
+      "code": "U+072B",
+      "name": "SYRIAC LETTER SHIN",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܬ",
+      "code": "U+072C",
+      "name": "SYRIAC LETTER TAW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܭ",
+      "code": "U+072D",
+      "name": "SYRIAC LETTER PERSIAN BHETH",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܮ",
+      "code": "U+072E",
+      "name": "SYRIAC LETTER PERSIAN GHAMAL",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܯ",
+      "code": "U+072F",
+      "name": "SYRIAC LETTER PERSIAN DHALATH",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܰ",
+      "code": "U+0730",
+      "name": "SYRIAC PTHAHA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0730.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܱ",
+      "code": "U+0731",
+      "name": "SYRIAC PTHAHA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0731.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܲ",
+      "code": "U+0732",
+      "name": "SYRIAC PTHAHA DOTTED",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0732.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܳ",
+      "code": "U+0733",
+      "name": "SYRIAC ZQAPHA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0733.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܴ",
+      "code": "U+0734",
+      "name": "SYRIAC ZQAPHA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0734.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܵ",
+      "code": "U+0735",
+      "name": "SYRIAC ZQAPHA DOTTED",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0735.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܶ",
+      "code": "U+0736",
+      "name": "SYRIAC RBASA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0736.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܷ",
+      "code": "U+0737",
+      "name": "SYRIAC RBASA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0737.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܸ",
+      "code": "U+0738",
+      "name": "SYRIAC DOTTED ZLAMA HORIZONTAL",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0738.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܹ",
+      "code": "U+0739",
+      "name": "SYRIAC DOTTED ZLAMA ANGULAR",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0739.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܺ",
+      "code": "U+073A",
+      "name": "SYRIAC HBASA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/073A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܻ",
+      "code": "U+073B",
+      "name": "SYRIAC HBASA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/073B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܼ",
+      "code": "U+073C",
+      "name": "SYRIAC HBASA-ESASA DOTTED",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/073C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܽ",
+      "code": "U+073D",
+      "name": "SYRIAC ESASA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/073D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܾ",
+      "code": "U+073E",
+      "name": "SYRIAC ESASA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/073E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ܿ",
+      "code": "U+073F",
+      "name": "SYRIAC RWAHA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/073F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݀",
+      "code": "U+0740",
+      "name": "SYRIAC FEMININE DOT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0740.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݁",
+      "code": "U+0741",
+      "name": "SYRIAC QUSHSHAYA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0741.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݂",
+      "code": "U+0742",
+      "name": "SYRIAC RUKKAKHA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0742.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݃",
+      "code": "U+0743",
+      "name": "SYRIAC TWO VERTICAL DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0743.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݄",
+      "code": "U+0744",
+      "name": "SYRIAC TWO VERTICAL DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0744.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݅",
+      "code": "U+0745",
+      "name": "SYRIAC THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0745.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݆",
+      "code": "U+0746",
+      "name": "SYRIAC THREE DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0746.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݇",
+      "code": "U+0747",
+      "name": "SYRIAC OBLIQUE LINE ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0747.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݈",
+      "code": "U+0748",
+      "name": "SYRIAC OBLIQUE LINE BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0748.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݉",
+      "code": "U+0749",
+      "name": "SYRIAC MUSIC",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0749.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "݊",
+      "code": "U+074A",
+      "name": "SYRIAC BARREKH",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/074A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+074B",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Syriac",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+074C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Syriac",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ݍ",
+      "code": "U+074D",
+      "name": "SYRIAC LETTER SOGDIAN ZHAIN",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ݎ",
+      "code": "U+074E",
+      "name": "SYRIAC LETTER SOGDIAN KHAPH",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ݏ",
+      "code": "U+074F",
+      "name": "SYRIAC LETTER SOGDIAN FE",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Syriac"
+      ],
+      "block": "Syriac",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

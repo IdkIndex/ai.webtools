@@ -1,0 +1,3309 @@
+{
+  "block": "Bengali",
+  "start": "U+0980",
+  "end": "U+09FF",
+  "version": "18.0.0",
+  "record_count": 128,
+  "assigned_count": 96,
+  "private_use_count": 0,
+  "unassigned_count": 32,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "ঀ",
+      "code": "U+0980",
+      "name": "BENGALI ANJI",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঁ",
+      "code": "U+0981",
+      "name": "BENGALI SIGN CANDRABINDU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0981.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ং",
+      "code": "U+0982",
+      "name": "BENGALI SIGN ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0982.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঃ",
+      "code": "U+0983",
+      "name": "BENGALI SIGN VISARGA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0983.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0984",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "অ",
+      "code": "U+0985",
+      "name": "BENGALI LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "আ",
+      "code": "U+0986",
+      "name": "BENGALI LETTER AA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ই",
+      "code": "U+0987",
+      "name": "BENGALI LETTER I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঈ",
+      "code": "U+0988",
+      "name": "BENGALI LETTER II",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "উ",
+      "code": "U+0989",
+      "name": "BENGALI LETTER U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঊ",
+      "code": "U+098A",
+      "name": "BENGALI LETTER UU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঋ",
+      "code": "U+098B",
+      "name": "BENGALI LETTER VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঌ",
+      "code": "U+098C",
+      "name": "BENGALI LETTER VOCALIC L",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+098D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+098E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "এ",
+      "code": "U+098F",
+      "name": "BENGALI LETTER E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঐ",
+      "code": "U+0990",
+      "name": "BENGALI LETTER AI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0991",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0992",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ও",
+      "code": "U+0993",
+      "name": "BENGALI LETTER O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঔ",
+      "code": "U+0994",
+      "name": "BENGALI LETTER AU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ক",
+      "code": "U+0995",
+      "name": "BENGALI LETTER KA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "খ",
+      "code": "U+0996",
+      "name": "BENGALI LETTER KHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "গ",
+      "code": "U+0997",
+      "name": "BENGALI LETTER GA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঘ",
+      "code": "U+0998",
+      "name": "BENGALI LETTER GHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঙ",
+      "code": "U+0999",
+      "name": "BENGALI LETTER NGA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "চ",
+      "code": "U+099A",
+      "name": "BENGALI LETTER CA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ছ",
+      "code": "U+099B",
+      "name": "BENGALI LETTER CHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "জ",
+      "code": "U+099C",
+      "name": "BENGALI LETTER JA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঝ",
+      "code": "U+099D",
+      "name": "BENGALI LETTER JHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঞ",
+      "code": "U+099E",
+      "name": "BENGALI LETTER NYA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ট",
+      "code": "U+099F",
+      "name": "BENGALI LETTER TTA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঠ",
+      "code": "U+09A0",
+      "name": "BENGALI LETTER TTHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ড",
+      "code": "U+09A1",
+      "name": "BENGALI LETTER DDA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঢ",
+      "code": "U+09A2",
+      "name": "BENGALI LETTER DDHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ণ",
+      "code": "U+09A3",
+      "name": "BENGALI LETTER NNA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ত",
+      "code": "U+09A4",
+      "name": "BENGALI LETTER TA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "থ",
+      "code": "U+09A5",
+      "name": "BENGALI LETTER THA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "দ",
+      "code": "U+09A6",
+      "name": "BENGALI LETTER DA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ধ",
+      "code": "U+09A7",
+      "name": "BENGALI LETTER DHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ন",
+      "code": "U+09A8",
+      "name": "BENGALI LETTER NA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09A9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "প",
+      "code": "U+09AA",
+      "name": "BENGALI LETTER PA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ফ",
+      "code": "U+09AB",
+      "name": "BENGALI LETTER PHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ব",
+      "code": "U+09AC",
+      "name": "BENGALI LETTER BA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ভ",
+      "code": "U+09AD",
+      "name": "BENGALI LETTER BHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ম",
+      "code": "U+09AE",
+      "name": "BENGALI LETTER MA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "য",
+      "code": "U+09AF",
+      "name": "BENGALI LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "র",
+      "code": "U+09B0",
+      "name": "BENGALI LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09B1",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ল",
+      "code": "U+09B2",
+      "name": "BENGALI LETTER LA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09B3",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09B4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09B5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "শ",
+      "code": "U+09B6",
+      "name": "BENGALI LETTER SHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ষ",
+      "code": "U+09B7",
+      "name": "BENGALI LETTER SSA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "স",
+      "code": "U+09B8",
+      "name": "BENGALI LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "হ",
+      "code": "U+09B9",
+      "name": "BENGALI LETTER HA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09BA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09BB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "়",
+      "code": "U+09BC",
+      "name": "BENGALI SIGN NUKTA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09BC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঽ",
+      "code": "U+09BD",
+      "name": "BENGALI SIGN AVAGRAHA",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "া",
+      "code": "U+09BE",
+      "name": "BENGALI VOWEL SIGN AA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09BE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ি",
+      "code": "U+09BF",
+      "name": "BENGALI VOWEL SIGN I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09BF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ী",
+      "code": "U+09C0",
+      "name": "BENGALI VOWEL SIGN II",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09C0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ু",
+      "code": "U+09C1",
+      "name": "BENGALI VOWEL SIGN U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09C1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ূ",
+      "code": "U+09C2",
+      "name": "BENGALI VOWEL SIGN UU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09C2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৃ",
+      "code": "U+09C3",
+      "name": "BENGALI VOWEL SIGN VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09C3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৄ",
+      "code": "U+09C4",
+      "name": "BENGALI VOWEL SIGN VOCALIC RR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09C4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09C5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09C6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ে",
+      "code": "U+09C7",
+      "name": "BENGALI VOWEL SIGN E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09C7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৈ",
+      "code": "U+09C8",
+      "name": "BENGALI VOWEL SIGN AI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09C8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09C9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09CA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ো",
+      "code": "U+09CB",
+      "name": "BENGALI VOWEL SIGN O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09CB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৌ",
+      "code": "U+09CC",
+      "name": "BENGALI VOWEL SIGN AU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09CC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "্",
+      "code": "U+09CD",
+      "name": "BENGALI SIGN VIRAMA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09CD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৎ",
+      "code": "U+09CE",
+      "name": "BENGALI LETTER KHANDA TA",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09CF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09D0",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09D1",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09D2",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09D3",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09D4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09D5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09D6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৗ",
+      "code": "U+09D7",
+      "name": "BENGALI AU LENGTH MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09D7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09D8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09D9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09DA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09DB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ড়",
+      "code": "U+09DC",
+      "name": "BENGALI LETTER RRA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ঢ়",
+      "code": "U+09DD",
+      "name": "BENGALI LETTER RHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09DE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "য়",
+      "code": "U+09DF",
+      "name": "BENGALI LETTER YYA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৠ",
+      "code": "U+09E0",
+      "name": "BENGALI LETTER VOCALIC RR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৡ",
+      "code": "U+09E1",
+      "name": "BENGALI LETTER VOCALIC LL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৢ",
+      "code": "U+09E2",
+      "name": "BENGALI VOWEL SIGN VOCALIC L",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09E2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৣ",
+      "code": "U+09E3",
+      "name": "BENGALI VOWEL SIGN VOCALIC LL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09E3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09E4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09E5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "০",
+      "code": "U+09E6",
+      "name": "BENGALI DIGIT ZERO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "১",
+      "code": "U+09E7",
+      "name": "BENGALI DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "২",
+      "code": "U+09E8",
+      "name": "BENGALI DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৩",
+      "code": "U+09E9",
+      "name": "BENGALI DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৪",
+      "code": "U+09EA",
+      "name": "BENGALI DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৫",
+      "code": "U+09EB",
+      "name": "BENGALI DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৬",
+      "code": "U+09EC",
+      "name": "BENGALI DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৭",
+      "code": "U+09ED",
+      "name": "BENGALI DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৮",
+      "code": "U+09EE",
+      "name": "BENGALI DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৯",
+      "code": "U+09EF",
+      "name": "BENGALI DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali",
+        "Beng",
+        "Cakm",
+        "Sylo"
+      ],
+      "block": "Bengali",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৰ",
+      "code": "U+09F0",
+      "name": "BENGALI LETTER RA WITH MIDDLE DIAGONAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৱ",
+      "code": "U+09F1",
+      "name": "BENGALI LETTER RA WITH LOWER DIAGONAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৲",
+      "code": "U+09F2",
+      "name": "BENGALI RUPEE MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sc",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Currency symbol.",
+      "image": "images/historic/09F2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৳",
+      "code": "U+09F3",
+      "name": "BENGALI RUPEE SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sc",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Currency symbol.",
+      "image": "images/historic/09F3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৴",
+      "code": "U+09F4",
+      "name": "BENGALI CURRENCY NUMERATOR ONE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৵",
+      "code": "U+09F5",
+      "name": "BENGALI CURRENCY NUMERATOR TWO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৶",
+      "code": "U+09F6",
+      "name": "BENGALI CURRENCY NUMERATOR THREE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৷",
+      "code": "U+09F7",
+      "name": "BENGALI CURRENCY NUMERATOR FOUR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৸",
+      "code": "U+09F8",
+      "name": "BENGALI CURRENCY NUMERATOR ONE LESS THAN THE DENOMINATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৹",
+      "code": "U+09F9",
+      "name": "BENGALI CURRENCY DENOMINATOR SIXTEEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৺",
+      "code": "U+09FA",
+      "name": "BENGALI ISSHAR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other symbol.",
+      "image": "images/historic/09FA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৻",
+      "code": "U+09FB",
+      "name": "BENGALI GANDA MARK",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Sc",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Currency symbol.",
+      "image": "images/historic/09FB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ৼ",
+      "code": "U+09FC",
+      "name": "BENGALI LETTER VEDIC ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৽",
+      "code": "U+09FD",
+      "name": "BENGALI ABBREVIATION SIGN",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Punctuation character.",
+      "image": "images/historic/09FD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "৾",
+      "code": "U+09FE",
+      "name": "BENGALI SANDHI MARK",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Bengali"
+      ],
+      "block": "Bengali",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/09FE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+09FF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Bengali",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

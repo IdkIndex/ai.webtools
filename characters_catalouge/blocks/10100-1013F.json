@@ -1,0 +1,1826 @@
+{
+  "block": "Aegean Numbers",
+  "start": "U+10100",
+  "end": "U+1013F",
+  "version": "18.0.0",
+  "record_count": 64,
+  "assigned_count": 57,
+  "private_use_count": 0,
+  "unassigned_count": 7,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "𐄀",
+      "code": "U+10100",
+      "name": "AEGEAN WORD SEPARATOR LINE",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Cpmn",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/10100.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄁",
+      "code": "U+10101",
+      "name": "AEGEAN WORD SEPARATOR DOT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Cpmn",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/10101.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄂",
+      "code": "U+10102",
+      "name": "AEGEAN CHECK MARK",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/10102.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10103",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Aegean Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10104",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Aegean Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10105",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Aegean Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10106",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Aegean Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄇",
+      "code": "U+10107",
+      "name": "AEGEAN NUMBER ONE",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄈",
+      "code": "U+10108",
+      "name": "AEGEAN NUMBER TWO",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄉",
+      "code": "U+10109",
+      "name": "AEGEAN NUMBER THREE",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄊",
+      "code": "U+1010A",
+      "name": "AEGEAN NUMBER FOUR",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄋",
+      "code": "U+1010B",
+      "name": "AEGEAN NUMBER FIVE",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄌",
+      "code": "U+1010C",
+      "name": "AEGEAN NUMBER SIX",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄍",
+      "code": "U+1010D",
+      "name": "AEGEAN NUMBER SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄎",
+      "code": "U+1010E",
+      "name": "AEGEAN NUMBER EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄏",
+      "code": "U+1010F",
+      "name": "AEGEAN NUMBER NINE",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄐",
+      "code": "U+10110",
+      "name": "AEGEAN NUMBER TEN",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄑",
+      "code": "U+10111",
+      "name": "AEGEAN NUMBER TWENTY",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄒",
+      "code": "U+10112",
+      "name": "AEGEAN NUMBER THIRTY",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄓",
+      "code": "U+10113",
+      "name": "AEGEAN NUMBER FORTY",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄔",
+      "code": "U+10114",
+      "name": "AEGEAN NUMBER FIFTY",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄕",
+      "code": "U+10115",
+      "name": "AEGEAN NUMBER SIXTY",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄖",
+      "code": "U+10116",
+      "name": "AEGEAN NUMBER SEVENTY",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄗",
+      "code": "U+10117",
+      "name": "AEGEAN NUMBER EIGHTY",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄘",
+      "code": "U+10118",
+      "name": "AEGEAN NUMBER NINETY",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄙",
+      "code": "U+10119",
+      "name": "AEGEAN NUMBER ONE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄚",
+      "code": "U+1011A",
+      "name": "AEGEAN NUMBER TWO HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄛",
+      "code": "U+1011B",
+      "name": "AEGEAN NUMBER THREE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄜",
+      "code": "U+1011C",
+      "name": "AEGEAN NUMBER FOUR HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄝",
+      "code": "U+1011D",
+      "name": "AEGEAN NUMBER FIVE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄞",
+      "code": "U+1011E",
+      "name": "AEGEAN NUMBER SIX HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄟",
+      "code": "U+1011F",
+      "name": "AEGEAN NUMBER SEVEN HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄠",
+      "code": "U+10120",
+      "name": "AEGEAN NUMBER EIGHT HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄡",
+      "code": "U+10121",
+      "name": "AEGEAN NUMBER NINE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄢",
+      "code": "U+10122",
+      "name": "AEGEAN NUMBER ONE THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄣",
+      "code": "U+10123",
+      "name": "AEGEAN NUMBER TWO THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄤",
+      "code": "U+10124",
+      "name": "AEGEAN NUMBER THREE THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄥",
+      "code": "U+10125",
+      "name": "AEGEAN NUMBER FOUR THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄦",
+      "code": "U+10126",
+      "name": "AEGEAN NUMBER FIVE THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄧",
+      "code": "U+10127",
+      "name": "AEGEAN NUMBER SIX THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄨",
+      "code": "U+10128",
+      "name": "AEGEAN NUMBER SEVEN THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄩",
+      "code": "U+10129",
+      "name": "AEGEAN NUMBER EIGHT THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄪",
+      "code": "U+1012A",
+      "name": "AEGEAN NUMBER NINE THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄫",
+      "code": "U+1012B",
+      "name": "AEGEAN NUMBER TEN THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄬",
+      "code": "U+1012C",
+      "name": "AEGEAN NUMBER TWENTY THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄭",
+      "code": "U+1012D",
+      "name": "AEGEAN NUMBER THIRTY THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄮",
+      "code": "U+1012E",
+      "name": "AEGEAN NUMBER FORTY THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄯",
+      "code": "U+1012F",
+      "name": "AEGEAN NUMBER FIFTY THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄰",
+      "code": "U+10130",
+      "name": "AEGEAN NUMBER SIXTY THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄱",
+      "code": "U+10131",
+      "name": "AEGEAN NUMBER SEVENTY THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄲",
+      "code": "U+10132",
+      "name": "AEGEAN NUMBER EIGHTY THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄳",
+      "code": "U+10133",
+      "name": "AEGEAN NUMBER NINETY THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Lina",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10134",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Aegean Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10135",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Aegean Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10136",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Aegean Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄷",
+      "code": "U+10137",
+      "name": "AEGEAN WEIGHT BASE UNIT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10137.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄸",
+      "code": "U+10138",
+      "name": "AEGEAN WEIGHT FIRST SUBUNIT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10138.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄹",
+      "code": "U+10139",
+      "name": "AEGEAN WEIGHT SECOND SUBUNIT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10139.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄺",
+      "code": "U+1013A",
+      "name": "AEGEAN WEIGHT THIRD SUBUNIT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other symbol.",
+      "image": "images/symbols/1013A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄻",
+      "code": "U+1013B",
+      "name": "AEGEAN WEIGHT FOURTH SUBUNIT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other symbol.",
+      "image": "images/symbols/1013B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄼",
+      "code": "U+1013C",
+      "name": "AEGEAN DRY MEASURE FIRST SUBUNIT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other symbol.",
+      "image": "images/symbols/1013C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄽",
+      "code": "U+1013D",
+      "name": "AEGEAN LIQUID MEASURE FIRST SUBUNIT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other symbol.",
+      "image": "images/symbols/1013D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄾",
+      "code": "U+1013E",
+      "name": "AEGEAN MEASURE SECOND SUBUNIT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other symbol.",
+      "image": "images/symbols/1013E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐄿",
+      "code": "U+1013F",
+      "name": "AEGEAN MEASURE THIRD SUBUNIT",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Cprt",
+        "Linb"
+      ],
+      "block": "Aegean Numbers",
+      "detail": "Other symbol.",
+      "image": "images/symbols/1013F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

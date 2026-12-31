@@ -1,0 +1,1243 @@
+{
+  "block": "Egyptian Hieroglyph Format Controls",
+  "start": "U+13430",
+  "end": "U+1345F",
+  "version": "18.0.0",
+  "record_count": 48,
+  "assigned_count": 38,
+  "private_use_count": 0,
+  "unassigned_count": 10,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "𓐰",
+      "code": "U+13430",
+      "name": "EGYPTIAN HIEROGLYPH VERTICAL JOINER",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13430.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐱",
+      "code": "U+13431",
+      "name": "EGYPTIAN HIEROGLYPH HORIZONTAL JOINER",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13431.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐲",
+      "code": "U+13432",
+      "name": "EGYPTIAN HIEROGLYPH INSERT AT TOP START",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13432.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐳",
+      "code": "U+13433",
+      "name": "EGYPTIAN HIEROGLYPH INSERT AT BOTTOM START",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13433.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐴",
+      "code": "U+13434",
+      "name": "EGYPTIAN HIEROGLYPH INSERT AT TOP END",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13434.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐵",
+      "code": "U+13435",
+      "name": "EGYPTIAN HIEROGLYPH INSERT AT BOTTOM END",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13435.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐶",
+      "code": "U+13436",
+      "name": "EGYPTIAN HIEROGLYPH OVERLAY MIDDLE",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13436.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐷",
+      "code": "U+13437",
+      "name": "EGYPTIAN HIEROGLYPH BEGIN SEGMENT",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13437.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐸",
+      "code": "U+13438",
+      "name": "EGYPTIAN HIEROGLYPH END SEGMENT",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13438.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐹",
+      "code": "U+13439",
+      "name": "EGYPTIAN HIEROGLYPH INSERT AT MIDDLE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/13439.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐺",
+      "code": "U+1343A",
+      "name": "EGYPTIAN HIEROGLYPH INSERT AT TOP",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1343A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐻",
+      "code": "U+1343B",
+      "name": "EGYPTIAN HIEROGLYPH INSERT AT BOTTOM",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1343B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐼",
+      "code": "U+1343C",
+      "name": "EGYPTIAN HIEROGLYPH BEGIN ENCLOSURE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1343C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐽",
+      "code": "U+1343D",
+      "name": "EGYPTIAN HIEROGLYPH END ENCLOSURE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1343D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐾",
+      "code": "U+1343E",
+      "name": "EGYPTIAN HIEROGLYPH BEGIN WALLED ENCLOSURE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1343E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓐿",
+      "code": "U+1343F",
+      "name": "EGYPTIAN HIEROGLYPH END WALLED ENCLOSURE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1343F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑀",
+      "code": "U+13440",
+      "name": "EGYPTIAN HIEROGLYPH MIRROR HORIZONTALLY",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13440.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑁",
+      "code": "U+13441",
+      "name": "EGYPTIAN HIEROGLYPH FULL BLANK",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑂",
+      "code": "U+13442",
+      "name": "EGYPTIAN HIEROGLYPH HALF BLANK",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑃",
+      "code": "U+13443",
+      "name": "EGYPTIAN HIEROGLYPH LOST SIGN",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑄",
+      "code": "U+13444",
+      "name": "EGYPTIAN HIEROGLYPH HALF LOST SIGN",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑅",
+      "code": "U+13445",
+      "name": "EGYPTIAN HIEROGLYPH TALL LOST SIGN",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑆",
+      "code": "U+13446",
+      "name": "EGYPTIAN HIEROGLYPH WIDE LOST SIGN",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑇",
+      "code": "U+13447",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT TOP START",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13447.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑈",
+      "code": "U+13448",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM START",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13448.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑉",
+      "code": "U+13449",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT START",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13449.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑊",
+      "code": "U+1344A",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT TOP END",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1344A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑋",
+      "code": "U+1344B",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT TOP",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1344B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑌",
+      "code": "U+1344C",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM START AND TOP END",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1344C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑍",
+      "code": "U+1344D",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT START AND TOP",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1344D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑎",
+      "code": "U+1344E",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM END",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1344E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑏",
+      "code": "U+1344F",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT TOP START AND BOTTOM END",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1344F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑐",
+      "code": "U+13450",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13450.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑑",
+      "code": "U+13451",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT START AND BOTTOM",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13451.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑒",
+      "code": "U+13452",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT END",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13452.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑓",
+      "code": "U+13453",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT TOP AND END",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13453.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑔",
+      "code": "U+13454",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM AND END",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13454.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𓑕",
+      "code": "U+13455",
+      "name": "EGYPTIAN HIEROGLYPH MODIFIER DAMAGED",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Egyptian_Hieroglyphs"
+      ],
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/13455.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+13456",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+13457",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+13458",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+13459",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1345A",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1345B",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1345C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1345D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1345E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1345F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Egyptian Hieroglyph Format Controls",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

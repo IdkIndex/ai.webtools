@@ -1,0 +1,2503 @@
+{
+  "block": "Javanese",
+  "start": "U+A980",
+  "end": "U+A9DF",
+  "version": "18.0.0",
+  "record_count": 96,
+  "assigned_count": 91,
+  "private_use_count": 0,
+  "unassigned_count": 5,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "ꦀ",
+      "code": "U+A980",
+      "name": "JAVANESE SIGN PANYANGGA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A980.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦁ",
+      "code": "U+A981",
+      "name": "JAVANESE SIGN CECAK",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A981.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦂ",
+      "code": "U+A982",
+      "name": "JAVANESE SIGN LAYAR",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A982.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦃ",
+      "code": "U+A983",
+      "name": "JAVANESE SIGN WIGNYAN",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A983.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦄ",
+      "code": "U+A984",
+      "name": "JAVANESE LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦅ",
+      "code": "U+A985",
+      "name": "JAVANESE LETTER I KAWI",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦆ",
+      "code": "U+A986",
+      "name": "JAVANESE LETTER I",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦇ",
+      "code": "U+A987",
+      "name": "JAVANESE LETTER II",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦈ",
+      "code": "U+A988",
+      "name": "JAVANESE LETTER U",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦉ",
+      "code": "U+A989",
+      "name": "JAVANESE LETTER PA CEREK",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦊ",
+      "code": "U+A98A",
+      "name": "JAVANESE LETTER NGA LELET",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦋ",
+      "code": "U+A98B",
+      "name": "JAVANESE LETTER NGA LELET RASWADI",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦌ",
+      "code": "U+A98C",
+      "name": "JAVANESE LETTER E",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦍ",
+      "code": "U+A98D",
+      "name": "JAVANESE LETTER AI",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦎ",
+      "code": "U+A98E",
+      "name": "JAVANESE LETTER O",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦏ",
+      "code": "U+A98F",
+      "name": "JAVANESE LETTER KA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦐ",
+      "code": "U+A990",
+      "name": "JAVANESE LETTER KA SASAK",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦑ",
+      "code": "U+A991",
+      "name": "JAVANESE LETTER KA MURDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦒ",
+      "code": "U+A992",
+      "name": "JAVANESE LETTER GA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦓ",
+      "code": "U+A993",
+      "name": "JAVANESE LETTER GA MURDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦔ",
+      "code": "U+A994",
+      "name": "JAVANESE LETTER NGA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦕ",
+      "code": "U+A995",
+      "name": "JAVANESE LETTER CA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦖ",
+      "code": "U+A996",
+      "name": "JAVANESE LETTER CA MURDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦗ",
+      "code": "U+A997",
+      "name": "JAVANESE LETTER JA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦘ",
+      "code": "U+A998",
+      "name": "JAVANESE LETTER NYA MURDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦙ",
+      "code": "U+A999",
+      "name": "JAVANESE LETTER JA MAHAPRANA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦚ",
+      "code": "U+A99A",
+      "name": "JAVANESE LETTER NYA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦛ",
+      "code": "U+A99B",
+      "name": "JAVANESE LETTER TTA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦜ",
+      "code": "U+A99C",
+      "name": "JAVANESE LETTER TTA MAHAPRANA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦝ",
+      "code": "U+A99D",
+      "name": "JAVANESE LETTER DDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦞ",
+      "code": "U+A99E",
+      "name": "JAVANESE LETTER DDA MAHAPRANA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦟ",
+      "code": "U+A99F",
+      "name": "JAVANESE LETTER NA MURDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦠ",
+      "code": "U+A9A0",
+      "name": "JAVANESE LETTER TA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦡ",
+      "code": "U+A9A1",
+      "name": "JAVANESE LETTER TA MURDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦢ",
+      "code": "U+A9A2",
+      "name": "JAVANESE LETTER DA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦣ",
+      "code": "U+A9A3",
+      "name": "JAVANESE LETTER DA MAHAPRANA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦤ",
+      "code": "U+A9A4",
+      "name": "JAVANESE LETTER NA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦥ",
+      "code": "U+A9A5",
+      "name": "JAVANESE LETTER PA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦦ",
+      "code": "U+A9A6",
+      "name": "JAVANESE LETTER PA MURDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦧ",
+      "code": "U+A9A7",
+      "name": "JAVANESE LETTER BA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦨ",
+      "code": "U+A9A8",
+      "name": "JAVANESE LETTER BA MURDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦩ",
+      "code": "U+A9A9",
+      "name": "JAVANESE LETTER MA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦪ",
+      "code": "U+A9AA",
+      "name": "JAVANESE LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦫ",
+      "code": "U+A9AB",
+      "name": "JAVANESE LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦬ",
+      "code": "U+A9AC",
+      "name": "JAVANESE LETTER RA AGUNG",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦭ",
+      "code": "U+A9AD",
+      "name": "JAVANESE LETTER LA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦮ",
+      "code": "U+A9AE",
+      "name": "JAVANESE LETTER WA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦯ",
+      "code": "U+A9AF",
+      "name": "JAVANESE LETTER SA MURDA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦰ",
+      "code": "U+A9B0",
+      "name": "JAVANESE LETTER SA MAHAPRANA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦱ",
+      "code": "U+A9B1",
+      "name": "JAVANESE LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦲ",
+      "code": "U+A9B2",
+      "name": "JAVANESE LETTER HA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꦳",
+      "code": "U+A9B3",
+      "name": "JAVANESE SIGN CECAK TELU",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9B3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦴ",
+      "code": "U+A9B4",
+      "name": "JAVANESE VOWEL SIGN TARUNG",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9B4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦵ",
+      "code": "U+A9B5",
+      "name": "JAVANESE VOWEL SIGN TOLONG",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9B5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦶ",
+      "code": "U+A9B6",
+      "name": "JAVANESE VOWEL SIGN WULU",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9B6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦷ",
+      "code": "U+A9B7",
+      "name": "JAVANESE VOWEL SIGN WULU MELIK",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9B7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦸ",
+      "code": "U+A9B8",
+      "name": "JAVANESE VOWEL SIGN SUKU",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9B8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦹ",
+      "code": "U+A9B9",
+      "name": "JAVANESE VOWEL SIGN SUKU MENDUT",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9B9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦺ",
+      "code": "U+A9BA",
+      "name": "JAVANESE VOWEL SIGN TALING",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9BA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦻ",
+      "code": "U+A9BB",
+      "name": "JAVANESE VOWEL SIGN DIRGA MURE",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9BB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦼ",
+      "code": "U+A9BC",
+      "name": "JAVANESE VOWEL SIGN PEPET",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9BC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦽ",
+      "code": "U+A9BD",
+      "name": "JAVANESE CONSONANT SIGN KERET",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9BD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦾ",
+      "code": "U+A9BE",
+      "name": "JAVANESE CONSONANT SIGN PENGKAL",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9BE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꦿ",
+      "code": "U+A9BF",
+      "name": "JAVANESE CONSONANT SIGN CAKRA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9BF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧀",
+      "code": "U+A9C0",
+      "name": "JAVANESE PANGKON",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/A9C0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧁",
+      "code": "U+A9C1",
+      "name": "JAVANESE LEFT RERENGGAN",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9C1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧂",
+      "code": "U+A9C2",
+      "name": "JAVANESE RIGHT RERENGGAN",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9C2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧃",
+      "code": "U+A9C3",
+      "name": "JAVANESE PADA ANDAP",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9C3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧄",
+      "code": "U+A9C4",
+      "name": "JAVANESE PADA MADYA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9C4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧅",
+      "code": "U+A9C5",
+      "name": "JAVANESE PADA LUHUR",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9C5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧆",
+      "code": "U+A9C6",
+      "name": "JAVANESE PADA WINDU",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9C6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧇",
+      "code": "U+A9C7",
+      "name": "JAVANESE PADA PANGKAT",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9C7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧈",
+      "code": "U+A9C8",
+      "name": "JAVANESE PADA LINGSA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9C8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧉",
+      "code": "U+A9C9",
+      "name": "JAVANESE PADA LUNGSI",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9C9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧊",
+      "code": "U+A9CA",
+      "name": "JAVANESE PADA ADEG",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9CA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧋",
+      "code": "U+A9CB",
+      "name": "JAVANESE PADA ADEG ADEG",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9CB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧌",
+      "code": "U+A9CC",
+      "name": "JAVANESE PADA PISELEH",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9CC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧍",
+      "code": "U+A9CD",
+      "name": "JAVANESE TURNED PADA PISELEH",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9CD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+A9CE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Javanese",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧏ",
+      "code": "U+A9CF",
+      "name": "JAVANESE PANGRANGKEP",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lm",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Bugi",
+        "Java"
+      ],
+      "block": "Javanese",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧐",
+      "code": "U+A9D0",
+      "name": "JAVANESE DIGIT ZERO",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧑",
+      "code": "U+A9D1",
+      "name": "JAVANESE DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧒",
+      "code": "U+A9D2",
+      "name": "JAVANESE DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧓",
+      "code": "U+A9D3",
+      "name": "JAVANESE DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧔",
+      "code": "U+A9D4",
+      "name": "JAVANESE DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧕",
+      "code": "U+A9D5",
+      "name": "JAVANESE DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧖",
+      "code": "U+A9D6",
+      "name": "JAVANESE DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧗",
+      "code": "U+A9D7",
+      "name": "JAVANESE DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧘",
+      "code": "U+A9D8",
+      "name": "JAVANESE DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧙",
+      "code": "U+A9D9",
+      "name": "JAVANESE DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+A9DA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Javanese",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+A9DB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Javanese",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+A9DC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Javanese",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+A9DD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Javanese",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧞",
+      "code": "U+A9DE",
+      "name": "JAVANESE PADA TIRTA TUMETES",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9DE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧟",
+      "code": "U+A9DF",
+      "name": "JAVANESE PADA ISEN-ISEN",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Javanese"
+      ],
+      "block": "Javanese",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/A9DF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

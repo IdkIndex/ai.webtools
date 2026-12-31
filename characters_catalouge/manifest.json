@@ -1,0 +1,3249 @@
+{
+  "catalogue": "Character Map",
+  "version": "18.0.0",
+  "unicode_version": "18.0.0",
+  "total_records": 316784,
+  "total_by_type": {
+    "control": 65,
+    "assigned": 174856,
+    "unassigned": 4357,
+    "private-use": 137468,
+    "noncharacter": 38
+  },
+  "blocks": [
+    {
+      "name": "Basic Latin",
+      "start": "U+0000",
+      "end": "U+007F",
+      "file": "blocks/0000-007F.json",
+      "record_count": 128,
+      "assigned_count": 95,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Latin-1 Supplement",
+      "start": "U+0080",
+      "end": "U+00FF",
+      "file": "blocks/0080-00FF.json",
+      "record_count": 128,
+      "assigned_count": 96,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Latin Extended-A",
+      "start": "U+0100",
+      "end": "U+017F",
+      "file": "blocks/0100-017F.json",
+      "record_count": 128,
+      "assigned_count": 128,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Latin Extended-B",
+      "start": "U+0180",
+      "end": "U+024F",
+      "file": "blocks/0180-024F.json",
+      "record_count": 208,
+      "assigned_count": 208,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "IPA Extensions",
+      "start": "U+0250",
+      "end": "U+02AF",
+      "file": "blocks/0250-02AF.json",
+      "record_count": 96,
+      "assigned_count": 96,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Spacing Modifier Letters",
+      "start": "U+02B0",
+      "end": "U+02FF",
+      "file": "blocks/02B0-02FF.json",
+      "record_count": 80,
+      "assigned_count": 80,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Combining Diacritical Marks",
+      "start": "U+0300",
+      "end": "U+036F",
+      "file": "blocks/0300-036F.json",
+      "record_count": 112,
+      "assigned_count": 112,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Greek and Coptic",
+      "start": "U+0370",
+      "end": "U+03FF",
+      "file": "blocks/0370-03FF.json",
+      "record_count": 144,
+      "assigned_count": 135,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Cyrillic",
+      "start": "U+0400",
+      "end": "U+04FF",
+      "file": "blocks/0400-04FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Cyrillic Supplement",
+      "start": "U+0500",
+      "end": "U+052F",
+      "file": "blocks/0500-052F.json",
+      "record_count": 48,
+      "assigned_count": 48,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Armenian",
+      "start": "U+0530",
+      "end": "U+058F",
+      "file": "blocks/0530-058F.json",
+      "record_count": 96,
+      "assigned_count": 94,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Hebrew",
+      "start": "U+0590",
+      "end": "U+05FF",
+      "file": "blocks/0590-05FF.json",
+      "record_count": 112,
+      "assigned_count": 90,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Arabic",
+      "start": "U+0600",
+      "end": "U+06FF",
+      "file": "blocks/0600-06FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Syriac",
+      "start": "U+0700",
+      "end": "U+074F",
+      "file": "blocks/0700-074F.json",
+      "record_count": 80,
+      "assigned_count": 77,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Arabic Supplement",
+      "start": "U+0750",
+      "end": "U+077F",
+      "file": "blocks/0750-077F.json",
+      "record_count": 48,
+      "assigned_count": 48,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Thaana",
+      "start": "U+0780",
+      "end": "U+07BF",
+      "file": "blocks/0780-07BF.json",
+      "record_count": 64,
+      "assigned_count": 50,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "NKo",
+      "start": "U+07C0",
+      "end": "U+07FF",
+      "file": "blocks/07C0-07FF.json",
+      "record_count": 64,
+      "assigned_count": 62,
+      "first_version": "Unicode 5.0"
+    },
+    {
+      "name": "Samaritan",
+      "start": "U+0800",
+      "end": "U+083F",
+      "file": "blocks/0800-083F.json",
+      "record_count": 64,
+      "assigned_count": 61,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Mandaic",
+      "start": "U+0840",
+      "end": "U+085F",
+      "file": "blocks/0840-085F.json",
+      "record_count": 32,
+      "assigned_count": 29,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Syriac Supplement",
+      "start": "U+0860",
+      "end": "U+086F",
+      "file": "blocks/0860-086F.json",
+      "record_count": 16,
+      "assigned_count": 11,
+      "first_version": "Unicode 10.0"
+    },
+    {
+      "name": "Arabic Extended-B",
+      "start": "U+0870",
+      "end": "U+089F",
+      "file": "blocks/0870-089F.json",
+      "record_count": 48,
+      "assigned_count": 43,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Arabic Extended-A",
+      "start": "U+08A0",
+      "end": "U+08FF",
+      "file": "blocks/08A0-08FF.json",
+      "record_count": 96,
+      "assigned_count": 96,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Devanagari",
+      "start": "U+0900",
+      "end": "U+097F",
+      "file": "blocks/0900-097F.json",
+      "record_count": 128,
+      "assigned_count": 128,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Bengali",
+      "start": "U+0980",
+      "end": "U+09FF",
+      "file": "blocks/0980-09FF.json",
+      "record_count": 128,
+      "assigned_count": 96,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Gurmukhi",
+      "start": "U+0A00",
+      "end": "U+0A7F",
+      "file": "blocks/0A00-0A7F.json",
+      "record_count": 128,
+      "assigned_count": 80,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Gujarati",
+      "start": "U+0A80",
+      "end": "U+0AFF",
+      "file": "blocks/0A80-0AFF.json",
+      "record_count": 128,
+      "assigned_count": 91,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Oriya",
+      "start": "U+0B00",
+      "end": "U+0B7F",
+      "file": "blocks/0B00-0B7F.json",
+      "record_count": 128,
+      "assigned_count": 93,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Tamil",
+      "start": "U+0B80",
+      "end": "U+0BFF",
+      "file": "blocks/0B80-0BFF.json",
+      "record_count": 128,
+      "assigned_count": 72,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Telugu",
+      "start": "U+0C00",
+      "end": "U+0C7F",
+      "file": "blocks/0C00-0C7F.json",
+      "record_count": 128,
+      "assigned_count": 101,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Kannada",
+      "start": "U+0C80",
+      "end": "U+0CFF",
+      "file": "blocks/0C80-0CFF.json",
+      "record_count": 128,
+      "assigned_count": 92,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Malayalam",
+      "start": "U+0D00",
+      "end": "U+0D7F",
+      "file": "blocks/0D00-0D7F.json",
+      "record_count": 128,
+      "assigned_count": 118,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Sinhala",
+      "start": "U+0D80",
+      "end": "U+0DFF",
+      "file": "blocks/0D80-0DFF.json",
+      "record_count": 128,
+      "assigned_count": 91,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Thai",
+      "start": "U+0E00",
+      "end": "U+0E7F",
+      "file": "blocks/0E00-0E7F.json",
+      "record_count": 128,
+      "assigned_count": 87,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Lao",
+      "start": "U+0E80",
+      "end": "U+0EFF",
+      "file": "blocks/0E80-0EFF.json",
+      "record_count": 128,
+      "assigned_count": 83,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Tibetan",
+      "start": "U+0F00",
+      "end": "U+0FFF",
+      "file": "blocks/0F00-0FFF.json",
+      "record_count": 256,
+      "assigned_count": 211,
+      "first_version": "Unicode 2.0"
+    },
+    {
+      "name": "Myanmar",
+      "start": "U+1000",
+      "end": "U+109F",
+      "file": "blocks/1000-109F.json",
+      "record_count": 160,
+      "assigned_count": 160,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Georgian",
+      "start": "U+10A0",
+      "end": "U+10FF",
+      "file": "blocks/10A0-10FF.json",
+      "record_count": 96,
+      "assigned_count": 88,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Hangul Jamo",
+      "start": "U+1100",
+      "end": "U+11FF",
+      "file": "blocks/1100-11FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Ethiopic",
+      "start": "U+1200",
+      "end": "U+137F",
+      "file": "blocks/1200-137F.json",
+      "record_count": 384,
+      "assigned_count": 358,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Ethiopic Supplement",
+      "start": "U+1380",
+      "end": "U+139F",
+      "file": "blocks/1380-139F.json",
+      "record_count": 32,
+      "assigned_count": 26,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Cherokee",
+      "start": "U+13A0",
+      "end": "U+13FF",
+      "file": "blocks/13A0-13FF.json",
+      "record_count": 96,
+      "assigned_count": 92,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Unified Canadian Aboriginal Syllabics",
+      "start": "U+1400",
+      "end": "U+167F",
+      "file": "blocks/1400-167F.json",
+      "record_count": 640,
+      "assigned_count": 640,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Ogham",
+      "start": "U+1680",
+      "end": "U+169F",
+      "file": "blocks/1680-169F.json",
+      "record_count": 32,
+      "assigned_count": 29,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Runic",
+      "start": "U+16A0",
+      "end": "U+16FF",
+      "file": "blocks/16A0-16FF.json",
+      "record_count": 96,
+      "assigned_count": 89,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Tagalog",
+      "start": "U+1700",
+      "end": "U+171F",
+      "file": "blocks/1700-171F.json",
+      "record_count": 32,
+      "assigned_count": 23,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Hanunoo",
+      "start": "U+1720",
+      "end": "U+173F",
+      "file": "blocks/1720-173F.json",
+      "record_count": 32,
+      "assigned_count": 23,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Buhid",
+      "start": "U+1740",
+      "end": "U+175F",
+      "file": "blocks/1740-175F.json",
+      "record_count": 32,
+      "assigned_count": 20,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Tagbanwa",
+      "start": "U+1760",
+      "end": "U+177F",
+      "file": "blocks/1760-177F.json",
+      "record_count": 32,
+      "assigned_count": 18,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Khmer",
+      "start": "U+1780",
+      "end": "U+17FF",
+      "file": "blocks/1780-17FF.json",
+      "record_count": 128,
+      "assigned_count": 114,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Mongolian",
+      "start": "U+1800",
+      "end": "U+18AF",
+      "file": "blocks/1800-18AF.json",
+      "record_count": 176,
+      "assigned_count": 158,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Unified Canadian Aboriginal Syllabics Extended",
+      "start": "U+18B0",
+      "end": "U+18FF",
+      "file": "blocks/18B0-18FF.json",
+      "record_count": 80,
+      "assigned_count": 70,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Limbu",
+      "start": "U+1900",
+      "end": "U+194F",
+      "file": "blocks/1900-194F.json",
+      "record_count": 80,
+      "assigned_count": 68,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Tai Le",
+      "start": "U+1950",
+      "end": "U+197F",
+      "file": "blocks/1950-197F.json",
+      "record_count": 48,
+      "assigned_count": 35,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "New Tai Lue",
+      "start": "U+1980",
+      "end": "U+19DF",
+      "file": "blocks/1980-19DF.json",
+      "record_count": 96,
+      "assigned_count": 83,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Khmer Symbols",
+      "start": "U+19E0",
+      "end": "U+19FF",
+      "file": "blocks/19E0-19FF.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Buginese",
+      "start": "U+1A00",
+      "end": "U+1A1F",
+      "file": "blocks/1A00-1A1F.json",
+      "record_count": 32,
+      "assigned_count": 30,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Tai Tham",
+      "start": "U+1A20",
+      "end": "U+1AAF",
+      "file": "blocks/1A20-1AAF.json",
+      "record_count": 144,
+      "assigned_count": 127,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Combining Diacritical Marks Extended",
+      "start": "U+1AB0",
+      "end": "U+1AFF",
+      "file": "blocks/1AB0-1AFF.json",
+      "record_count": 80,
+      "assigned_count": 65,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Balinese",
+      "start": "U+1B00",
+      "end": "U+1B7F",
+      "file": "blocks/1B00-1B7F.json",
+      "record_count": 128,
+      "assigned_count": 127,
+      "first_version": "Unicode 5.0"
+    },
+    {
+      "name": "Sundanese",
+      "start": "U+1B80",
+      "end": "U+1BBF",
+      "file": "blocks/1B80-1BBF.json",
+      "record_count": 64,
+      "assigned_count": 64,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Batak",
+      "start": "U+1BC0",
+      "end": "U+1BFF",
+      "file": "blocks/1BC0-1BFF.json",
+      "record_count": 64,
+      "assigned_count": 56,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Lepcha",
+      "start": "U+1C00",
+      "end": "U+1C4F",
+      "file": "blocks/1C00-1C4F.json",
+      "record_count": 80,
+      "assigned_count": 74,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Ol Chiki",
+      "start": "U+1C50",
+      "end": "U+1C7F",
+      "file": "blocks/1C50-1C7F.json",
+      "record_count": 48,
+      "assigned_count": 48,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Cyrillic Extended-C",
+      "start": "U+1C80",
+      "end": "U+1C8F",
+      "file": "blocks/1C80-1C8F.json",
+      "record_count": 16,
+      "assigned_count": 11,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Georgian Extended",
+      "start": "U+1C90",
+      "end": "U+1CBF",
+      "file": "blocks/1C90-1CBF.json",
+      "record_count": 48,
+      "assigned_count": 46,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Sundanese Supplement",
+      "start": "U+1CC0",
+      "end": "U+1CCF",
+      "file": "blocks/1CC0-1CCF.json",
+      "record_count": 16,
+      "assigned_count": 8,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Vedic Extensions",
+      "start": "U+1CD0",
+      "end": "U+1CFF",
+      "file": "blocks/1CD0-1CFF.json",
+      "record_count": 48,
+      "assigned_count": 43,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Phonetic Extensions",
+      "start": "U+1D00",
+      "end": "U+1D7F",
+      "file": "blocks/1D00-1D7F.json",
+      "record_count": 128,
+      "assigned_count": 128,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Phonetic Extensions Supplement",
+      "start": "U+1D80",
+      "end": "U+1DBF",
+      "file": "blocks/1D80-1DBF.json",
+      "record_count": 64,
+      "assigned_count": 64,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Combining Diacritical Marks Supplement",
+      "start": "U+1DC0",
+      "end": "U+1DFF",
+      "file": "blocks/1DC0-1DFF.json",
+      "record_count": 64,
+      "assigned_count": 64,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Latin Extended Additional",
+      "start": "U+1E00",
+      "end": "U+1EFF",
+      "file": "blocks/1E00-1EFF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Greek Extended",
+      "start": "U+1F00",
+      "end": "U+1FFF",
+      "file": "blocks/1F00-1FFF.json",
+      "record_count": 256,
+      "assigned_count": 233,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "General Punctuation",
+      "start": "U+2000",
+      "end": "U+206F",
+      "file": "blocks/2000-206F.json",
+      "record_count": 112,
+      "assigned_count": 111,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Superscripts and Subscripts",
+      "start": "U+2070",
+      "end": "U+209F",
+      "file": "blocks/2070-209F.json",
+      "record_count": 48,
+      "assigned_count": 46,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Currency Symbols",
+      "start": "U+20A0",
+      "end": "U+20CF",
+      "file": "blocks/20A0-20CF.json",
+      "record_count": 48,
+      "assigned_count": 37,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Combining Diacritical Marks for Symbols",
+      "start": "U+20D0",
+      "end": "U+20FF",
+      "file": "blocks/20D0-20FF.json",
+      "record_count": 48,
+      "assigned_count": 33,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Letterlike Symbols",
+      "start": "U+2100",
+      "end": "U+214F",
+      "file": "blocks/2100-214F.json",
+      "record_count": 80,
+      "assigned_count": 80,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Number Forms",
+      "start": "U+2150",
+      "end": "U+218F",
+      "file": "blocks/2150-218F.json",
+      "record_count": 64,
+      "assigned_count": 60,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Arrows",
+      "start": "U+2190",
+      "end": "U+21FF",
+      "file": "blocks/2190-21FF.json",
+      "record_count": 112,
+      "assigned_count": 112,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Mathematical Operators",
+      "start": "U+2200",
+      "end": "U+22FF",
+      "file": "blocks/2200-22FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Miscellaneous Technical",
+      "start": "U+2300",
+      "end": "U+23FF",
+      "file": "blocks/2300-23FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Control Pictures",
+      "start": "U+2400",
+      "end": "U+243F",
+      "file": "blocks/2400-243F.json",
+      "record_count": 64,
+      "assigned_count": 42,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Optical Character Recognition",
+      "start": "U+2440",
+      "end": "U+245F",
+      "file": "blocks/2440-245F.json",
+      "record_count": 32,
+      "assigned_count": 11,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Enclosed Alphanumerics",
+      "start": "U+2460",
+      "end": "U+24FF",
+      "file": "blocks/2460-24FF.json",
+      "record_count": 160,
+      "assigned_count": 160,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Box Drawing",
+      "start": "U+2500",
+      "end": "U+257F",
+      "file": "blocks/2500-257F.json",
+      "record_count": 128,
+      "assigned_count": 128,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Block Elements",
+      "start": "U+2580",
+      "end": "U+259F",
+      "file": "blocks/2580-259F.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Geometric Shapes",
+      "start": "U+25A0",
+      "end": "U+25FF",
+      "file": "blocks/25A0-25FF.json",
+      "record_count": 96,
+      "assigned_count": 96,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Miscellaneous Symbols",
+      "start": "U+2600",
+      "end": "U+26FF",
+      "file": "blocks/2600-26FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Dingbats",
+      "start": "U+2700",
+      "end": "U+27BF",
+      "file": "blocks/2700-27BF.json",
+      "record_count": 192,
+      "assigned_count": 192,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Miscellaneous Mathematical Symbols-A",
+      "start": "U+27C0",
+      "end": "U+27EF",
+      "file": "blocks/27C0-27EF.json",
+      "record_count": 48,
+      "assigned_count": 48,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Supplemental Arrows-A",
+      "start": "U+27F0",
+      "end": "U+27FF",
+      "file": "blocks/27F0-27FF.json",
+      "record_count": 16,
+      "assigned_count": 16,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Braille Patterns",
+      "start": "U+2800",
+      "end": "U+28FF",
+      "file": "blocks/2800-28FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Supplemental Arrows-B",
+      "start": "U+2900",
+      "end": "U+297F",
+      "file": "blocks/2900-297F.json",
+      "record_count": 128,
+      "assigned_count": 128,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Miscellaneous Mathematical Symbols-B",
+      "start": "U+2980",
+      "end": "U+29FF",
+      "file": "blocks/2980-29FF.json",
+      "record_count": 128,
+      "assigned_count": 128,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Supplemental Mathematical Operators",
+      "start": "U+2A00",
+      "end": "U+2AFF",
+      "file": "blocks/2A00-2AFF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Miscellaneous Symbols and Arrows",
+      "start": "U+2B00",
+      "end": "U+2BFF",
+      "file": "blocks/2B00-2BFF.json",
+      "record_count": 256,
+      "assigned_count": 254,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Glagolitic",
+      "start": "U+2C00",
+      "end": "U+2C5F",
+      "file": "blocks/2C00-2C5F.json",
+      "record_count": 96,
+      "assigned_count": 96,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Latin Extended-C",
+      "start": "U+2C60",
+      "end": "U+2C7F",
+      "file": "blocks/2C60-2C7F.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 5.0"
+    },
+    {
+      "name": "Coptic",
+      "start": "U+2C80",
+      "end": "U+2CFF",
+      "file": "blocks/2C80-2CFF.json",
+      "record_count": 128,
+      "assigned_count": 123,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Georgian Supplement",
+      "start": "U+2D00",
+      "end": "U+2D2F",
+      "file": "blocks/2D00-2D2F.json",
+      "record_count": 48,
+      "assigned_count": 40,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Tifinagh",
+      "start": "U+2D30",
+      "end": "U+2D7F",
+      "file": "blocks/2D30-2D7F.json",
+      "record_count": 80,
+      "assigned_count": 59,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Ethiopic Extended",
+      "start": "U+2D80",
+      "end": "U+2DDF",
+      "file": "blocks/2D80-2DDF.json",
+      "record_count": 96,
+      "assigned_count": 79,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Cyrillic Extended-A",
+      "start": "U+2DE0",
+      "end": "U+2DFF",
+      "file": "blocks/2DE0-2DFF.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Supplemental Punctuation",
+      "start": "U+2E00",
+      "end": "U+2E7F",
+      "file": "blocks/2E00-2E7F.json",
+      "record_count": 128,
+      "assigned_count": 98,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "CJK Radicals Supplement",
+      "start": "U+2E80",
+      "end": "U+2EFF",
+      "file": "blocks/2E80-2EFF.json",
+      "record_count": 128,
+      "assigned_count": 115,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Kangxi Radicals",
+      "start": "U+2F00",
+      "end": "U+2FDF",
+      "file": "blocks/2F00-2FDF.json",
+      "record_count": 224,
+      "assigned_count": 214,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Ideographic Description Characters",
+      "start": "U+2FF0",
+      "end": "U+2FFF",
+      "file": "blocks/2FF0-2FFF.json",
+      "record_count": 16,
+      "assigned_count": 16,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "CJK Symbols and Punctuation",
+      "start": "U+3000",
+      "end": "U+303F",
+      "file": "blocks/3000-303F.json",
+      "record_count": 64,
+      "assigned_count": 64,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Hiragana",
+      "start": "U+3040",
+      "end": "U+309F",
+      "file": "blocks/3040-309F.json",
+      "record_count": 96,
+      "assigned_count": 93,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Katakana",
+      "start": "U+30A0",
+      "end": "U+30FF",
+      "file": "blocks/30A0-30FF.json",
+      "record_count": 96,
+      "assigned_count": 96,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Bopomofo",
+      "start": "U+3100",
+      "end": "U+312F",
+      "file": "blocks/3100-312F.json",
+      "record_count": 48,
+      "assigned_count": 43,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Hangul Compatibility Jamo",
+      "start": "U+3130",
+      "end": "U+318F",
+      "file": "blocks/3130-318F.json",
+      "record_count": 96,
+      "assigned_count": 94,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Kanbun",
+      "start": "U+3190",
+      "end": "U+319F",
+      "file": "blocks/3190-319F.json",
+      "record_count": 16,
+      "assigned_count": 16,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Bopomofo Extended",
+      "start": "U+31A0",
+      "end": "U+31BF",
+      "file": "blocks/31A0-31BF.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "CJK Strokes",
+      "start": "U+31C0",
+      "end": "U+31EF",
+      "file": "blocks/31C0-31EF.json",
+      "record_count": 48,
+      "assigned_count": 39,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Katakana Phonetic Extensions",
+      "start": "U+31F0",
+      "end": "U+31FF",
+      "file": "blocks/31F0-31FF.json",
+      "record_count": 16,
+      "assigned_count": 16,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Enclosed CJK Letters and Months",
+      "start": "U+3200",
+      "end": "U+32FF",
+      "file": "blocks/3200-32FF.json",
+      "record_count": 256,
+      "assigned_count": 255,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "CJK Compatibility",
+      "start": "U+3300",
+      "end": "U+33FF",
+      "file": "blocks/3300-33FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension A",
+      "start": "U+3400",
+      "end": "U+4DBF",
+      "file": "blocks/3400-4DBF.json",
+      "record_count": 6592,
+      "assigned_count": 6592,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Yijing Hexagram Symbols",
+      "start": "U+4DC0",
+      "end": "U+4DFF",
+      "file": "blocks/4DC0-4DFF.json",
+      "record_count": 64,
+      "assigned_count": 64,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "CJK Unified Ideographs",
+      "start": "U+4E00",
+      "end": "U+9FFF",
+      "file": "blocks/4E00-9FFF.json",
+      "record_count": 20992,
+      "assigned_count": 20992,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Yi Syllables",
+      "start": "U+A000",
+      "end": "U+A48F",
+      "file": "blocks/A000-A48F.json",
+      "record_count": 1168,
+      "assigned_count": 1165,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Yi Radicals",
+      "start": "U+A490",
+      "end": "U+A4CF",
+      "file": "blocks/A490-A4CF.json",
+      "record_count": 64,
+      "assigned_count": 55,
+      "first_version": "Unicode 3.0"
+    },
+    {
+      "name": "Lisu",
+      "start": "U+A4D0",
+      "end": "U+A4FF",
+      "file": "blocks/A4D0-A4FF.json",
+      "record_count": 48,
+      "assigned_count": 48,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Vai",
+      "start": "U+A500",
+      "end": "U+A63F",
+      "file": "blocks/A500-A63F.json",
+      "record_count": 320,
+      "assigned_count": 300,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Cyrillic Extended-B",
+      "start": "U+A640",
+      "end": "U+A69F",
+      "file": "blocks/A640-A69F.json",
+      "record_count": 96,
+      "assigned_count": 96,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Bamum",
+      "start": "U+A6A0",
+      "end": "U+A6FF",
+      "file": "blocks/A6A0-A6FF.json",
+      "record_count": 96,
+      "assigned_count": 88,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Modifier Tone Letters",
+      "start": "U+A700",
+      "end": "U+A71F",
+      "file": "blocks/A700-A71F.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Latin Extended-D",
+      "start": "U+A720",
+      "end": "U+A7FF",
+      "file": "blocks/A720-A7FF.json",
+      "record_count": 224,
+      "assigned_count": 206,
+      "first_version": "Unicode 5.0"
+    },
+    {
+      "name": "Syloti Nagri",
+      "start": "U+A800",
+      "end": "U+A82F",
+      "file": "blocks/A800-A82F.json",
+      "record_count": 48,
+      "assigned_count": 45,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Common Indic Number Forms",
+      "start": "U+A830",
+      "end": "U+A83F",
+      "file": "blocks/A830-A83F.json",
+      "record_count": 16,
+      "assigned_count": 10,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Phags-pa",
+      "start": "U+A840",
+      "end": "U+A87F",
+      "file": "blocks/A840-A87F.json",
+      "record_count": 64,
+      "assigned_count": 56,
+      "first_version": "Unicode 5.0"
+    },
+    {
+      "name": "Saurashtra",
+      "start": "U+A880",
+      "end": "U+A8DF",
+      "file": "blocks/A880-A8DF.json",
+      "record_count": 96,
+      "assigned_count": 82,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Devanagari Extended",
+      "start": "U+A8E0",
+      "end": "U+A8FF",
+      "file": "blocks/A8E0-A8FF.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Kayah Li",
+      "start": "U+A900",
+      "end": "U+A92F",
+      "file": "blocks/A900-A92F.json",
+      "record_count": 48,
+      "assigned_count": 48,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Rejang",
+      "start": "U+A930",
+      "end": "U+A95F",
+      "file": "blocks/A930-A95F.json",
+      "record_count": 48,
+      "assigned_count": 37,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Hangul Jamo Extended-A",
+      "start": "U+A960",
+      "end": "U+A97F",
+      "file": "blocks/A960-A97F.json",
+      "record_count": 32,
+      "assigned_count": 29,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Javanese",
+      "start": "U+A980",
+      "end": "U+A9DF",
+      "file": "blocks/A980-A9DF.json",
+      "record_count": 96,
+      "assigned_count": 91,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Myanmar Extended-B",
+      "start": "U+A9E0",
+      "end": "U+A9FF",
+      "file": "blocks/A9E0-A9FF.json",
+      "record_count": 32,
+      "assigned_count": 31,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Cham",
+      "start": "U+AA00",
+      "end": "U+AA5F",
+      "file": "blocks/AA00-AA5F.json",
+      "record_count": 96,
+      "assigned_count": 83,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Myanmar Extended-A",
+      "start": "U+AA60",
+      "end": "U+AA7F",
+      "file": "blocks/AA60-AA7F.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Tai Viet",
+      "start": "U+AA80",
+      "end": "U+AADF",
+      "file": "blocks/AA80-AADF.json",
+      "record_count": 96,
+      "assigned_count": 72,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Meetei Mayek Extensions",
+      "start": "U+AAE0",
+      "end": "U+AAFF",
+      "file": "blocks/AAE0-AAFF.json",
+      "record_count": 32,
+      "assigned_count": 23,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Ethiopic Extended-A",
+      "start": "U+AB00",
+      "end": "U+AB2F",
+      "file": "blocks/AB00-AB2F.json",
+      "record_count": 48,
+      "assigned_count": 32,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Latin Extended-E",
+      "start": "U+AB30",
+      "end": "U+AB6F",
+      "file": "blocks/AB30-AB6F.json",
+      "record_count": 64,
+      "assigned_count": 62,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Cherokee Supplement",
+      "start": "U+AB70",
+      "end": "U+ABBF",
+      "file": "blocks/AB70-ABBF.json",
+      "record_count": 80,
+      "assigned_count": 80,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "Meetei Mayek",
+      "start": "U+ABC0",
+      "end": "U+ABFF",
+      "file": "blocks/ABC0-ABFF.json",
+      "record_count": 64,
+      "assigned_count": 56,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Hangul Syllables",
+      "start": "U+AC00",
+      "end": "U+D7AF",
+      "file": "blocks/AC00-D7AF.json",
+      "record_count": 11184,
+      "assigned_count": 11172,
+      "first_version": "Unicode 2.0"
+    },
+    {
+      "name": "Hangul Jamo Extended-B",
+      "start": "U+D7B0",
+      "end": "U+D7FF",
+      "file": "blocks/D7B0-D7FF.json",
+      "record_count": 80,
+      "assigned_count": 72,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "High Surrogates",
+      "start": "U+D800",
+      "end": "U+DB7F",
+      "file": "blocks/D800-DB7F.json",
+      "record_count": 896,
+      "assigned_count": 896,
+      "first_version": "Unicode 2.0"
+    },
+    {
+      "name": "High Private Use Surrogates",
+      "start": "U+DB80",
+      "end": "U+DBFF",
+      "file": "blocks/DB80-DBFF.json",
+      "record_count": 128,
+      "assigned_count": 128,
+      "first_version": "Unicode 2.0"
+    },
+    {
+      "name": "Low Surrogates",
+      "start": "U+DC00",
+      "end": "U+DFFF",
+      "file": "blocks/DC00-DFFF.json",
+      "record_count": 1024,
+      "assigned_count": 1024,
+      "first_version": "Unicode 2.0"
+    },
+    {
+      "name": "Private Use Area",
+      "start": "U+E000",
+      "end": "U+F8FF",
+      "file": "blocks/E000-F8FF.json",
+      "record_count": 6400,
+      "assigned_count": 0,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "CJK Compatibility Ideographs",
+      "start": "U+F900",
+      "end": "U+FAFF",
+      "file": "blocks/F900-FAFF.json",
+      "record_count": 512,
+      "assigned_count": 472,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Alphabetic Presentation Forms",
+      "start": "U+FB00",
+      "end": "U+FB4F",
+      "file": "blocks/FB00-FB4F.json",
+      "record_count": 80,
+      "assigned_count": 58,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Arabic Presentation Forms-A",
+      "start": "U+FB50",
+      "end": "U+FDFF",
+      "file": "blocks/FB50-FDFF.json",
+      "record_count": 688,
+      "assigned_count": 656,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Variation Selectors",
+      "start": "U+FE00",
+      "end": "U+FE0F",
+      "file": "blocks/FE00-FE0F.json",
+      "record_count": 16,
+      "assigned_count": 16,
+      "first_version": "Unicode 3.2"
+    },
+    {
+      "name": "Vertical Forms",
+      "start": "U+FE10",
+      "end": "U+FE1F",
+      "file": "blocks/FE10-FE1F.json",
+      "record_count": 16,
+      "assigned_count": 10,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Combining Half Marks",
+      "start": "U+FE20",
+      "end": "U+FE2F",
+      "file": "blocks/FE20-FE2F.json",
+      "record_count": 16,
+      "assigned_count": 16,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "CJK Compatibility Forms",
+      "start": "U+FE30",
+      "end": "U+FE4F",
+      "file": "blocks/FE30-FE4F.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Small Form Variants",
+      "start": "U+FE50",
+      "end": "U+FE6F",
+      "file": "blocks/FE50-FE6F.json",
+      "record_count": 32,
+      "assigned_count": 26,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Arabic Presentation Forms-B",
+      "start": "U+FE70",
+      "end": "U+FEFF",
+      "file": "blocks/FE70-FEFF.json",
+      "record_count": 144,
+      "assigned_count": 141,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Halfwidth and Fullwidth Forms",
+      "start": "U+FF00",
+      "end": "U+FFEF",
+      "file": "blocks/FF00-FFEF.json",
+      "record_count": 240,
+      "assigned_count": 225,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Specials",
+      "start": "U+FFF0",
+      "end": "U+FFFF",
+      "file": "blocks/FFF0-FFFF.json",
+      "record_count": 16,
+      "assigned_count": 5,
+      "first_version": "Unicode 1.1"
+    },
+    {
+      "name": "Linear B Syllabary",
+      "start": "U+10000",
+      "end": "U+1007F",
+      "file": "blocks/10000-1007F.json",
+      "record_count": 128,
+      "assigned_count": 88,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Linear B Ideograms",
+      "start": "U+10080",
+      "end": "U+100FF",
+      "file": "blocks/10080-100FF.json",
+      "record_count": 128,
+      "assigned_count": 123,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Aegean Numbers",
+      "start": "U+10100",
+      "end": "U+1013F",
+      "file": "blocks/10100-1013F.json",
+      "record_count": 64,
+      "assigned_count": 57,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Ancient Greek Numbers",
+      "start": "U+10140",
+      "end": "U+1018F",
+      "file": "blocks/10140-1018F.json",
+      "record_count": 80,
+      "assigned_count": 79,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Ancient Symbols",
+      "start": "U+10190",
+      "end": "U+101CF",
+      "file": "blocks/10190-101CF.json",
+      "record_count": 64,
+      "assigned_count": 14,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Phaistos Disc",
+      "start": "U+101D0",
+      "end": "U+101FF",
+      "file": "blocks/101D0-101FF.json",
+      "record_count": 48,
+      "assigned_count": 46,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Lycian",
+      "start": "U+10280",
+      "end": "U+1029F",
+      "file": "blocks/10280-1029F.json",
+      "record_count": 32,
+      "assigned_count": 29,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Carian",
+      "start": "U+102A0",
+      "end": "U+102DF",
+      "file": "blocks/102A0-102DF.json",
+      "record_count": 64,
+      "assigned_count": 49,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Coptic Epact Numbers",
+      "start": "U+102E0",
+      "end": "U+102FF",
+      "file": "blocks/102E0-102FF.json",
+      "record_count": 32,
+      "assigned_count": 28,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Old Italic",
+      "start": "U+10300",
+      "end": "U+1032F",
+      "file": "blocks/10300-1032F.json",
+      "record_count": 48,
+      "assigned_count": 39,
+      "first_version": "Unicode 3.1"
+    },
+    {
+      "name": "Gothic",
+      "start": "U+10330",
+      "end": "U+1034F",
+      "file": "blocks/10330-1034F.json",
+      "record_count": 32,
+      "assigned_count": 27,
+      "first_version": "Unicode 3.1"
+    },
+    {
+      "name": "Old Permic",
+      "start": "U+10350",
+      "end": "U+1037F",
+      "file": "blocks/10350-1037F.json",
+      "record_count": 48,
+      "assigned_count": 43,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Ugaritic",
+      "start": "U+10380",
+      "end": "U+1039F",
+      "file": "blocks/10380-1039F.json",
+      "record_count": 32,
+      "assigned_count": 31,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Old Persian",
+      "start": "U+103A0",
+      "end": "U+103DF",
+      "file": "blocks/103A0-103DF.json",
+      "record_count": 64,
+      "assigned_count": 50,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Deseret",
+      "start": "U+10400",
+      "end": "U+1044F",
+      "file": "blocks/10400-1044F.json",
+      "record_count": 80,
+      "assigned_count": 80,
+      "first_version": "Unicode 3.1"
+    },
+    {
+      "name": "Shavian",
+      "start": "U+10450",
+      "end": "U+1047F",
+      "file": "blocks/10450-1047F.json",
+      "record_count": 48,
+      "assigned_count": 48,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Osmanya",
+      "start": "U+10480",
+      "end": "U+104AF",
+      "file": "blocks/10480-104AF.json",
+      "record_count": 48,
+      "assigned_count": 40,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Osage",
+      "start": "U+104B0",
+      "end": "U+104FF",
+      "file": "blocks/104B0-104FF.json",
+      "record_count": 80,
+      "assigned_count": 72,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Elbasan",
+      "start": "U+10500",
+      "end": "U+1052F",
+      "file": "blocks/10500-1052F.json",
+      "record_count": 48,
+      "assigned_count": 40,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Caucasian Albanian",
+      "start": "U+10530",
+      "end": "U+1056F",
+      "file": "blocks/10530-1056F.json",
+      "record_count": 64,
+      "assigned_count": 53,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Vithkuqi",
+      "start": "U+10570",
+      "end": "U+105BF",
+      "file": "blocks/10570-105BF.json",
+      "record_count": 80,
+      "assigned_count": 70,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Todhri",
+      "start": "U+105C0",
+      "end": "U+105FF",
+      "file": "blocks/105C0-105FF.json",
+      "record_count": 64,
+      "assigned_count": 52,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Linear A",
+      "start": "U+10600",
+      "end": "U+1077F",
+      "file": "blocks/10600-1077F.json",
+      "record_count": 384,
+      "assigned_count": 341,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Latin Extended-F",
+      "start": "U+10780",
+      "end": "U+107BF",
+      "file": "blocks/10780-107BF.json",
+      "record_count": 64,
+      "assigned_count": 62,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Cypriot Syllabary",
+      "start": "U+10800",
+      "end": "U+1083F",
+      "file": "blocks/10800-1083F.json",
+      "record_count": 64,
+      "assigned_count": 55,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Imperial Aramaic",
+      "start": "U+10840",
+      "end": "U+1085F",
+      "file": "blocks/10840-1085F.json",
+      "record_count": 32,
+      "assigned_count": 31,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Palmyrene",
+      "start": "U+10860",
+      "end": "U+1087F",
+      "file": "blocks/10860-1087F.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Nabataean",
+      "start": "U+10880",
+      "end": "U+108AF",
+      "file": "blocks/10880-108AF.json",
+      "record_count": 48,
+      "assigned_count": 40,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Hatran",
+      "start": "U+108E0",
+      "end": "U+108FF",
+      "file": "blocks/108E0-108FF.json",
+      "record_count": 32,
+      "assigned_count": 26,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "Phoenician",
+      "start": "U+10900",
+      "end": "U+1091F",
+      "file": "blocks/10900-1091F.json",
+      "record_count": 32,
+      "assigned_count": 29,
+      "first_version": "Unicode 5.0"
+    },
+    {
+      "name": "Lydian",
+      "start": "U+10920",
+      "end": "U+1093F",
+      "file": "blocks/10920-1093F.json",
+      "record_count": 32,
+      "assigned_count": 27,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Sidetic",
+      "start": "U+10940",
+      "end": "U+1095F",
+      "file": "blocks/10940-1095F.json",
+      "record_count": 32,
+      "assigned_count": 26,
+      "first_version": "Unicode 17.0"
+    },
+    {
+      "name": "Meroitic Hieroglyphs",
+      "start": "U+10980",
+      "end": "U+1099F",
+      "file": "blocks/10980-1099F.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Meroitic Cursive",
+      "start": "U+109A0",
+      "end": "U+109FF",
+      "file": "blocks/109A0-109FF.json",
+      "record_count": 96,
+      "assigned_count": 90,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Kharoshthi",
+      "start": "U+10A00",
+      "end": "U+10A5F",
+      "file": "blocks/10A00-10A5F.json",
+      "record_count": 96,
+      "assigned_count": 68,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Old South Arabian",
+      "start": "U+10A60",
+      "end": "U+10A7F",
+      "file": "blocks/10A60-10A7F.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Old North Arabian",
+      "start": "U+10A80",
+      "end": "U+10A9F",
+      "file": "blocks/10A80-10A9F.json",
+      "record_count": 32,
+      "assigned_count": 32,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Manichaean",
+      "start": "U+10AC0",
+      "end": "U+10AFF",
+      "file": "blocks/10AC0-10AFF.json",
+      "record_count": 64,
+      "assigned_count": 51,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Avestan",
+      "start": "U+10B00",
+      "end": "U+10B3F",
+      "file": "blocks/10B00-10B3F.json",
+      "record_count": 64,
+      "assigned_count": 61,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Inscriptional Parthian",
+      "start": "U+10B40",
+      "end": "U+10B5F",
+      "file": "blocks/10B40-10B5F.json",
+      "record_count": 32,
+      "assigned_count": 30,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Inscriptional Pahlavi",
+      "start": "U+10B60",
+      "end": "U+10B7F",
+      "file": "blocks/10B60-10B7F.json",
+      "record_count": 32,
+      "assigned_count": 27,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Psalter Pahlavi",
+      "start": "U+10B80",
+      "end": "U+10BAF",
+      "file": "blocks/10B80-10BAF.json",
+      "record_count": 48,
+      "assigned_count": 29,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Old Turkic",
+      "start": "U+10C00",
+      "end": "U+10C4F",
+      "file": "blocks/10C00-10C4F.json",
+      "record_count": 80,
+      "assigned_count": 73,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Old Hungarian",
+      "start": "U+10C80",
+      "end": "U+10CFF",
+      "file": "blocks/10C80-10CFF.json",
+      "record_count": 128,
+      "assigned_count": 108,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "Hanifi Rohingya",
+      "start": "U+10D00",
+      "end": "U+10D3F",
+      "file": "blocks/10D00-10D3F.json",
+      "record_count": 64,
+      "assigned_count": 50,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Garay",
+      "start": "U+10D40",
+      "end": "U+10D8F",
+      "file": "blocks/10D40-10D8F.json",
+      "record_count": 80,
+      "assigned_count": 69,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Rumi Numeral Symbols",
+      "start": "U+10E60",
+      "end": "U+10E7F",
+      "file": "blocks/10E60-10E7F.json",
+      "record_count": 32,
+      "assigned_count": 31,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Yezidi",
+      "start": "U+10E80",
+      "end": "U+10EBF",
+      "file": "blocks/10E80-10EBF.json",
+      "record_count": 64,
+      "assigned_count": 47,
+      "first_version": "Unicode 13.0"
+    },
+    {
+      "name": "Arabic Extended-C",
+      "start": "U+10EC0",
+      "end": "U+10EFF",
+      "file": "blocks/10EC0-10EFF.json",
+      "record_count": 64,
+      "assigned_count": 60,
+      "first_version": "Unicode 15.0"
+    },
+    {
+      "name": "Old Sogdian",
+      "start": "U+10F00",
+      "end": "U+10F2F",
+      "file": "blocks/10F00-10F2F.json",
+      "record_count": 48,
+      "assigned_count": 40,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Sogdian",
+      "start": "U+10F30",
+      "end": "U+10F6F",
+      "file": "blocks/10F30-10F6F.json",
+      "record_count": 64,
+      "assigned_count": 42,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Old Uyghur",
+      "start": "U+10F70",
+      "end": "U+10FAF",
+      "file": "blocks/10F70-10FAF.json",
+      "record_count": 64,
+      "assigned_count": 26,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Chorasmian",
+      "start": "U+10FB0",
+      "end": "U+10FDF",
+      "file": "blocks/10FB0-10FDF.json",
+      "record_count": 48,
+      "assigned_count": 28,
+      "first_version": "Unicode 13.0"
+    },
+    {
+      "name": "Elymaic",
+      "start": "U+10FE0",
+      "end": "U+10FFF",
+      "file": "blocks/10FE0-10FFF.json",
+      "record_count": 32,
+      "assigned_count": 23,
+      "first_version": "Unicode 12.0"
+    },
+    {
+      "name": "Brahmi",
+      "start": "U+11000",
+      "end": "U+1107F",
+      "file": "blocks/11000-1107F.json",
+      "record_count": 128,
+      "assigned_count": 115,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Kaithi",
+      "start": "U+11080",
+      "end": "U+110CF",
+      "file": "blocks/11080-110CF.json",
+      "record_count": 80,
+      "assigned_count": 68,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Sora Sompeng",
+      "start": "U+110D0",
+      "end": "U+110FF",
+      "file": "blocks/110D0-110FF.json",
+      "record_count": 48,
+      "assigned_count": 35,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Chakma",
+      "start": "U+11100",
+      "end": "U+1114F",
+      "file": "blocks/11100-1114F.json",
+      "record_count": 80,
+      "assigned_count": 71,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Mahajani",
+      "start": "U+11150",
+      "end": "U+1117F",
+      "file": "blocks/11150-1117F.json",
+      "record_count": 48,
+      "assigned_count": 39,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Sharada",
+      "start": "U+11180",
+      "end": "U+111DF",
+      "file": "blocks/11180-111DF.json",
+      "record_count": 96,
+      "assigned_count": 96,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Sinhala Archaic Numbers",
+      "start": "U+111E0",
+      "end": "U+111FF",
+      "file": "blocks/111E0-111FF.json",
+      "record_count": 32,
+      "assigned_count": 20,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Khojki",
+      "start": "U+11200",
+      "end": "U+1124F",
+      "file": "blocks/11200-1124F.json",
+      "record_count": 80,
+      "assigned_count": 65,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Multani",
+      "start": "U+11280",
+      "end": "U+112AF",
+      "file": "blocks/11280-112AF.json",
+      "record_count": 48,
+      "assigned_count": 38,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "Khudawadi",
+      "start": "U+112B0",
+      "end": "U+112FF",
+      "file": "blocks/112B0-112FF.json",
+      "record_count": 80,
+      "assigned_count": 69,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Grantha",
+      "start": "U+11300",
+      "end": "U+1137F",
+      "file": "blocks/11300-1137F.json",
+      "record_count": 128,
+      "assigned_count": 86,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Tulu-Tigalari",
+      "start": "U+11380",
+      "end": "U+113FF",
+      "file": "blocks/11380-113FF.json",
+      "record_count": 128,
+      "assigned_count": 80,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Newa",
+      "start": "U+11400",
+      "end": "U+1147F",
+      "file": "blocks/11400-1147F.json",
+      "record_count": 128,
+      "assigned_count": 97,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Tirhuta",
+      "start": "U+11480",
+      "end": "U+114DF",
+      "file": "blocks/11480-114DF.json",
+      "record_count": 96,
+      "assigned_count": 82,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Siddham",
+      "start": "U+11580",
+      "end": "U+115FF",
+      "file": "blocks/11580-115FF.json",
+      "record_count": 128,
+      "assigned_count": 92,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Modi",
+      "start": "U+11600",
+      "end": "U+1165F",
+      "file": "blocks/11600-1165F.json",
+      "record_count": 96,
+      "assigned_count": 79,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Mongolian Supplement",
+      "start": "U+11660",
+      "end": "U+1167F",
+      "file": "blocks/11660-1167F.json",
+      "record_count": 32,
+      "assigned_count": 13,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Takri",
+      "start": "U+11680",
+      "end": "U+116CF",
+      "file": "blocks/11680-116CF.json",
+      "record_count": 80,
+      "assigned_count": 68,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Myanmar Extended-C",
+      "start": "U+116D0",
+      "end": "U+116FF",
+      "file": "blocks/116D0-116FF.json",
+      "record_count": 48,
+      "assigned_count": 20,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Ahom",
+      "start": "U+11700",
+      "end": "U+1174F",
+      "file": "blocks/11700-1174F.json",
+      "record_count": 80,
+      "assigned_count": 65,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "Dogra",
+      "start": "U+11800",
+      "end": "U+1184F",
+      "file": "blocks/11800-1184F.json",
+      "record_count": 80,
+      "assigned_count": 60,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Warang Citi",
+      "start": "U+118A0",
+      "end": "U+118FF",
+      "file": "blocks/118A0-118FF.json",
+      "record_count": 96,
+      "assigned_count": 84,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Dives Akuru",
+      "start": "U+11900",
+      "end": "U+1195F",
+      "file": "blocks/11900-1195F.json",
+      "record_count": 96,
+      "assigned_count": 72,
+      "first_version": "Unicode 13.0"
+    },
+    {
+      "name": "Nandinagari",
+      "start": "U+119A0",
+      "end": "U+119FF",
+      "file": "blocks/119A0-119FF.json",
+      "record_count": 96,
+      "assigned_count": 65,
+      "first_version": "Unicode 12.0"
+    },
+    {
+      "name": "Zanabazar Square",
+      "start": "U+11A00",
+      "end": "U+11A4F",
+      "file": "blocks/11A00-11A4F.json",
+      "record_count": 80,
+      "assigned_count": 72,
+      "first_version": "Unicode 10.0"
+    },
+    {
+      "name": "Soyombo",
+      "start": "U+11A50",
+      "end": "U+11AAF",
+      "file": "blocks/11A50-11AAF.json",
+      "record_count": 96,
+      "assigned_count": 83,
+      "first_version": "Unicode 10.0"
+    },
+    {
+      "name": "Unified Canadian Aboriginal Syllabics Extended-A",
+      "start": "U+11AB0",
+      "end": "U+11ABF",
+      "file": "blocks/11AB0-11ABF.json",
+      "record_count": 16,
+      "assigned_count": 16,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Pau Cin Hau",
+      "start": "U+11AC0",
+      "end": "U+11AFF",
+      "file": "blocks/11AC0-11AFF.json",
+      "record_count": 64,
+      "assigned_count": 57,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Devanagari Extended-A",
+      "start": "U+11B00",
+      "end": "U+11B5F",
+      "file": "blocks/11B00-11B5F.json",
+      "record_count": 96,
+      "assigned_count": 11,
+      "first_version": "Unicode 15.0"
+    },
+    {
+      "name": "Sharada Supplement",
+      "start": "U+11B60",
+      "end": "U+11B7F",
+      "file": "blocks/11B60-11B7F.json",
+      "record_count": 32,
+      "assigned_count": 8,
+      "first_version": "Unicode 17.0"
+    },
+    {
+      "name": "Sunuwar",
+      "start": "U+11BC0",
+      "end": "U+11BFF",
+      "file": "blocks/11BC0-11BFF.json",
+      "record_count": 64,
+      "assigned_count": 44,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Bhaiksuki",
+      "start": "U+11C00",
+      "end": "U+11C6F",
+      "file": "blocks/11C00-11C6F.json",
+      "record_count": 112,
+      "assigned_count": 97,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Marchen",
+      "start": "U+11C70",
+      "end": "U+11CBF",
+      "file": "blocks/11C70-11CBF.json",
+      "record_count": 80,
+      "assigned_count": 68,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Masaram Gondi",
+      "start": "U+11D00",
+      "end": "U+11D5F",
+      "file": "blocks/11D00-11D5F.json",
+      "record_count": 96,
+      "assigned_count": 75,
+      "first_version": "Unicode 10.0"
+    },
+    {
+      "name": "Gunjala Gondi",
+      "start": "U+11D60",
+      "end": "U+11DAF",
+      "file": "blocks/11D60-11DAF.json",
+      "record_count": 80,
+      "assigned_count": 63,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Tolong Siki",
+      "start": "U+11DB0",
+      "end": "U+11DEF",
+      "file": "blocks/11DB0-11DEF.json",
+      "record_count": 64,
+      "assigned_count": 54,
+      "first_version": "Unicode 17.0"
+    },
+    {
+      "name": "Bengali Supplement",
+      "start": "U+11DF0",
+      "end": "U+11DFF",
+      "file": "blocks/11DF0-11DFF.json",
+      "record_count": 16,
+      "assigned_count": 2,
+      "first_version": "Unicode 18.0"
+    },
+    {
+      "name": "Makasar",
+      "start": "U+11EE0",
+      "end": "U+11EFF",
+      "file": "blocks/11EE0-11EFF.json",
+      "record_count": 32,
+      "assigned_count": 25,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Kawi",
+      "start": "U+11F00",
+      "end": "U+11F5F",
+      "file": "blocks/11F00-11F5F.json",
+      "record_count": 96,
+      "assigned_count": 87,
+      "first_version": "Unicode 15.0"
+    },
+    {
+      "name": "Lisu Supplement",
+      "start": "U+11FB0",
+      "end": "U+11FBF",
+      "file": "blocks/11FB0-11FBF.json",
+      "record_count": 16,
+      "assigned_count": 1,
+      "first_version": "Unicode 13.0"
+    },
+    {
+      "name": "Tamil Supplement",
+      "start": "U+11FC0",
+      "end": "U+11FFF",
+      "file": "blocks/11FC0-11FFF.json",
+      "record_count": 64,
+      "assigned_count": 51,
+      "first_version": "Unicode 12.0"
+    },
+    {
+      "name": "Cuneiform",
+      "start": "U+12000",
+      "end": "U+123FF",
+      "file": "blocks/12000-123FF.json",
+      "record_count": 1024,
+      "assigned_count": 922,
+      "first_version": "Unicode 5.0"
+    },
+    {
+      "name": "Cuneiform Numbers and Punctuation",
+      "start": "U+12400",
+      "end": "U+1247F",
+      "file": "blocks/12400-1247F.json",
+      "record_count": 128,
+      "assigned_count": 128,
+      "first_version": "Unicode 5.0"
+    },
+    {
+      "name": "Early Dynastic Cuneiform",
+      "start": "U+12480",
+      "end": "U+1254F",
+      "file": "blocks/12480-1254F.json",
+      "record_count": 208,
+      "assigned_count": 196,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "Archaic Cuneiform Numerals",
+      "start": "U+12550",
+      "end": "U+1268F",
+      "file": "blocks/12550-1268F.json",
+      "record_count": 320,
+      "assigned_count": 311,
+      "first_version": "Unicode 18.0"
+    },
+    {
+      "name": "Cypro-Minoan",
+      "start": "U+12F90",
+      "end": "U+12FFF",
+      "file": "blocks/12F90-12FFF.json",
+      "record_count": 112,
+      "assigned_count": 99,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Egyptian Hieroglyphs",
+      "start": "U+13000",
+      "end": "U+1342F",
+      "file": "blocks/13000-1342F.json",
+      "record_count": 1072,
+      "assigned_count": 1072,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Egyptian Hieroglyph Format Controls",
+      "start": "U+13430",
+      "end": "U+1345F",
+      "file": "blocks/13430-1345F.json",
+      "record_count": 48,
+      "assigned_count": 38,
+      "first_version": "Unicode 12.0"
+    },
+    {
+      "name": "Egyptian Hieroglyphs Extended-A",
+      "start": "U+13460",
+      "end": "U+143FF",
+      "file": "blocks/13460-143FF.json",
+      "record_count": 4000,
+      "assigned_count": 3995,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Anatolian Hieroglyphs",
+      "start": "U+14400",
+      "end": "U+1467F",
+      "file": "blocks/14400-1467F.json",
+      "record_count": 640,
+      "assigned_count": 583,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "Gurung Khema",
+      "start": "U+16100",
+      "end": "U+1613F",
+      "file": "blocks/16100-1613F.json",
+      "record_count": 64,
+      "assigned_count": 58,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Bamum Supplement",
+      "start": "U+16800",
+      "end": "U+16A3F",
+      "file": "blocks/16800-16A3F.json",
+      "record_count": 576,
+      "assigned_count": 569,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Mro",
+      "start": "U+16A40",
+      "end": "U+16A6F",
+      "file": "blocks/16A40-16A6F.json",
+      "record_count": 48,
+      "assigned_count": 43,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Tangsa",
+      "start": "U+16A70",
+      "end": "U+16ACF",
+      "file": "blocks/16A70-16ACF.json",
+      "record_count": 96,
+      "assigned_count": 89,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Bassa Vah",
+      "start": "U+16AD0",
+      "end": "U+16AFF",
+      "file": "blocks/16AD0-16AFF.json",
+      "record_count": 48,
+      "assigned_count": 36,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Pahawh Hmong",
+      "start": "U+16B00",
+      "end": "U+16B8F",
+      "file": "blocks/16B00-16B8F.json",
+      "record_count": 144,
+      "assigned_count": 127,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Kirat Rai",
+      "start": "U+16D40",
+      "end": "U+16D7F",
+      "file": "blocks/16D40-16D7F.json",
+      "record_count": 64,
+      "assigned_count": 58,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Medefaidrin",
+      "start": "U+16E40",
+      "end": "U+16E9F",
+      "file": "blocks/16E40-16E9F.json",
+      "record_count": 96,
+      "assigned_count": 91,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Beria Erfe",
+      "start": "U+16EA0",
+      "end": "U+16EDF",
+      "file": "blocks/16EA0-16EDF.json",
+      "record_count": 64,
+      "assigned_count": 50,
+      "first_version": "Unicode 17.0"
+    },
+    {
+      "name": "Miao",
+      "start": "U+16F00",
+      "end": "U+16F9F",
+      "file": "blocks/16F00-16F9F.json",
+      "record_count": 160,
+      "assigned_count": 149,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Ideographic Symbols and Punctuation",
+      "start": "U+16FE0",
+      "end": "U+16FFF",
+      "file": "blocks/16FE0-16FFF.json",
+      "record_count": 32,
+      "assigned_count": 12,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Tangut",
+      "start": "U+17000",
+      "end": "U+187FF",
+      "file": "blocks/17000-187FF.json",
+      "record_count": 6144,
+      "assigned_count": 6144,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Tangut Components",
+      "start": "U+18800",
+      "end": "U+18AFF",
+      "file": "blocks/18800-18AFF.json",
+      "record_count": 768,
+      "assigned_count": 768,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Khitan Small Script",
+      "start": "U+18B00",
+      "end": "U+18CFF",
+      "file": "blocks/18B00-18CFF.json",
+      "record_count": 512,
+      "assigned_count": 476,
+      "first_version": "Unicode 13.0"
+    },
+    {
+      "name": "Tangut Supplement",
+      "start": "U+18D00",
+      "end": "U+18D7F",
+      "file": "blocks/18D00-18D7F.json",
+      "record_count": 128,
+      "assigned_count": 33,
+      "first_version": "Unicode 13.0"
+    },
+    {
+      "name": "Tangut Components Supplement",
+      "start": "U+18D80",
+      "end": "U+18DFF",
+      "file": "blocks/18D80-18DFF.json",
+      "record_count": 128,
+      "assigned_count": 115,
+      "first_version": "Unicode 17.0"
+    },
+    {
+      "name": "Jurchen",
+      "start": "U+18E00",
+      "end": "U+1919F",
+      "file": "blocks/18E00-1919F.json",
+      "record_count": 928,
+      "assigned_count": 914,
+      "first_version": "Unicode 18.0"
+    },
+    {
+      "name": "Jurchen Radicals",
+      "start": "U+191A0",
+      "end": "U+191DF",
+      "file": "blocks/191A0-191DF.json",
+      "record_count": 64,
+      "assigned_count": 51,
+      "first_version": "Unicode 18.0"
+    },
+    {
+      "name": "Kana Extended-B",
+      "start": "U+1AFF0",
+      "end": "U+1AFFF",
+      "file": "blocks/1AFF0-1AFFF.json",
+      "record_count": 16,
+      "assigned_count": 13,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Kana Supplement",
+      "start": "U+1B000",
+      "end": "U+1B0FF",
+      "file": "blocks/1B000-1B0FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Kana Extended-A",
+      "start": "U+1B100",
+      "end": "U+1B12F",
+      "file": "blocks/1B100-1B12F.json",
+      "record_count": 48,
+      "assigned_count": 41,
+      "first_version": "Unicode 10.0"
+    },
+    {
+      "name": "Small Kana Extension",
+      "start": "U+1B130",
+      "end": "U+1B16F",
+      "file": "blocks/1B130-1B16F.json",
+      "record_count": 64,
+      "assigned_count": 10,
+      "first_version": "Unicode 12.0"
+    },
+    {
+      "name": "Nushu",
+      "start": "U+1B170",
+      "end": "U+1B2FF",
+      "file": "blocks/1B170-1B2FF.json",
+      "record_count": 400,
+      "assigned_count": 396,
+      "first_version": "Unicode 10.0"
+    },
+    {
+      "name": "Duployan",
+      "start": "U+1BC00",
+      "end": "U+1BC9F",
+      "file": "blocks/1BC00-1BC9F.json",
+      "record_count": 160,
+      "assigned_count": 143,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Shorthand Format Controls",
+      "start": "U+1BCA0",
+      "end": "U+1BCAF",
+      "file": "blocks/1BCA0-1BCAF.json",
+      "record_count": 16,
+      "assigned_count": 4,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Symbols for Legacy Computing Supplement",
+      "start": "U+1CC00",
+      "end": "U+1CEBF",
+      "file": "blocks/1CC00-1CEBF.json",
+      "record_count": 704,
+      "assigned_count": 695,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Miscellaneous Symbols Supplement",
+      "start": "U+1CEC0",
+      "end": "U+1CEFF",
+      "file": "blocks/1CEC0-1CEFF.json",
+      "record_count": 64,
+      "assigned_count": 53,
+      "first_version": "Unicode 17.0"
+    },
+    {
+      "name": "Znamenny Musical Notation",
+      "start": "U+1CF00",
+      "end": "U+1CFCF",
+      "file": "blocks/1CF00-1CFCF.json",
+      "record_count": 208,
+      "assigned_count": 185,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Byzantine Musical Symbols",
+      "start": "U+1D000",
+      "end": "U+1D0FF",
+      "file": "blocks/1D000-1D0FF.json",
+      "record_count": 256,
+      "assigned_count": 246,
+      "first_version": "Unicode 3.1"
+    },
+    {
+      "name": "Musical Symbols",
+      "start": "U+1D100",
+      "end": "U+1D1FF",
+      "file": "blocks/1D100-1D1FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 3.1"
+    },
+    {
+      "name": "Ancient Greek Musical Notation",
+      "start": "U+1D200",
+      "end": "U+1D24F",
+      "file": "blocks/1D200-1D24F.json",
+      "record_count": 80,
+      "assigned_count": 70,
+      "first_version": "Unicode 4.1"
+    },
+    {
+      "name": "Musical Symbols Supplement",
+      "start": "U+1D250",
+      "end": "U+1D28F",
+      "file": "blocks/1D250-1D28F.json",
+      "record_count": 64,
+      "assigned_count": 50,
+      "first_version": "Unicode 18.0"
+    },
+    {
+      "name": "Kaktovik Numerals",
+      "start": "U+1D2C0",
+      "end": "U+1D2DF",
+      "file": "blocks/1D2C0-1D2DF.json",
+      "record_count": 32,
+      "assigned_count": 20,
+      "first_version": "Unicode 15.0"
+    },
+    {
+      "name": "Mayan Numerals",
+      "start": "U+1D2E0",
+      "end": "U+1D2FF",
+      "file": "blocks/1D2E0-1D2FF.json",
+      "record_count": 32,
+      "assigned_count": 20,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Tai Xuan Jing Symbols",
+      "start": "U+1D300",
+      "end": "U+1D35F",
+      "file": "blocks/1D300-1D35F.json",
+      "record_count": 96,
+      "assigned_count": 87,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Counting Rod Numerals",
+      "start": "U+1D360",
+      "end": "U+1D37F",
+      "file": "blocks/1D360-1D37F.json",
+      "record_count": 32,
+      "assigned_count": 25,
+      "first_version": "Unicode 5.0"
+    },
+    {
+      "name": "Mathematical Alphanumeric Symbols",
+      "start": "U+1D400",
+      "end": "U+1D7FF",
+      "file": "blocks/1D400-1D7FF.json",
+      "record_count": 1024,
+      "assigned_count": 997,
+      "first_version": "Unicode 3.1"
+    },
+    {
+      "name": "Sutton SignWriting",
+      "start": "U+1D800",
+      "end": "U+1DAAF",
+      "file": "blocks/1D800-1DAAF.json",
+      "record_count": 688,
+      "assigned_count": 672,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "Miscellaneous Symbols and Arrows Extended",
+      "start": "U+1DB00",
+      "end": "U+1DBFF",
+      "file": "blocks/1DB00-1DBFF.json",
+      "record_count": 256,
+      "assigned_count": 29,
+      "first_version": "Unicode 18.0"
+    },
+    {
+      "name": "Latin Extended-G",
+      "start": "U+1DF00",
+      "end": "U+1DFFF",
+      "file": "blocks/1DF00-1DFFF.json",
+      "record_count": 256,
+      "assigned_count": 188,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Glagolitic Supplement",
+      "start": "U+1E000",
+      "end": "U+1E02F",
+      "file": "blocks/1E000-1E02F.json",
+      "record_count": 48,
+      "assigned_count": 38,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Cyrillic Extended-D",
+      "start": "U+1E030",
+      "end": "U+1E08F",
+      "file": "blocks/1E030-1E08F.json",
+      "record_count": 96,
+      "assigned_count": 63,
+      "first_version": "Unicode 15.0"
+    },
+    {
+      "name": "Nyiakeng Puachue Hmong",
+      "start": "U+1E100",
+      "end": "U+1E14F",
+      "file": "blocks/1E100-1E14F.json",
+      "record_count": 80,
+      "assigned_count": 71,
+      "first_version": "Unicode 12.0"
+    },
+    {
+      "name": "Toto",
+      "start": "U+1E290",
+      "end": "U+1E2BF",
+      "file": "blocks/1E290-1E2BF.json",
+      "record_count": 48,
+      "assigned_count": 31,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Wancho",
+      "start": "U+1E2C0",
+      "end": "U+1E2FF",
+      "file": "blocks/1E2C0-1E2FF.json",
+      "record_count": 64,
+      "assigned_count": 59,
+      "first_version": "Unicode 12.0"
+    },
+    {
+      "name": "Nag Mundari",
+      "start": "U+1E4D0",
+      "end": "U+1E4FF",
+      "file": "blocks/1E4D0-1E4FF.json",
+      "record_count": 48,
+      "assigned_count": 42,
+      "first_version": "Unicode 15.0"
+    },
+    {
+      "name": "Ol Onal",
+      "start": "U+1E5D0",
+      "end": "U+1E5FF",
+      "file": "blocks/1E5D0-1E5FF.json",
+      "record_count": 48,
+      "assigned_count": 44,
+      "first_version": "Unicode 16.0"
+    },
+    {
+      "name": "Tai Yo",
+      "start": "U+1E6C0",
+      "end": "U+1E6FF",
+      "file": "blocks/1E6C0-1E6FF.json",
+      "record_count": 64,
+      "assigned_count": 55,
+      "first_version": "Unicode 17.0"
+    },
+    {
+      "name": "Ethiopic Extended-B",
+      "start": "U+1E7E0",
+      "end": "U+1E7FF",
+      "file": "blocks/1E7E0-1E7FF.json",
+      "record_count": 32,
+      "assigned_count": 28,
+      "first_version": "Unicode 14.0"
+    },
+    {
+      "name": "Mende Kikakui",
+      "start": "U+1E800",
+      "end": "U+1E8DF",
+      "file": "blocks/1E800-1E8DF.json",
+      "record_count": 224,
+      "assigned_count": 213,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Adlam",
+      "start": "U+1E900",
+      "end": "U+1E95F",
+      "file": "blocks/1E900-1E95F.json",
+      "record_count": 96,
+      "assigned_count": 88,
+      "first_version": "Unicode 9.0"
+    },
+    {
+      "name": "Indic Siyaq Numbers",
+      "start": "U+1EC70",
+      "end": "U+1ECBF",
+      "file": "blocks/1EC70-1ECBF.json",
+      "record_count": 80,
+      "assigned_count": 68,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Ottoman Siyaq Numbers",
+      "start": "U+1ED00",
+      "end": "U+1ED4F",
+      "file": "blocks/1ED00-1ED4F.json",
+      "record_count": 80,
+      "assigned_count": 61,
+      "first_version": "Unicode 12.0"
+    },
+    {
+      "name": "Arabic Mathematical Alphabetic Symbols",
+      "start": "U+1EE00",
+      "end": "U+1EEFF",
+      "file": "blocks/1EE00-1EEFF.json",
+      "record_count": 256,
+      "assigned_count": 143,
+      "first_version": "Unicode 6.1"
+    },
+    {
+      "name": "Mahjong Tiles",
+      "start": "U+1F000",
+      "end": "U+1F02F",
+      "file": "blocks/1F000-1F02F.json",
+      "record_count": 48,
+      "assigned_count": 44,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Domino Tiles",
+      "start": "U+1F030",
+      "end": "U+1F09F",
+      "file": "blocks/1F030-1F09F.json",
+      "record_count": 112,
+      "assigned_count": 100,
+      "first_version": "Unicode 5.1"
+    },
+    {
+      "name": "Playing Cards",
+      "start": "U+1F0A0",
+      "end": "U+1F0FF",
+      "file": "blocks/1F0A0-1F0FF.json",
+      "record_count": 96,
+      "assigned_count": 82,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Enclosed Alphanumeric Supplement",
+      "start": "U+1F100",
+      "end": "U+1F1FF",
+      "file": "blocks/1F100-1F1FF.json",
+      "record_count": 256,
+      "assigned_count": 201,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Enclosed Ideographic Supplement",
+      "start": "U+1F200",
+      "end": "U+1F2FF",
+      "file": "blocks/1F200-1F2FF.json",
+      "record_count": 256,
+      "assigned_count": 64,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "Miscellaneous Symbols and Pictographs",
+      "start": "U+1F300",
+      "end": "U+1F5FF",
+      "file": "blocks/1F300-1F5FF.json",
+      "record_count": 768,
+      "assigned_count": 768,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Emoticons",
+      "start": "U+1F600",
+      "end": "U+1F64F",
+      "file": "blocks/1F600-1F64F.json",
+      "record_count": 80,
+      "assigned_count": 80,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Ornamental Dingbats",
+      "start": "U+1F650",
+      "end": "U+1F67F",
+      "file": "blocks/1F650-1F67F.json",
+      "record_count": 48,
+      "assigned_count": 48,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Transport and Map Symbols",
+      "start": "U+1F680",
+      "end": "U+1F6FF",
+      "file": "blocks/1F680-1F6FF.json",
+      "record_count": 128,
+      "assigned_count": 120,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Alchemical Symbols",
+      "start": "U+1F700",
+      "end": "U+1F77F",
+      "file": "blocks/1F700-1F77F.json",
+      "record_count": 128,
+      "assigned_count": 128,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "Geometric Shapes Extended",
+      "start": "U+1F780",
+      "end": "U+1F7FF",
+      "file": "blocks/1F780-1F7FF.json",
+      "record_count": 128,
+      "assigned_count": 120,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Supplemental Arrows-C",
+      "start": "U+1F800",
+      "end": "U+1F8FF",
+      "file": "blocks/1F800-1F8FF.json",
+      "record_count": 256,
+      "assigned_count": 171,
+      "first_version": "Unicode 7.0"
+    },
+    {
+      "name": "Supplemental Symbols and Pictographs",
+      "start": "U+1F900",
+      "end": "U+1F9FF",
+      "file": "blocks/1F900-1F9FF.json",
+      "record_count": 256,
+      "assigned_count": 256,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "Chess Symbols",
+      "start": "U+1FA00",
+      "end": "U+1FA6F",
+      "file": "blocks/1FA00-1FA6F.json",
+      "record_count": 112,
+      "assigned_count": 102,
+      "first_version": "Unicode 11.0"
+    },
+    {
+      "name": "Symbols and Pictographs Extended-A",
+      "start": "U+1FA70",
+      "end": "U+1FAFF",
+      "file": "blocks/1FA70-1FAFF.json",
+      "record_count": 144,
+      "assigned_count": 128,
+      "first_version": "Unicode 12.0"
+    },
+    {
+      "name": "Symbols for Legacy Computing",
+      "start": "U+1FB00",
+      "end": "U+1FBFF",
+      "file": "blocks/1FB00-1FBFF.json",
+      "record_count": 256,
+      "assigned_count": 250,
+      "first_version": "Unicode 13.0"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension B",
+      "start": "U+20000",
+      "end": "U+2A6DF",
+      "file": "blocks/20000-2A6DF.json",
+      "record_count": 42720,
+      "assigned_count": 42720,
+      "first_version": "Unicode 3.1"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension C",
+      "start": "U+2A700",
+      "end": "U+2B73F",
+      "file": "blocks/2A700-2B73F.json",
+      "record_count": 4160,
+      "assigned_count": 4160,
+      "first_version": "Unicode 5.2"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension D",
+      "start": "U+2B740",
+      "end": "U+2B81F",
+      "file": "blocks/2B740-2B81F.json",
+      "record_count": 224,
+      "assigned_count": 223,
+      "first_version": "Unicode 6.0"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension E",
+      "start": "U+2B820",
+      "end": "U+2CEAF",
+      "file": "blocks/2B820-2CEAF.json",
+      "record_count": 5776,
+      "assigned_count": 5774,
+      "first_version": "Unicode 8.0"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension F",
+      "start": "U+2CEB0",
+      "end": "U+2EBEF",
+      "file": "blocks/2CEB0-2EBEF.json",
+      "record_count": 7488,
+      "assigned_count": 7473,
+      "first_version": "Unicode 10.0"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension I",
+      "start": "U+2EBF0",
+      "end": "U+2EE5F",
+      "file": "blocks/2EBF0-2EE5F.json",
+      "record_count": 624,
+      "assigned_count": 622,
+      "first_version": "Unicode 15.1"
+    },
+    {
+      "name": "CJK Compatibility Ideographs Supplement",
+      "start": "U+2F800",
+      "end": "U+2FA1F",
+      "file": "blocks/2F800-2FA1F.json",
+      "record_count": 544,
+      "assigned_count": 542,
+      "first_version": "Unicode 3.1"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension G",
+      "start": "U+30000",
+      "end": "U+3134F",
+      "file": "blocks/30000-3134F.json",
+      "record_count": 4944,
+      "assigned_count": 4939,
+      "first_version": "Unicode 13.0"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension H",
+      "start": "U+31350",
+      "end": "U+323AF",
+      "file": "blocks/31350-323AF.json",
+      "record_count": 4192,
+      "assigned_count": 4192,
+      "first_version": "Unicode 15.0"
+    },
+    {
+      "name": "CJK Unified Ideographs Extension J",
+      "start": "U+323B0",
+      "end": "U+3347F",
+      "file": "blocks/323B0-3347F.json",
+      "record_count": 4304,
+      "assigned_count": 4298,
+      "first_version": "Unicode 17.0"
+    },
+    {
+      "name": "Seal",
+      "start": "U+3D000",
+      "end": "U+3FC3F",
+      "file": "blocks/3D000-3FC3F.json",
+      "record_count": 11328,
+      "assigned_count": 11328,
+      "first_version": "Unicode 18.0"
+    },
+    {
+      "name": "Tags",
+      "start": "U+E0000",
+      "end": "U+E007F",
+      "file": "blocks/E0000-E007F.json",
+      "record_count": 128,
+      "assigned_count": 97,
+      "first_version": "Unicode 3.1"
+    },
+    {
+      "name": "Variation Selectors Supplement",
+      "start": "U+E0100",
+      "end": "U+E01EF",
+      "file": "blocks/E0100-E01EF.json",
+      "record_count": 240,
+      "assigned_count": 240,
+      "first_version": "Unicode 4.0"
+    },
+    {
+      "name": "Supplementary Private Use Area-A",
+      "start": "U+F0000",
+      "end": "U+FFFFF",
+      "file": "blocks/F0000-FFFFF.json",
+      "record_count": 65536,
+      "assigned_count": 0,
+      "first_version": "Unicode 2.0"
+    },
+    {
+      "name": "Supplementary Private Use Area-B",
+      "start": "U+100000",
+      "end": "U+10FFFF",
+      "file": "blocks/100000-10FFFF.json",
+      "record_count": 65536,
+      "assigned_count": 0,
+      "first_version": "Unicode 2.0"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Unicode Character Database (UCD)",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/",
+      "fields": [
+        "code",
+        "name",
+        "general_category",
+        "added_on"
+      ]
+    },
+    {
+      "name": "UCD Blocks.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/Blocks.txt",
+      "fields": [
+        "block"
+      ]
+    },
+    {
+      "name": "UCD DerivedAge.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/DerivedAge.txt",
+      "fields": [
+        "added_on"
+      ]
+    },
+    {
+      "name": "UCD Scripts.txt / ScriptExtensions.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/",
+      "fields": [
+        "scripts"
+      ]
+    },
+    {
+      "name": "UCD NameAliases.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/NameAliases.txt",
+      "fields": [
+        "aliases"
+      ]
+    }
+  ],
+  "notes": [
+    "Unassigned code points within populated blocks are included with type \"unassigned\" and null name/detail/image.",
+    "Blocks with no assigned characters are skipped entirely.",
+    "Phase 3 complete: 146,784 glyph images rendered from system fonts and referenced via relative image paths.",
+    "Images are 64x64 PNG with transparent background, stored under characters_catalouge/images/.",
+    "Image coverage: 46.34% of all records. Private-use (137,468) and ordinary letters/numbers are intentionally skipped.",
+    "Deprecated characters are flagged with deprecated=true and type=\"deprecated\".",
+    "Noncharacters are computed per the Unicode specification.",
+    "Private Use Area code points are all included as type \"private-use\".",
+    "Surrogate code points have character=null (cannot be represented in JSON strings).",
+    "Control character names come from UnicodeData.txt field 11 (comment)."
+  ]
+}

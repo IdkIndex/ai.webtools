@@ -1,0 +1,1671 @@
+{
+  "block": "Arabic Extended-C",
+  "start": "U+10EC0",
+  "end": "U+10EFF",
+  "version": "18.0.0",
+  "record_count": 64,
+  "assigned_count": 60,
+  "private_use_count": 0,
+  "unassigned_count": 4,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": null,
+      "code": "U+10EC0",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Extended-C",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10EC1",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Extended-C",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻂",
+      "code": "U+10EC2",
+      "name": "ARABIC LETTER DAL WITH TWO DOTS VERTICALLY BELOW",
+      "aliases": [],
+      "added_on": "Unicode 16.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻃",
+      "code": "U+10EC3",
+      "name": "ARABIC LETTER TAH WITH TWO DOTS VERTICALLY BELOW",
+      "aliases": [],
+      "added_on": "Unicode 16.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻄",
+      "code": "U+10EC4",
+      "name": "ARABIC LETTER KAF WITH TWO DOTS VERTICALLY BELOW",
+      "aliases": [],
+      "added_on": "Unicode 16.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻅",
+      "code": "U+10EC5",
+      "name": "ARABIC SMALL YEH BARREE WITH TWO DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻆",
+      "code": "U+10EC6",
+      "name": "ARABIC LETTER THIN NOON",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻇",
+      "code": "U+10EC7",
+      "name": "ARABIC LETTER YEH WITH FOUR DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10EC8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Extended-C",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻉",
+      "code": "U+10EC9",
+      "name": "ARABIC SMALL BASELINE FATHA",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/10EC9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻊",
+      "code": "U+10ECA",
+      "name": "ARABIC SMALL BASELINE DOTLESS HEAD OF KHAH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/10ECA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻋",
+      "code": "U+10ECB",
+      "name": "ARABIC NORTHEAST POINTING ARROWHEAD ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10ECB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻌",
+      "code": "U+10ECC",
+      "name": "ARABIC NORTHEAST POINTING ARROWHEAD BELOW",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10ECC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻍",
+      "code": "U+10ECD",
+      "name": "ARABIC SOUTHWEST POINTING ARROWHEAD BELOW",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10ECD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻎",
+      "code": "U+10ECE",
+      "name": "ARABIC SMALL CIRCLE ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10ECE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻏",
+      "code": "U+10ECF",
+      "name": "ARABIC LARGE CIRCLE ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10ECF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻐",
+      "code": "U+10ED0",
+      "name": "ARABIC BIBLICAL END OF VERSE",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/10ED0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻑",
+      "code": "U+10ED1",
+      "name": "ARABIC LIGATURE ALAYHAA AS-SALAATU WAS-SALAAM",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10ED1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻒",
+      "code": "U+10ED2",
+      "name": "ARABIC LIGATURE ALAYHIM AS-SALAATU WAS-SALAAM",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10ED2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻓",
+      "code": "U+10ED3",
+      "name": "ARABIC LIGATURE ALAYHIMAA AS-SALAATU WAS-SALAAM",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10ED3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻔",
+      "code": "U+10ED4",
+      "name": "ARABIC LIGATURE QADDASA ALLAAHU SIRRAH",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10ED4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻕",
+      "code": "U+10ED5",
+      "name": "ARABIC LIGATURE QUDDISA SIRRUHUM",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10ED5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻖",
+      "code": "U+10ED6",
+      "name": "ARABIC LIGATURE QUDDISA SIRRUHUMAA",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10ED6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻗",
+      "code": "U+10ED7",
+      "name": "ARABIC LIGATURE QUDDISAT ASRAARUHUM",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10ED7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻘",
+      "code": "U+10ED8",
+      "name": "ARABIC LIGATURE NAWWARA ALLAAHU MARQADAH",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other symbol.",
+      "image": "images/symbols/10ED8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻙",
+      "code": "U+10ED9",
+      "name": "ARABIC CROWN LETTER BEH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻚",
+      "code": "U+10EDA",
+      "name": "ARABIC CROWN LETTER PEH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻛",
+      "code": "U+10EDB",
+      "name": "ARABIC CROWN LETTER TEH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻜",
+      "code": "U+10EDC",
+      "name": "ARABIC CROWN LETTER THEH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻝",
+      "code": "U+10EDD",
+      "name": "ARABIC CROWN LETTER JEEM",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻞",
+      "code": "U+10EDE",
+      "name": "ARABIC CROWN LETTER HAH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻟",
+      "code": "U+10EDF",
+      "name": "ARABIC CROWN LETTER KHAH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻠",
+      "code": "U+10EE0",
+      "name": "ARABIC CROWN LETTER SEEN",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻡",
+      "code": "U+10EE1",
+      "name": "ARABIC CROWN LETTER SHEEN",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻢",
+      "code": "U+10EE2",
+      "name": "ARABIC CROWN LETTER SAD",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻣",
+      "code": "U+10EE3",
+      "name": "ARABIC CROWN LETTER DAD",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻤",
+      "code": "U+10EE4",
+      "name": "ARABIC CROWN LETTER TAH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻥",
+      "code": "U+10EE5",
+      "name": "ARABIC CROWN LETTER ZAH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻦",
+      "code": "U+10EE6",
+      "name": "ARABIC CROWN LETTER AIN",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻧",
+      "code": "U+10EE7",
+      "name": "ARABIC CROWN LETTER GHAIN",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻨",
+      "code": "U+10EE8",
+      "name": "ARABIC CROWN LETTER FEH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻩",
+      "code": "U+10EE9",
+      "name": "ARABIC CROWN LETTER QAF",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻪",
+      "code": "U+10EEA",
+      "name": "ARABIC CROWN LETTER KAF",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻫",
+      "code": "U+10EEB",
+      "name": "ARABIC CROWN LETTER MEEM",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻬",
+      "code": "U+10EEC",
+      "name": "ARABIC CROWN LETTER NOON",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻭",
+      "code": "U+10EED",
+      "name": "ARABIC CROWN LETTER HEH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻮",
+      "code": "U+10EEE",
+      "name": "ARABIC CROWN LETTER YEH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+10EEF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Extended-C",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻰",
+      "code": "U+10EF0",
+      "name": "ARABIC SMALL LOW UPRIGHT RECTANGULAR ZERO",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻱",
+      "code": "U+10EF1",
+      "name": "ARABIC SQUARE BELOW",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻲",
+      "code": "U+10EF2",
+      "name": "ARABIC FILLED SQUARE BELOW",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻳",
+      "code": "U+10EF3",
+      "name": "ARABIC SMALL HIGH NOON WITH FATHA",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻴",
+      "code": "U+10EF4",
+      "name": "ARABIC SMALL LOW NOON WITH FATHA",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻵",
+      "code": "U+10EF5",
+      "name": "ARABIC SMALL HIGH NOON WITH DAMMA",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻶",
+      "code": "U+10EF6",
+      "name": "ARABIC SMALL LOW NOON WITH DAMMA",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻷",
+      "code": "U+10EF7",
+      "name": "ARABIC SMALL HIGH HEH INITIAL FORM",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻸",
+      "code": "U+10EF8",
+      "name": "ARABIC SMALL HIGH WORD KABBIR",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻹",
+      "code": "U+10EF9",
+      "name": "ARABIC MARK CROWN",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EF9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻺",
+      "code": "U+10EFA",
+      "name": "ARABIC DOUBLE VERTICAL BAR BELOW",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EFA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻻",
+      "code": "U+10EFB",
+      "name": "ARABIC SMALL LOW NOON",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EFB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻼",
+      "code": "U+10EFC",
+      "name": "ARABIC COMBINING ALEF OVERLAY",
+      "aliases": [],
+      "added_on": "Unicode 16.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EFC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻽",
+      "code": "U+10EFD",
+      "name": "ARABIC SMALL LOW WORD SAKTA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EFD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻾",
+      "code": "U+10EFE",
+      "name": "ARABIC SMALL LOW WORD QASR",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EFE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐻿",
+      "code": "U+10EFF",
+      "name": "ARABIC SMALL LOW WORD MADDA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Extended-C",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/10EFF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

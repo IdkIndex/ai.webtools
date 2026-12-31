@@ -1,0 +1,1879 @@
+{
+  "block": "CJK Symbols and Punctuation",
+  "start": "U+3000",
+  "end": "U+303F",
+  "version": "18.0.0",
+  "record_count": 64,
+  "assigned_count": 64,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "　",
+      "code": "U+3000",
+      "name": "IDEOGRAPHIC SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Space character.",
+      "image": "images/symbols/3000.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "、",
+      "code": "U+3001",
+      "name": "IDEOGRAPHIC COMMA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Mong",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3001.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "。",
+      "code": "U+3002",
+      "name": "IDEOGRAPHIC FULL STOP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Mong",
+        "Phag",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3002.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〃",
+      "code": "U+3003",
+      "name": "DITTO MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3003.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〄",
+      "code": "U+3004",
+      "name": "JAPANESE INDUSTRIAL STANDARD SYMBOL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other symbol.",
+      "image": "images/symbols/3004.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "々",
+      "code": "U+3005",
+      "name": "IDEOGRAPHIC ITERATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "CJK Ideographs"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Modifier letter.",
+      "image": "images/symbols/3005.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〆",
+      "code": "U+3006",
+      "name": "IDEOGRAPHIC CLOSING MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "CJK Ideographs"
+      },
+      "scripts": [
+        "Common",
+        "Hani"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3006.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〇",
+      "code": "U+3007",
+      "name": "IDEOGRAPHIC NUMBER ZERO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〈",
+      "code": "U+3008",
+      "name": "LEFT ANGLE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Mong",
+        "Tibt",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3008.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〉",
+      "code": "U+3009",
+      "name": "RIGHT ANGLE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Mong",
+        "Tibt",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3009.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "《",
+      "code": "U+300A",
+      "name": "LEFT DOUBLE ANGLE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Lisu",
+        "Mong",
+        "Tibt",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/300A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "》",
+      "code": "U+300B",
+      "name": "RIGHT DOUBLE ANGLE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Lisu",
+        "Mong",
+        "Tibt",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/300B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "「",
+      "code": "U+300C",
+      "name": "LEFT CORNER BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/300C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "」",
+      "code": "U+300D",
+      "name": "RIGHT CORNER BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/300D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "『",
+      "code": "U+300E",
+      "name": "LEFT WHITE CORNER BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/300E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "』",
+      "code": "U+300F",
+      "name": "RIGHT WHITE CORNER BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/300F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "【",
+      "code": "U+3010",
+      "name": "LEFT BLACK LENTICULAR BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3010.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "】",
+      "code": "U+3011",
+      "name": "RIGHT BLACK LENTICULAR BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3011.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〒",
+      "code": "U+3012",
+      "name": "POSTAL MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other symbol.",
+      "image": "images/symbols/3012.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〓",
+      "code": "U+3013",
+      "name": "GETA MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other symbol.",
+      "image": "images/symbols/3013.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〔",
+      "code": "U+3014",
+      "name": "LEFT TORTOISE SHELL BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3014.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〕",
+      "code": "U+3015",
+      "name": "RIGHT TORTOISE SHELL BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3015.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〖",
+      "code": "U+3016",
+      "name": "LEFT WHITE LENTICULAR BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3016.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〗",
+      "code": "U+3017",
+      "name": "RIGHT WHITE LENTICULAR BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3017.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〘",
+      "code": "U+3018",
+      "name": "LEFT WHITE TORTOISE SHELL BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3018.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〙",
+      "code": "U+3019",
+      "name": "RIGHT WHITE TORTOISE SHELL BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3019.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〚",
+      "code": "U+301A",
+      "name": "LEFT WHITE SQUARE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/301A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〛",
+      "code": "U+301B",
+      "name": "RIGHT WHITE SQUARE BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana",
+        "Yiii"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/301B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〜",
+      "code": "U+301C",
+      "name": "WAVE DASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/301C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〝",
+      "code": "U+301D",
+      "name": "REVERSED DOUBLE PRIME QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/301D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〞",
+      "code": "U+301E",
+      "name": "DOUBLE PRIME QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/301E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〟",
+      "code": "U+301F",
+      "name": "LOW DOUBLE PRIME QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/301F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〠",
+      "code": "U+3020",
+      "name": "POSTAL MARK FACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other symbol.",
+      "image": "images/symbols/3020.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〡",
+      "code": "U+3021",
+      "name": "HANGZHOU NUMERAL ONE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〢",
+      "code": "U+3022",
+      "name": "HANGZHOU NUMERAL TWO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〣",
+      "code": "U+3023",
+      "name": "HANGZHOU NUMERAL THREE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〤",
+      "code": "U+3024",
+      "name": "HANGZHOU NUMERAL FOUR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〥",
+      "code": "U+3025",
+      "name": "HANGZHOU NUMERAL FIVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〦",
+      "code": "U+3026",
+      "name": "HANGZHOU NUMERAL SIX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〧",
+      "code": "U+3027",
+      "name": "HANGZHOU NUMERAL SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〨",
+      "code": "U+3028",
+      "name": "HANGZHOU NUMERAL EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〩",
+      "code": "U+3029",
+      "name": "HANGZHOU NUMERAL NINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〪",
+      "code": "U+302A",
+      "name": "IDEOGRAPHIC LEVEL TONE MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Bopo",
+        "Hani"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/302A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〫",
+      "code": "U+302B",
+      "name": "IDEOGRAPHIC RISING TONE MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Bopo",
+        "Hani"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/302B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〬",
+      "code": "U+302C",
+      "name": "IDEOGRAPHIC DEPARTING TONE MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Bopo",
+        "Hani"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/302C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〭",
+      "code": "U+302D",
+      "name": "IDEOGRAPHIC ENTERING TONE MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Bopo",
+        "Hani"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/302D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〮",
+      "code": "U+302E",
+      "name": "HANGUL SINGLE DOT TONE MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/302E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〯",
+      "code": "U+302F",
+      "name": "HANGUL DOUBLE DOT TONE MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/302F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〰",
+      "code": "U+3030",
+      "name": "WAVY DASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/3030.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〱",
+      "code": "U+3031",
+      "name": "VERTICAL KANA REPEAT MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "CJK Ideographs"
+      },
+      "scripts": [
+        "Common",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Modifier letter.",
+      "image": "images/symbols/3031.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〲",
+      "code": "U+3032",
+      "name": "VERTICAL KANA REPEAT WITH VOICED SOUND MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "CJK Ideographs"
+      },
+      "scripts": [
+        "Common",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Modifier letter.",
+      "image": "images/symbols/3032.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〳",
+      "code": "U+3033",
+      "name": "VERTICAL KANA REPEAT MARK UPPER HALF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "CJK Ideographs"
+      },
+      "scripts": [
+        "Common",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Modifier letter.",
+      "image": "images/symbols/3033.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〴",
+      "code": "U+3034",
+      "name": "VERTICAL KANA REPEAT WITH VOICED SOUND MARK UPPER HALF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "CJK Ideographs"
+      },
+      "scripts": [
+        "Common",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Modifier letter.",
+      "image": "images/symbols/3034.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〵",
+      "code": "U+3035",
+      "name": "VERTICAL KANA REPEAT MARK LOWER HALF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "CJK Ideographs"
+      },
+      "scripts": [
+        "Common",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Modifier letter.",
+      "image": "images/symbols/3035.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〶",
+      "code": "U+3036",
+      "name": "CIRCLED POSTAL MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other symbol.",
+      "image": "images/symbols/3036.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〷",
+      "code": "U+3037",
+      "name": "IDEOGRAPHIC TELEGRAPH LINE FEED SEPARATOR SYMBOL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Bopo",
+        "Hang",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other symbol.",
+      "image": "images/symbols/3037.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〸",
+      "code": "U+3038",
+      "name": "HANGZHOU NUMERAL TEN",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〹",
+      "code": "U+3039",
+      "name": "HANGZHOU NUMERAL TWENTY",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〺",
+      "code": "U+303A",
+      "name": "HANGZHOU NUMERAL THIRTY",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Nl",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Letter-like numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〻",
+      "code": "U+303B",
+      "name": "VERTICAL IDEOGRAPHIC ITERATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lm",
+        "browsing": "CJK Ideographs"
+      },
+      "scripts": [
+        "Han"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Modifier letter.",
+      "image": "images/symbols/303B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〼",
+      "code": "U+303C",
+      "name": "MASU MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "CJK Ideographs"
+      },
+      "scripts": [
+        "Common",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/303C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〽",
+      "code": "U+303D",
+      "name": "PART ALTERNATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Hani",
+        "Hira",
+        "Kana"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/303D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〾",
+      "code": "U+303E",
+      "name": "IDEOGRAPHIC VARIATION INDICATOR",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Hani"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other symbol.",
+      "image": "images/symbols/303E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "〿",
+      "code": "U+303F",
+      "name": "IDEOGRAPHIC HALF FILL SPACE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common",
+        "Hani"
+      ],
+      "block": "CJK Symbols and Punctuation",
+      "detail": "Other symbol.",
+      "image": "images/symbols/303F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

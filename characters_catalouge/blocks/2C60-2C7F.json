@@ -1,0 +1,847 @@
+{
+  "block": "Latin Extended-C",
+  "start": "U+2C60",
+  "end": "U+2C7F",
+  "version": "18.0.0",
+  "record_count": 32,
+  "assigned_count": 32,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "Ⱡ",
+      "code": "U+2C60",
+      "name": "LATIN CAPITAL LETTER L WITH DOUBLE BAR",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱡ",
+      "code": "U+2C61",
+      "name": "LATIN SMALL LETTER L WITH DOUBLE BAR",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ɫ",
+      "code": "U+2C62",
+      "name": "LATIN CAPITAL LETTER L WITH MIDDLE TILDE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ᵽ",
+      "code": "U+2C63",
+      "name": "LATIN CAPITAL LETTER P WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ɽ",
+      "code": "U+2C64",
+      "name": "LATIN CAPITAL LETTER R WITH TAIL",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱥ",
+      "code": "U+2C65",
+      "name": "LATIN SMALL LETTER A WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱦ",
+      "code": "U+2C66",
+      "name": "LATIN SMALL LETTER T WITH DIAGONAL STROKE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ⱨ",
+      "code": "U+2C67",
+      "name": "LATIN CAPITAL LETTER H WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱨ",
+      "code": "U+2C68",
+      "name": "LATIN SMALL LETTER H WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ⱪ",
+      "code": "U+2C69",
+      "name": "LATIN CAPITAL LETTER K WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱪ",
+      "code": "U+2C6A",
+      "name": "LATIN SMALL LETTER K WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ⱬ",
+      "code": "U+2C6B",
+      "name": "LATIN CAPITAL LETTER Z WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱬ",
+      "code": "U+2C6C",
+      "name": "LATIN SMALL LETTER Z WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ɑ",
+      "code": "U+2C6D",
+      "name": "LATIN CAPITAL LETTER ALPHA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ɱ",
+      "code": "U+2C6E",
+      "name": "LATIN CAPITAL LETTER M WITH HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ɐ",
+      "code": "U+2C6F",
+      "name": "LATIN CAPITAL LETTER TURNED A",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ɒ",
+      "code": "U+2C70",
+      "name": "LATIN CAPITAL LETTER TURNED ALPHA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱱ",
+      "code": "U+2C71",
+      "name": "LATIN SMALL LETTER V WITH RIGHT HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ⱳ",
+      "code": "U+2C72",
+      "name": "LATIN CAPITAL LETTER W WITH HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱳ",
+      "code": "U+2C73",
+      "name": "LATIN SMALL LETTER W WITH HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱴ",
+      "code": "U+2C74",
+      "name": "LATIN SMALL LETTER V WITH CURL",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ⱶ",
+      "code": "U+2C75",
+      "name": "LATIN CAPITAL LETTER HALF H",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱶ",
+      "code": "U+2C76",
+      "name": "LATIN SMALL LETTER HALF H",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱷ",
+      "code": "U+2C77",
+      "name": "LATIN SMALL LETTER TAILLESS PHI",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱸ",
+      "code": "U+2C78",
+      "name": "LATIN SMALL LETTER E WITH NOTCH",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱹ",
+      "code": "U+2C79",
+      "name": "LATIN SMALL LETTER TURNED R WITH TAIL",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱺ",
+      "code": "U+2C7A",
+      "name": "LATIN SMALL LETTER O WITH LOW RING INSIDE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱻ",
+      "code": "U+2C7B",
+      "name": "LATIN LETTER SMALL CAPITAL TURNED E",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱼ",
+      "code": "U+2C7C",
+      "name": "LATIN SUBSCRIPT SMALL LETTER J",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ⱽ",
+      "code": "U+2C7D",
+      "name": "MODIFIER LETTER CAPITAL V",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ȿ",
+      "code": "U+2C7E",
+      "name": "LATIN CAPITAL LETTER S WITH SWASH TAIL",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ɀ",
+      "code": "U+2C7F",
+      "name": "LATIN CAPITAL LETTER Z WITH SWASH TAIL",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin Extended-C",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

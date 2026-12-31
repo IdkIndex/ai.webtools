@@ -1,0 +1,2493 @@
+{
+  "block": "Kawi",
+  "start": "U+11F00",
+  "end": "U+11F5F",
+  "version": "18.0.0",
+  "record_count": 96,
+  "assigned_count": 87,
+  "private_use_count": 0,
+  "unassigned_count": 9,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "𑼀",
+      "code": "U+11F00",
+      "name": "KAWI SIGN CANDRABINDU",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F00.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼁",
+      "code": "U+11F01",
+      "name": "KAWI SIGN ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F01.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼂",
+      "code": "U+11F02",
+      "name": "KAWI SIGN REPHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼃",
+      "code": "U+11F03",
+      "name": "KAWI SIGN VISARGA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F03.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼄",
+      "code": "U+11F04",
+      "name": "KAWI LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼅",
+      "code": "U+11F05",
+      "name": "KAWI LETTER AA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼆",
+      "code": "U+11F06",
+      "name": "KAWI LETTER I",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼇",
+      "code": "U+11F07",
+      "name": "KAWI LETTER II",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼈",
+      "code": "U+11F08",
+      "name": "KAWI LETTER U",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼉",
+      "code": "U+11F09",
+      "name": "KAWI LETTER UU",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼊",
+      "code": "U+11F0A",
+      "name": "KAWI LETTER VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼋",
+      "code": "U+11F0B",
+      "name": "KAWI LETTER VOCALIC RR",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼌",
+      "code": "U+11F0C",
+      "name": "KAWI LETTER VOCALIC L",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼍",
+      "code": "U+11F0D",
+      "name": "KAWI LETTER VOCALIC LL",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼎",
+      "code": "U+11F0E",
+      "name": "KAWI LETTER E",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼏",
+      "code": "U+11F0F",
+      "name": "KAWI LETTER AI",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼐",
+      "code": "U+11F10",
+      "name": "KAWI LETTER O",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11F11",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kawi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼒",
+      "code": "U+11F12",
+      "name": "KAWI LETTER KA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼓",
+      "code": "U+11F13",
+      "name": "KAWI LETTER KHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼔",
+      "code": "U+11F14",
+      "name": "KAWI LETTER GA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼕",
+      "code": "U+11F15",
+      "name": "KAWI LETTER GHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼖",
+      "code": "U+11F16",
+      "name": "KAWI LETTER NGA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼗",
+      "code": "U+11F17",
+      "name": "KAWI LETTER CA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼘",
+      "code": "U+11F18",
+      "name": "KAWI LETTER CHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼙",
+      "code": "U+11F19",
+      "name": "KAWI LETTER JA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼚",
+      "code": "U+11F1A",
+      "name": "KAWI LETTER JHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼛",
+      "code": "U+11F1B",
+      "name": "KAWI LETTER NYA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼜",
+      "code": "U+11F1C",
+      "name": "KAWI LETTER TTA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼝",
+      "code": "U+11F1D",
+      "name": "KAWI LETTER TTHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼞",
+      "code": "U+11F1E",
+      "name": "KAWI LETTER DDA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼟",
+      "code": "U+11F1F",
+      "name": "KAWI LETTER DDHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼠",
+      "code": "U+11F20",
+      "name": "KAWI LETTER NNA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼡",
+      "code": "U+11F21",
+      "name": "KAWI LETTER TA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼢",
+      "code": "U+11F22",
+      "name": "KAWI LETTER THA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼣",
+      "code": "U+11F23",
+      "name": "KAWI LETTER DA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼤",
+      "code": "U+11F24",
+      "name": "KAWI LETTER DHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼥",
+      "code": "U+11F25",
+      "name": "KAWI LETTER NA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼦",
+      "code": "U+11F26",
+      "name": "KAWI LETTER PA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼧",
+      "code": "U+11F27",
+      "name": "KAWI LETTER PHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼨",
+      "code": "U+11F28",
+      "name": "KAWI LETTER BA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼩",
+      "code": "U+11F29",
+      "name": "KAWI LETTER BHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼪",
+      "code": "U+11F2A",
+      "name": "KAWI LETTER MA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼫",
+      "code": "U+11F2B",
+      "name": "KAWI LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼬",
+      "code": "U+11F2C",
+      "name": "KAWI LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼭",
+      "code": "U+11F2D",
+      "name": "KAWI LETTER LA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼮",
+      "code": "U+11F2E",
+      "name": "KAWI LETTER WA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼯",
+      "code": "U+11F2F",
+      "name": "KAWI LETTER SHA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼰",
+      "code": "U+11F30",
+      "name": "KAWI LETTER SSA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼱",
+      "code": "U+11F31",
+      "name": "KAWI LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼲",
+      "code": "U+11F32",
+      "name": "KAWI LETTER HA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼳",
+      "code": "U+11F33",
+      "name": "KAWI LETTER JNYA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼴",
+      "code": "U+11F34",
+      "name": "KAWI VOWEL SIGN AA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F34.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼵",
+      "code": "U+11F35",
+      "name": "KAWI VOWEL SIGN ALTERNATE AA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F35.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼶",
+      "code": "U+11F36",
+      "name": "KAWI VOWEL SIGN I",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F36.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼷",
+      "code": "U+11F37",
+      "name": "KAWI VOWEL SIGN II",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F37.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼸",
+      "code": "U+11F38",
+      "name": "KAWI VOWEL SIGN U",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F38.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼹",
+      "code": "U+11F39",
+      "name": "KAWI VOWEL SIGN UU",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F39.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼺",
+      "code": "U+11F3A",
+      "name": "KAWI VOWEL SIGN VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F3A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11F3B",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kawi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11F3C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kawi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11F3D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kawi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼾",
+      "code": "U+11F3E",
+      "name": "KAWI VOWEL SIGN E",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F3E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑼿",
+      "code": "U+11F3F",
+      "name": "KAWI VOWEL SIGN AI",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F3F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽀",
+      "code": "U+11F40",
+      "name": "KAWI VOWEL SIGN EU",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F40.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽁",
+      "code": "U+11F41",
+      "name": "KAWI SIGN KILLER",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F41.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽂",
+      "code": "U+11F42",
+      "name": "KAWI CONJOINER",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F42.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽃",
+      "code": "U+11F43",
+      "name": "KAWI DANDA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F43.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽄",
+      "code": "U+11F44",
+      "name": "KAWI DOUBLE DANDA",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F44.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽅",
+      "code": "U+11F45",
+      "name": "KAWI PUNCTUATION SECTION MARKER",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F45.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽆",
+      "code": "U+11F46",
+      "name": "KAWI PUNCTUATION ALTERNATE SECTION MARKER",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F46.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽇",
+      "code": "U+11F47",
+      "name": "KAWI PUNCTUATION FLOWER",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F47.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽈",
+      "code": "U+11F48",
+      "name": "KAWI PUNCTUATION SPACE FILLER",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F48.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽉",
+      "code": "U+11F49",
+      "name": "KAWI PUNCTUATION DOT",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F49.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽊",
+      "code": "U+11F4A",
+      "name": "KAWI PUNCTUATION DOUBLE DOT",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F4A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽋",
+      "code": "U+11F4B",
+      "name": "KAWI PUNCTUATION TRIPLE DOT",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F4B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽌",
+      "code": "U+11F4C",
+      "name": "KAWI PUNCTUATION CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F4C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽍",
+      "code": "U+11F4D",
+      "name": "KAWI PUNCTUATION FILLED CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F4D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽎",
+      "code": "U+11F4E",
+      "name": "KAWI PUNCTUATION SPIRAL",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F4E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽏",
+      "code": "U+11F4F",
+      "name": "KAWI PUNCTUATION CLOSING SPIRAL",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11F4F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽐",
+      "code": "U+11F50",
+      "name": "KAWI DIGIT ZERO",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽑",
+      "code": "U+11F51",
+      "name": "KAWI DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽒",
+      "code": "U+11F52",
+      "name": "KAWI DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽓",
+      "code": "U+11F53",
+      "name": "KAWI DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽔",
+      "code": "U+11F54",
+      "name": "KAWI DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽕",
+      "code": "U+11F55",
+      "name": "KAWI DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽖",
+      "code": "U+11F56",
+      "name": "KAWI DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽗",
+      "code": "U+11F57",
+      "name": "KAWI DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽘",
+      "code": "U+11F58",
+      "name": "KAWI DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽙",
+      "code": "U+11F59",
+      "name": "KAWI DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 15.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑽚",
+      "code": "U+11F5A",
+      "name": "KAWI SIGN NUKTA",
+      "aliases": [],
+      "added_on": "Unicode 16.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Kawi"
+      ],
+      "block": "Kawi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11F5A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11F5B",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kawi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11F5C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kawi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11F5D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kawi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11F5E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kawi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11F5F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kawi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

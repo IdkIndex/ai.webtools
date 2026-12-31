@@ -1,0 +1,3323 @@
+{
+  "block": "Malayalam",
+  "start": "U+0D00",
+  "end": "U+0D7F",
+  "version": "18.0.0",
+  "record_count": 128,
+  "assigned_count": 118,
+  "private_use_count": 0,
+  "unassigned_count": 10,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "ഀ",
+      "code": "U+0D00",
+      "name": "MALAYALAM SIGN COMBINING ANUSVARA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D00.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഁ",
+      "code": "U+0D01",
+      "name": "MALAYALAM SIGN CANDRABINDU",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D01.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ം",
+      "code": "U+0D02",
+      "name": "MALAYALAM SIGN ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D02.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഃ",
+      "code": "U+0D03",
+      "name": "MALAYALAM SIGN VISARGA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D03.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഄ",
+      "code": "U+0D04",
+      "name": "MALAYALAM LETTER VEDIC ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 13.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "അ",
+      "code": "U+0D05",
+      "name": "MALAYALAM LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ആ",
+      "code": "U+0D06",
+      "name": "MALAYALAM LETTER AA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഇ",
+      "code": "U+0D07",
+      "name": "MALAYALAM LETTER I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഈ",
+      "code": "U+0D08",
+      "name": "MALAYALAM LETTER II",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഉ",
+      "code": "U+0D09",
+      "name": "MALAYALAM LETTER U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഊ",
+      "code": "U+0D0A",
+      "name": "MALAYALAM LETTER UU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഋ",
+      "code": "U+0D0B",
+      "name": "MALAYALAM LETTER VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഌ",
+      "code": "U+0D0C",
+      "name": "MALAYALAM LETTER VOCALIC L",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D0D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "എ",
+      "code": "U+0D0E",
+      "name": "MALAYALAM LETTER E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഏ",
+      "code": "U+0D0F",
+      "name": "MALAYALAM LETTER EE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഐ",
+      "code": "U+0D10",
+      "name": "MALAYALAM LETTER AI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D11",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഒ",
+      "code": "U+0D12",
+      "name": "MALAYALAM LETTER O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഓ",
+      "code": "U+0D13",
+      "name": "MALAYALAM LETTER OO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഔ",
+      "code": "U+0D14",
+      "name": "MALAYALAM LETTER AU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ക",
+      "code": "U+0D15",
+      "name": "MALAYALAM LETTER KA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഖ",
+      "code": "U+0D16",
+      "name": "MALAYALAM LETTER KHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഗ",
+      "code": "U+0D17",
+      "name": "MALAYALAM LETTER GA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഘ",
+      "code": "U+0D18",
+      "name": "MALAYALAM LETTER GHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ങ",
+      "code": "U+0D19",
+      "name": "MALAYALAM LETTER NGA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ച",
+      "code": "U+0D1A",
+      "name": "MALAYALAM LETTER CA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഛ",
+      "code": "U+0D1B",
+      "name": "MALAYALAM LETTER CHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ജ",
+      "code": "U+0D1C",
+      "name": "MALAYALAM LETTER JA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഝ",
+      "code": "U+0D1D",
+      "name": "MALAYALAM LETTER JHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഞ",
+      "code": "U+0D1E",
+      "name": "MALAYALAM LETTER NYA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ട",
+      "code": "U+0D1F",
+      "name": "MALAYALAM LETTER TTA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഠ",
+      "code": "U+0D20",
+      "name": "MALAYALAM LETTER TTHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഡ",
+      "code": "U+0D21",
+      "name": "MALAYALAM LETTER DDA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഢ",
+      "code": "U+0D22",
+      "name": "MALAYALAM LETTER DDHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ണ",
+      "code": "U+0D23",
+      "name": "MALAYALAM LETTER NNA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ത",
+      "code": "U+0D24",
+      "name": "MALAYALAM LETTER TA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഥ",
+      "code": "U+0D25",
+      "name": "MALAYALAM LETTER THA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ദ",
+      "code": "U+0D26",
+      "name": "MALAYALAM LETTER DA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ധ",
+      "code": "U+0D27",
+      "name": "MALAYALAM LETTER DHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ന",
+      "code": "U+0D28",
+      "name": "MALAYALAM LETTER NA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഩ",
+      "code": "U+0D29",
+      "name": "MALAYALAM LETTER NNNA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "പ",
+      "code": "U+0D2A",
+      "name": "MALAYALAM LETTER PA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഫ",
+      "code": "U+0D2B",
+      "name": "MALAYALAM LETTER PHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ബ",
+      "code": "U+0D2C",
+      "name": "MALAYALAM LETTER BA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഭ",
+      "code": "U+0D2D",
+      "name": "MALAYALAM LETTER BHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "മ",
+      "code": "U+0D2E",
+      "name": "MALAYALAM LETTER MA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "യ",
+      "code": "U+0D2F",
+      "name": "MALAYALAM LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ര",
+      "code": "U+0D30",
+      "name": "MALAYALAM LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "റ",
+      "code": "U+0D31",
+      "name": "MALAYALAM LETTER RRA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ല",
+      "code": "U+0D32",
+      "name": "MALAYALAM LETTER LA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ള",
+      "code": "U+0D33",
+      "name": "MALAYALAM LETTER LLA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഴ",
+      "code": "U+0D34",
+      "name": "MALAYALAM LETTER LLLA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "വ",
+      "code": "U+0D35",
+      "name": "MALAYALAM LETTER VA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ശ",
+      "code": "U+0D36",
+      "name": "MALAYALAM LETTER SHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഷ",
+      "code": "U+0D37",
+      "name": "MALAYALAM LETTER SSA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "സ",
+      "code": "U+0D38",
+      "name": "MALAYALAM LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഹ",
+      "code": "U+0D39",
+      "name": "MALAYALAM LETTER HA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഺ",
+      "code": "U+0D3A",
+      "name": "MALAYALAM LETTER TTTA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "഻",
+      "code": "U+0D3B",
+      "name": "MALAYALAM SIGN VERTICAL BAR VIRAMA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D3B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "഼",
+      "code": "U+0D3C",
+      "name": "MALAYALAM SIGN CIRCULAR VIRAMA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D3C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ഽ",
+      "code": "U+0D3D",
+      "name": "MALAYALAM SIGN AVAGRAHA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ാ",
+      "code": "U+0D3E",
+      "name": "MALAYALAM VOWEL SIGN AA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D3E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ി",
+      "code": "U+0D3F",
+      "name": "MALAYALAM VOWEL SIGN I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D3F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ീ",
+      "code": "U+0D40",
+      "name": "MALAYALAM VOWEL SIGN II",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D40.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ു",
+      "code": "U+0D41",
+      "name": "MALAYALAM VOWEL SIGN U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D41.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൂ",
+      "code": "U+0D42",
+      "name": "MALAYALAM VOWEL SIGN UU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D42.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൃ",
+      "code": "U+0D43",
+      "name": "MALAYALAM VOWEL SIGN VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D43.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൄ",
+      "code": "U+0D44",
+      "name": "MALAYALAM VOWEL SIGN VOCALIC RR",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D44.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D45",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "െ",
+      "code": "U+0D46",
+      "name": "MALAYALAM VOWEL SIGN E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D46.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "േ",
+      "code": "U+0D47",
+      "name": "MALAYALAM VOWEL SIGN EE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D47.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൈ",
+      "code": "U+0D48",
+      "name": "MALAYALAM VOWEL SIGN AI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D48.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D49",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൊ",
+      "code": "U+0D4A",
+      "name": "MALAYALAM VOWEL SIGN O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D4A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ോ",
+      "code": "U+0D4B",
+      "name": "MALAYALAM VOWEL SIGN OO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D4B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൌ",
+      "code": "U+0D4C",
+      "name": "MALAYALAM VOWEL SIGN AU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D4C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "്",
+      "code": "U+0D4D",
+      "name": "MALAYALAM SIGN VIRAMA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D4D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൎ",
+      "code": "U+0D4E",
+      "name": "MALAYALAM LETTER DOT REPH",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൏",
+      "code": "U+0D4F",
+      "name": "MALAYALAM SIGN PARA",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other symbol.",
+      "image": "images/historic/0D4F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D50",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D51",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D52",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D53",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൔ",
+      "code": "U+0D54",
+      "name": "MALAYALAM LETTER CHILLU M",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൕ",
+      "code": "U+0D55",
+      "name": "MALAYALAM LETTER CHILLU Y",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൖ",
+      "code": "U+0D56",
+      "name": "MALAYALAM LETTER CHILLU LLL",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൗ",
+      "code": "U+0D57",
+      "name": "MALAYALAM AU LENGTH MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D57.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൘",
+      "code": "U+0D58",
+      "name": "MALAYALAM FRACTION ONE ONE-HUNDRED-AND-SIXTIETH",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൙",
+      "code": "U+0D59",
+      "name": "MALAYALAM FRACTION ONE FORTIETH",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൚",
+      "code": "U+0D5A",
+      "name": "MALAYALAM FRACTION THREE EIGHTIETHS",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൛",
+      "code": "U+0D5B",
+      "name": "MALAYALAM FRACTION ONE TWENTIETH",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൜",
+      "code": "U+0D5C",
+      "name": "MALAYALAM FRACTION ONE TENTH",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൝",
+      "code": "U+0D5D",
+      "name": "MALAYALAM FRACTION THREE TWENTIETHS",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൞",
+      "code": "U+0D5E",
+      "name": "MALAYALAM FRACTION ONE FIFTH",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൟ",
+      "code": "U+0D5F",
+      "name": "MALAYALAM LETTER ARCHAIC II",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൠ",
+      "code": "U+0D60",
+      "name": "MALAYALAM LETTER VOCALIC RR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൡ",
+      "code": "U+0D61",
+      "name": "MALAYALAM LETTER VOCALIC LL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൢ",
+      "code": "U+0D62",
+      "name": "MALAYALAM VOWEL SIGN VOCALIC L",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D62.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൣ",
+      "code": "U+0D63",
+      "name": "MALAYALAM VOWEL SIGN VOCALIC LL",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0D63.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D64",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0D65",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Malayalam",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൦",
+      "code": "U+0D66",
+      "name": "MALAYALAM DIGIT ZERO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൧",
+      "code": "U+0D67",
+      "name": "MALAYALAM DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൨",
+      "code": "U+0D68",
+      "name": "MALAYALAM DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൩",
+      "code": "U+0D69",
+      "name": "MALAYALAM DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൪",
+      "code": "U+0D6A",
+      "name": "MALAYALAM DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൫",
+      "code": "U+0D6B",
+      "name": "MALAYALAM DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൬",
+      "code": "U+0D6C",
+      "name": "MALAYALAM DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൭",
+      "code": "U+0D6D",
+      "name": "MALAYALAM DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൮",
+      "code": "U+0D6E",
+      "name": "MALAYALAM DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൯",
+      "code": "U+0D6F",
+      "name": "MALAYALAM DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൰",
+      "code": "U+0D70",
+      "name": "MALAYALAM NUMBER TEN",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൱",
+      "code": "U+0D71",
+      "name": "MALAYALAM NUMBER ONE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൲",
+      "code": "U+0D72",
+      "name": "MALAYALAM NUMBER ONE THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൳",
+      "code": "U+0D73",
+      "name": "MALAYALAM FRACTION ONE QUARTER",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൴",
+      "code": "U+0D74",
+      "name": "MALAYALAM FRACTION ONE HALF",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൵",
+      "code": "U+0D75",
+      "name": "MALAYALAM FRACTION THREE QUARTERS",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൶",
+      "code": "U+0D76",
+      "name": "MALAYALAM FRACTION ONE SIXTEENTH",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൷",
+      "code": "U+0D77",
+      "name": "MALAYALAM FRACTION ONE EIGHTH",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൸",
+      "code": "U+0D78",
+      "name": "MALAYALAM FRACTION THREE SIXTEENTHS",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "൹",
+      "code": "U+0D79",
+      "name": "MALAYALAM DATE MARK",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other symbol.",
+      "image": "images/historic/0D79.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൺ",
+      "code": "U+0D7A",
+      "name": "MALAYALAM LETTER CHILLU NN",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൻ",
+      "code": "U+0D7B",
+      "name": "MALAYALAM LETTER CHILLU N",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ർ",
+      "code": "U+0D7C",
+      "name": "MALAYALAM LETTER CHILLU RR",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൽ",
+      "code": "U+0D7D",
+      "name": "MALAYALAM LETTER CHILLU L",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൾ",
+      "code": "U+0D7E",
+      "name": "MALAYALAM LETTER CHILLU LL",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ൿ",
+      "code": "U+0D7F",
+      "name": "MALAYALAM LETTER CHILLU K",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Malayalam"
+      ],
+      "block": "Malayalam",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

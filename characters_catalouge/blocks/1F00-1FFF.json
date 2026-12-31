@@ -1,0 +1,6625 @@
+{
+  "block": "Greek Extended",
+  "start": "U+1F00",
+  "end": "U+1FFF",
+  "version": "18.0.0",
+  "record_count": 256,
+  "assigned_count": 233,
+  "private_use_count": 0,
+  "unassigned_count": 23,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "ἀ",
+      "code": "U+1F00",
+      "name": "GREEK SMALL LETTER ALPHA WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἁ",
+      "code": "U+1F01",
+      "name": "GREEK SMALL LETTER ALPHA WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἂ",
+      "code": "U+1F02",
+      "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἃ",
+      "code": "U+1F03",
+      "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἄ",
+      "code": "U+1F04",
+      "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἅ",
+      "code": "U+1F05",
+      "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἆ",
+      "code": "U+1F06",
+      "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἇ",
+      "code": "U+1F07",
+      "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἀ",
+      "code": "U+1F08",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἁ",
+      "code": "U+1F09",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἂ",
+      "code": "U+1F0A",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἃ",
+      "code": "U+1F0B",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἄ",
+      "code": "U+1F0C",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἅ",
+      "code": "U+1F0D",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἆ",
+      "code": "U+1F0E",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἇ",
+      "code": "U+1F0F",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἐ",
+      "code": "U+1F10",
+      "name": "GREEK SMALL LETTER EPSILON WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἑ",
+      "code": "U+1F11",
+      "name": "GREEK SMALL LETTER EPSILON WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἒ",
+      "code": "U+1F12",
+      "name": "GREEK SMALL LETTER EPSILON WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἓ",
+      "code": "U+1F13",
+      "name": "GREEK SMALL LETTER EPSILON WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἔ",
+      "code": "U+1F14",
+      "name": "GREEK SMALL LETTER EPSILON WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἕ",
+      "code": "U+1F15",
+      "name": "GREEK SMALL LETTER EPSILON WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F16",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F17",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἐ",
+      "code": "U+1F18",
+      "name": "GREEK CAPITAL LETTER EPSILON WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἑ",
+      "code": "U+1F19",
+      "name": "GREEK CAPITAL LETTER EPSILON WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἒ",
+      "code": "U+1F1A",
+      "name": "GREEK CAPITAL LETTER EPSILON WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἓ",
+      "code": "U+1F1B",
+      "name": "GREEK CAPITAL LETTER EPSILON WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἔ",
+      "code": "U+1F1C",
+      "name": "GREEK CAPITAL LETTER EPSILON WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἕ",
+      "code": "U+1F1D",
+      "name": "GREEK CAPITAL LETTER EPSILON WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F1E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F1F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἠ",
+      "code": "U+1F20",
+      "name": "GREEK SMALL LETTER ETA WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἡ",
+      "code": "U+1F21",
+      "name": "GREEK SMALL LETTER ETA WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἢ",
+      "code": "U+1F22",
+      "name": "GREEK SMALL LETTER ETA WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἣ",
+      "code": "U+1F23",
+      "name": "GREEK SMALL LETTER ETA WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἤ",
+      "code": "U+1F24",
+      "name": "GREEK SMALL LETTER ETA WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἥ",
+      "code": "U+1F25",
+      "name": "GREEK SMALL LETTER ETA WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἦ",
+      "code": "U+1F26",
+      "name": "GREEK SMALL LETTER ETA WITH PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἧ",
+      "code": "U+1F27",
+      "name": "GREEK SMALL LETTER ETA WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἠ",
+      "code": "U+1F28",
+      "name": "GREEK CAPITAL LETTER ETA WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἡ",
+      "code": "U+1F29",
+      "name": "GREEK CAPITAL LETTER ETA WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἢ",
+      "code": "U+1F2A",
+      "name": "GREEK CAPITAL LETTER ETA WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἣ",
+      "code": "U+1F2B",
+      "name": "GREEK CAPITAL LETTER ETA WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἤ",
+      "code": "U+1F2C",
+      "name": "GREEK CAPITAL LETTER ETA WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἥ",
+      "code": "U+1F2D",
+      "name": "GREEK CAPITAL LETTER ETA WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἦ",
+      "code": "U+1F2E",
+      "name": "GREEK CAPITAL LETTER ETA WITH PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἧ",
+      "code": "U+1F2F",
+      "name": "GREEK CAPITAL LETTER ETA WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἰ",
+      "code": "U+1F30",
+      "name": "GREEK SMALL LETTER IOTA WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἱ",
+      "code": "U+1F31",
+      "name": "GREEK SMALL LETTER IOTA WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἲ",
+      "code": "U+1F32",
+      "name": "GREEK SMALL LETTER IOTA WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἳ",
+      "code": "U+1F33",
+      "name": "GREEK SMALL LETTER IOTA WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἴ",
+      "code": "U+1F34",
+      "name": "GREEK SMALL LETTER IOTA WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἵ",
+      "code": "U+1F35",
+      "name": "GREEK SMALL LETTER IOTA WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἶ",
+      "code": "U+1F36",
+      "name": "GREEK SMALL LETTER IOTA WITH PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ἷ",
+      "code": "U+1F37",
+      "name": "GREEK SMALL LETTER IOTA WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἰ",
+      "code": "U+1F38",
+      "name": "GREEK CAPITAL LETTER IOTA WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἱ",
+      "code": "U+1F39",
+      "name": "GREEK CAPITAL LETTER IOTA WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἲ",
+      "code": "U+1F3A",
+      "name": "GREEK CAPITAL LETTER IOTA WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἳ",
+      "code": "U+1F3B",
+      "name": "GREEK CAPITAL LETTER IOTA WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἴ",
+      "code": "U+1F3C",
+      "name": "GREEK CAPITAL LETTER IOTA WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἵ",
+      "code": "U+1F3D",
+      "name": "GREEK CAPITAL LETTER IOTA WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἶ",
+      "code": "U+1F3E",
+      "name": "GREEK CAPITAL LETTER IOTA WITH PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ἷ",
+      "code": "U+1F3F",
+      "name": "GREEK CAPITAL LETTER IOTA WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὀ",
+      "code": "U+1F40",
+      "name": "GREEK SMALL LETTER OMICRON WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὁ",
+      "code": "U+1F41",
+      "name": "GREEK SMALL LETTER OMICRON WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὂ",
+      "code": "U+1F42",
+      "name": "GREEK SMALL LETTER OMICRON WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὃ",
+      "code": "U+1F43",
+      "name": "GREEK SMALL LETTER OMICRON WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὄ",
+      "code": "U+1F44",
+      "name": "GREEK SMALL LETTER OMICRON WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὅ",
+      "code": "U+1F45",
+      "name": "GREEK SMALL LETTER OMICRON WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F46",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F47",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὀ",
+      "code": "U+1F48",
+      "name": "GREEK CAPITAL LETTER OMICRON WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὁ",
+      "code": "U+1F49",
+      "name": "GREEK CAPITAL LETTER OMICRON WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὂ",
+      "code": "U+1F4A",
+      "name": "GREEK CAPITAL LETTER OMICRON WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὃ",
+      "code": "U+1F4B",
+      "name": "GREEK CAPITAL LETTER OMICRON WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὄ",
+      "code": "U+1F4C",
+      "name": "GREEK CAPITAL LETTER OMICRON WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὅ",
+      "code": "U+1F4D",
+      "name": "GREEK CAPITAL LETTER OMICRON WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F4E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F4F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὐ",
+      "code": "U+1F50",
+      "name": "GREEK SMALL LETTER UPSILON WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὑ",
+      "code": "U+1F51",
+      "name": "GREEK SMALL LETTER UPSILON WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὒ",
+      "code": "U+1F52",
+      "name": "GREEK SMALL LETTER UPSILON WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὓ",
+      "code": "U+1F53",
+      "name": "GREEK SMALL LETTER UPSILON WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὔ",
+      "code": "U+1F54",
+      "name": "GREEK SMALL LETTER UPSILON WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὕ",
+      "code": "U+1F55",
+      "name": "GREEK SMALL LETTER UPSILON WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὖ",
+      "code": "U+1F56",
+      "name": "GREEK SMALL LETTER UPSILON WITH PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὗ",
+      "code": "U+1F57",
+      "name": "GREEK SMALL LETTER UPSILON WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F58",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὑ",
+      "code": "U+1F59",
+      "name": "GREEK CAPITAL LETTER UPSILON WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F5A",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὓ",
+      "code": "U+1F5B",
+      "name": "GREEK CAPITAL LETTER UPSILON WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F5C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὕ",
+      "code": "U+1F5D",
+      "name": "GREEK CAPITAL LETTER UPSILON WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F5E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὗ",
+      "code": "U+1F5F",
+      "name": "GREEK CAPITAL LETTER UPSILON WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὠ",
+      "code": "U+1F60",
+      "name": "GREEK SMALL LETTER OMEGA WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὡ",
+      "code": "U+1F61",
+      "name": "GREEK SMALL LETTER OMEGA WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὢ",
+      "code": "U+1F62",
+      "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὣ",
+      "code": "U+1F63",
+      "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὤ",
+      "code": "U+1F64",
+      "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὥ",
+      "code": "U+1F65",
+      "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὦ",
+      "code": "U+1F66",
+      "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὧ",
+      "code": "U+1F67",
+      "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὠ",
+      "code": "U+1F68",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὡ",
+      "code": "U+1F69",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὢ",
+      "code": "U+1F6A",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὣ",
+      "code": "U+1F6B",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὤ",
+      "code": "U+1F6C",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὥ",
+      "code": "U+1F6D",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὦ",
+      "code": "U+1F6E",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὧ",
+      "code": "U+1F6F",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὰ",
+      "code": "U+1F70",
+      "name": "GREEK SMALL LETTER ALPHA WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ά",
+      "code": "U+1F71",
+      "name": "GREEK SMALL LETTER ALPHA WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὲ",
+      "code": "U+1F72",
+      "name": "GREEK SMALL LETTER EPSILON WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "έ",
+      "code": "U+1F73",
+      "name": "GREEK SMALL LETTER EPSILON WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὴ",
+      "code": "U+1F74",
+      "name": "GREEK SMALL LETTER ETA WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ή",
+      "code": "U+1F75",
+      "name": "GREEK SMALL LETTER ETA WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὶ",
+      "code": "U+1F76",
+      "name": "GREEK SMALL LETTER IOTA WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ί",
+      "code": "U+1F77",
+      "name": "GREEK SMALL LETTER IOTA WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὸ",
+      "code": "U+1F78",
+      "name": "GREEK SMALL LETTER OMICRON WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ό",
+      "code": "U+1F79",
+      "name": "GREEK SMALL LETTER OMICRON WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὺ",
+      "code": "U+1F7A",
+      "name": "GREEK SMALL LETTER UPSILON WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ύ",
+      "code": "U+1F7B",
+      "name": "GREEK SMALL LETTER UPSILON WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ὼ",
+      "code": "U+1F7C",
+      "name": "GREEK SMALL LETTER OMEGA WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ώ",
+      "code": "U+1F7D",
+      "name": "GREEK SMALL LETTER OMEGA WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F7E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1F7F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾀ",
+      "code": "U+1F80",
+      "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾁ",
+      "code": "U+1F81",
+      "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾂ",
+      "code": "U+1F82",
+      "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND VARIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾃ",
+      "code": "U+1F83",
+      "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND VARIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾄ",
+      "code": "U+1F84",
+      "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND OXIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾅ",
+      "code": "U+1F85",
+      "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND OXIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾆ",
+      "code": "U+1F86",
+      "name": "GREEK SMALL LETTER ALPHA WITH PSILI AND PERISPOMENI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾇ",
+      "code": "U+1F87",
+      "name": "GREEK SMALL LETTER ALPHA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾈ",
+      "code": "U+1F88",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾉ",
+      "code": "U+1F89",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾊ",
+      "code": "U+1F8A",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI AND VARIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾋ",
+      "code": "U+1F8B",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND VARIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾌ",
+      "code": "U+1F8C",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI AND OXIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾍ",
+      "code": "U+1F8D",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND OXIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾎ",
+      "code": "U+1F8E",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH PSILI AND PERISPOMENI AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾏ",
+      "code": "U+1F8F",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH DASIA AND PERISPOMENI AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾐ",
+      "code": "U+1F90",
+      "name": "GREEK SMALL LETTER ETA WITH PSILI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾑ",
+      "code": "U+1F91",
+      "name": "GREEK SMALL LETTER ETA WITH DASIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾒ",
+      "code": "U+1F92",
+      "name": "GREEK SMALL LETTER ETA WITH PSILI AND VARIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾓ",
+      "code": "U+1F93",
+      "name": "GREEK SMALL LETTER ETA WITH DASIA AND VARIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾔ",
+      "code": "U+1F94",
+      "name": "GREEK SMALL LETTER ETA WITH PSILI AND OXIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾕ",
+      "code": "U+1F95",
+      "name": "GREEK SMALL LETTER ETA WITH DASIA AND OXIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾖ",
+      "code": "U+1F96",
+      "name": "GREEK SMALL LETTER ETA WITH PSILI AND PERISPOMENI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾗ",
+      "code": "U+1F97",
+      "name": "GREEK SMALL LETTER ETA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾘ",
+      "code": "U+1F98",
+      "name": "GREEK CAPITAL LETTER ETA WITH PSILI AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾙ",
+      "code": "U+1F99",
+      "name": "GREEK CAPITAL LETTER ETA WITH DASIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾚ",
+      "code": "U+1F9A",
+      "name": "GREEK CAPITAL LETTER ETA WITH PSILI AND VARIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾛ",
+      "code": "U+1F9B",
+      "name": "GREEK CAPITAL LETTER ETA WITH DASIA AND VARIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾜ",
+      "code": "U+1F9C",
+      "name": "GREEK CAPITAL LETTER ETA WITH PSILI AND OXIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾝ",
+      "code": "U+1F9D",
+      "name": "GREEK CAPITAL LETTER ETA WITH DASIA AND OXIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾞ",
+      "code": "U+1F9E",
+      "name": "GREEK CAPITAL LETTER ETA WITH PSILI AND PERISPOMENI AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾟ",
+      "code": "U+1F9F",
+      "name": "GREEK CAPITAL LETTER ETA WITH DASIA AND PERISPOMENI AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾠ",
+      "code": "U+1FA0",
+      "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾡ",
+      "code": "U+1FA1",
+      "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾢ",
+      "code": "U+1FA2",
+      "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND VARIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾣ",
+      "code": "U+1FA3",
+      "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND VARIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾤ",
+      "code": "U+1FA4",
+      "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND OXIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾥ",
+      "code": "U+1FA5",
+      "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND OXIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾦ",
+      "code": "U+1FA6",
+      "name": "GREEK SMALL LETTER OMEGA WITH PSILI AND PERISPOMENI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾧ",
+      "code": "U+1FA7",
+      "name": "GREEK SMALL LETTER OMEGA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾨ",
+      "code": "U+1FA8",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾩ",
+      "code": "U+1FA9",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾪ",
+      "code": "U+1FAA",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND VARIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾫ",
+      "code": "U+1FAB",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND VARIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾬ",
+      "code": "U+1FAC",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND OXIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾭ",
+      "code": "U+1FAD",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND OXIA AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾮ",
+      "code": "U+1FAE",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH PSILI AND PERISPOMENI AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾯ",
+      "code": "U+1FAF",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH DASIA AND PERISPOMENI AND PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾰ",
+      "code": "U+1FB0",
+      "name": "GREEK SMALL LETTER ALPHA WITH VRACHY",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾱ",
+      "code": "U+1FB1",
+      "name": "GREEK SMALL LETTER ALPHA WITH MACRON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾲ",
+      "code": "U+1FB2",
+      "name": "GREEK SMALL LETTER ALPHA WITH VARIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾳ",
+      "code": "U+1FB3",
+      "name": "GREEK SMALL LETTER ALPHA WITH YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾴ",
+      "code": "U+1FB4",
+      "name": "GREEK SMALL LETTER ALPHA WITH OXIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FB5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾶ",
+      "code": "U+1FB6",
+      "name": "GREEK SMALL LETTER ALPHA WITH PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾷ",
+      "code": "U+1FB7",
+      "name": "GREEK SMALL LETTER ALPHA WITH PERISPOMENI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ᾰ",
+      "code": "U+1FB8",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH VRACHY",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ᾱ",
+      "code": "U+1FB9",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH MACRON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὰ",
+      "code": "U+1FBA",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ά",
+      "code": "U+1FBB",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᾼ",
+      "code": "U+1FBC",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᾽",
+      "code": "U+1FBD",
+      "name": "GREEK KORONIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FBD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ι",
+      "code": "U+1FBE",
+      "name": "GREEK PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᾿",
+      "code": "U+1FBF",
+      "name": "GREEK PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FBF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῀",
+      "code": "U+1FC0",
+      "name": "GREEK PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FC0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῁",
+      "code": "U+1FC1",
+      "name": "GREEK DIALYTIKA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FC1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῂ",
+      "code": "U+1FC2",
+      "name": "GREEK SMALL LETTER ETA WITH VARIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῃ",
+      "code": "U+1FC3",
+      "name": "GREEK SMALL LETTER ETA WITH YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῄ",
+      "code": "U+1FC4",
+      "name": "GREEK SMALL LETTER ETA WITH OXIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FC5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῆ",
+      "code": "U+1FC6",
+      "name": "GREEK SMALL LETTER ETA WITH PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῇ",
+      "code": "U+1FC7",
+      "name": "GREEK SMALL LETTER ETA WITH PERISPOMENI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὲ",
+      "code": "U+1FC8",
+      "name": "GREEK CAPITAL LETTER EPSILON WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Έ",
+      "code": "U+1FC9",
+      "name": "GREEK CAPITAL LETTER EPSILON WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὴ",
+      "code": "U+1FCA",
+      "name": "GREEK CAPITAL LETTER ETA WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ή",
+      "code": "U+1FCB",
+      "name": "GREEK CAPITAL LETTER ETA WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῌ",
+      "code": "U+1FCC",
+      "name": "GREEK CAPITAL LETTER ETA WITH PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῍",
+      "code": "U+1FCD",
+      "name": "GREEK PSILI AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FCD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῎",
+      "code": "U+1FCE",
+      "name": "GREEK PSILI AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FCE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῏",
+      "code": "U+1FCF",
+      "name": "GREEK PSILI AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FCF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῐ",
+      "code": "U+1FD0",
+      "name": "GREEK SMALL LETTER IOTA WITH VRACHY",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῑ",
+      "code": "U+1FD1",
+      "name": "GREEK SMALL LETTER IOTA WITH MACRON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῒ",
+      "code": "U+1FD2",
+      "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ΐ",
+      "code": "U+1FD3",
+      "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FD4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FD5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῖ",
+      "code": "U+1FD6",
+      "name": "GREEK SMALL LETTER IOTA WITH PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῗ",
+      "code": "U+1FD7",
+      "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ῐ",
+      "code": "U+1FD8",
+      "name": "GREEK CAPITAL LETTER IOTA WITH VRACHY",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ῑ",
+      "code": "U+1FD9",
+      "name": "GREEK CAPITAL LETTER IOTA WITH MACRON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὶ",
+      "code": "U+1FDA",
+      "name": "GREEK CAPITAL LETTER IOTA WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ί",
+      "code": "U+1FDB",
+      "name": "GREEK CAPITAL LETTER IOTA WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FDC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῝",
+      "code": "U+1FDD",
+      "name": "GREEK DASIA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FDD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῞",
+      "code": "U+1FDE",
+      "name": "GREEK DASIA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FDE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῟",
+      "code": "U+1FDF",
+      "name": "GREEK DASIA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FDF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῠ",
+      "code": "U+1FE0",
+      "name": "GREEK SMALL LETTER UPSILON WITH VRACHY",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῡ",
+      "code": "U+1FE1",
+      "name": "GREEK SMALL LETTER UPSILON WITH MACRON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῢ",
+      "code": "U+1FE2",
+      "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ΰ",
+      "code": "U+1FE3",
+      "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῤ",
+      "code": "U+1FE4",
+      "name": "GREEK SMALL LETTER RHO WITH PSILI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῥ",
+      "code": "U+1FE5",
+      "name": "GREEK SMALL LETTER RHO WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῦ",
+      "code": "U+1FE6",
+      "name": "GREEK SMALL LETTER UPSILON WITH PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῧ",
+      "code": "U+1FE7",
+      "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ῠ",
+      "code": "U+1FE8",
+      "name": "GREEK CAPITAL LETTER UPSILON WITH VRACHY",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ῡ",
+      "code": "U+1FE9",
+      "name": "GREEK CAPITAL LETTER UPSILON WITH MACRON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὺ",
+      "code": "U+1FEA",
+      "name": "GREEK CAPITAL LETTER UPSILON WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ύ",
+      "code": "U+1FEB",
+      "name": "GREEK CAPITAL LETTER UPSILON WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ῥ",
+      "code": "U+1FEC",
+      "name": "GREEK CAPITAL LETTER RHO WITH DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῭",
+      "code": "U+1FED",
+      "name": "GREEK DIALYTIKA AND VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FED.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "΅",
+      "code": "U+1FEE",
+      "name": "GREEK DIALYTIKA AND OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FEE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "`",
+      "code": "U+1FEF",
+      "name": "GREEK VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FEF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FF0",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FF1",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῲ",
+      "code": "U+1FF2",
+      "name": "GREEK SMALL LETTER OMEGA WITH VARIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῳ",
+      "code": "U+1FF3",
+      "name": "GREEK SMALL LETTER OMEGA WITH YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῴ",
+      "code": "U+1FF4",
+      "name": "GREEK SMALL LETTER OMEGA WITH OXIA AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FF5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῶ",
+      "code": "U+1FF6",
+      "name": "GREEK SMALL LETTER OMEGA WITH PERISPOMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῷ",
+      "code": "U+1FF7",
+      "name": "GREEK SMALL LETTER OMEGA WITH PERISPOMENI AND YPOGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὸ",
+      "code": "U+1FF8",
+      "name": "GREEK CAPITAL LETTER OMICRON WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ό",
+      "code": "U+1FF9",
+      "name": "GREEK CAPITAL LETTER OMICRON WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ὼ",
+      "code": "U+1FFA",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH VARIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ώ",
+      "code": "U+1FFB",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ῼ",
+      "code": "U+1FFC",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH PROSGEGRAMMENI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lt",
+        "browsing": "Greek & Coptic"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Titlecase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "´",
+      "code": "U+1FFD",
+      "name": "GREEK OXIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FFD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "῾",
+      "code": "U+1FFE",
+      "name": "GREEK DASIA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Greek"
+      ],
+      "block": "Greek Extended",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/1FFE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FFF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Greek Extended",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

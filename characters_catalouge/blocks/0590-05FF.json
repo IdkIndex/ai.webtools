@@ -1,0 +1,2883 @@
+{
+  "block": "Hebrew",
+  "start": "U+0590",
+  "end": "U+05FF",
+  "version": "18.0.0",
+  "record_count": 112,
+  "assigned_count": 90,
+  "private_use_count": 0,
+  "unassigned_count": 22,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": null,
+      "code": "U+0590",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֑",
+      "code": "U+0591",
+      "name": "HEBREW ACCENT ETNAHTA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0591.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֒",
+      "code": "U+0592",
+      "name": "HEBREW ACCENT SEGOL",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0592.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֓",
+      "code": "U+0593",
+      "name": "HEBREW ACCENT SHALSHELET",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0593.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֔",
+      "code": "U+0594",
+      "name": "HEBREW ACCENT ZAQEF QATAN",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0594.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֕",
+      "code": "U+0595",
+      "name": "HEBREW ACCENT ZAQEF GADOL",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0595.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֖",
+      "code": "U+0596",
+      "name": "HEBREW ACCENT TIPEHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0596.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֗",
+      "code": "U+0597",
+      "name": "HEBREW ACCENT REVIA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0597.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֘",
+      "code": "U+0598",
+      "name": "HEBREW ACCENT ZARQA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0598.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֙",
+      "code": "U+0599",
+      "name": "HEBREW ACCENT PASHTA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0599.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֚",
+      "code": "U+059A",
+      "name": "HEBREW ACCENT YETIV",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/059A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֛",
+      "code": "U+059B",
+      "name": "HEBREW ACCENT TEVIR",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/059B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֜",
+      "code": "U+059C",
+      "name": "HEBREW ACCENT GERESH",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/059C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֝",
+      "code": "U+059D",
+      "name": "HEBREW ACCENT GERESH MUQDAM",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/059D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֞",
+      "code": "U+059E",
+      "name": "HEBREW ACCENT GERSHAYIM",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/059E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֟",
+      "code": "U+059F",
+      "name": "HEBREW ACCENT QARNEY PARA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/059F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֠",
+      "code": "U+05A0",
+      "name": "HEBREW ACCENT TELISHA GEDOLA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֡",
+      "code": "U+05A1",
+      "name": "HEBREW ACCENT PAZER",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֢",
+      "code": "U+05A2",
+      "name": "HEBREW ACCENT ATNAH HAFUKH",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֣",
+      "code": "U+05A3",
+      "name": "HEBREW ACCENT MUNAH",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֤",
+      "code": "U+05A4",
+      "name": "HEBREW ACCENT MAHAPAKH",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֥",
+      "code": "U+05A5",
+      "name": "HEBREW ACCENT MERKHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֦",
+      "code": "U+05A6",
+      "name": "HEBREW ACCENT MERKHA KEFULA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֧",
+      "code": "U+05A7",
+      "name": "HEBREW ACCENT DARGA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֨",
+      "code": "U+05A8",
+      "name": "HEBREW ACCENT QADMA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֩",
+      "code": "U+05A9",
+      "name": "HEBREW ACCENT TELISHA QETANA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05A9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֪",
+      "code": "U+05AA",
+      "name": "HEBREW ACCENT YERAH BEN YOMO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05AA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֫",
+      "code": "U+05AB",
+      "name": "HEBREW ACCENT OLE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05AB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֬",
+      "code": "U+05AC",
+      "name": "HEBREW ACCENT ILUY",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05AC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֭",
+      "code": "U+05AD",
+      "name": "HEBREW ACCENT DEHI",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05AD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֮",
+      "code": "U+05AE",
+      "name": "HEBREW ACCENT ZINOR",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05AE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "֯",
+      "code": "U+05AF",
+      "name": "HEBREW MARK MASORA CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05AF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ְ",
+      "code": "U+05B0",
+      "name": "HEBREW POINT SHEVA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֱ",
+      "code": "U+05B1",
+      "name": "HEBREW POINT HATAF SEGOL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֲ",
+      "code": "U+05B2",
+      "name": "HEBREW POINT HATAF PATAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֳ",
+      "code": "U+05B3",
+      "name": "HEBREW POINT HATAF QAMATS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ִ",
+      "code": "U+05B4",
+      "name": "HEBREW POINT HIRIQ",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֵ",
+      "code": "U+05B5",
+      "name": "HEBREW POINT TSERE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֶ",
+      "code": "U+05B6",
+      "name": "HEBREW POINT SEGOL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ַ",
+      "code": "U+05B7",
+      "name": "HEBREW POINT PATAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ָ",
+      "code": "U+05B8",
+      "name": "HEBREW POINT QAMATS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֹ",
+      "code": "U+05B9",
+      "name": "HEBREW POINT HOLAM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05B9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֺ",
+      "code": "U+05BA",
+      "name": "HEBREW POINT HOLAM HASER FOR VAV",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05BA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֻ",
+      "code": "U+05BB",
+      "name": "HEBREW POINT QUBUTS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05BB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ּ",
+      "code": "U+05BC",
+      "name": "HEBREW POINT DAGESH OR MAPIQ",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05BC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֽ",
+      "code": "U+05BD",
+      "name": "HEBREW POINT METEG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05BD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "־",
+      "code": "U+05BE",
+      "name": "HEBREW PUNCTUATION MAQAF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pd",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/05BE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ֿ",
+      "code": "U+05BF",
+      "name": "HEBREW POINT RAFE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05BF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "׀",
+      "code": "U+05C0",
+      "name": "HEBREW PUNCTUATION PASEQ",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/05C0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ׁ",
+      "code": "U+05C1",
+      "name": "HEBREW POINT SHIN DOT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05C1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ׂ",
+      "code": "U+05C2",
+      "name": "HEBREW POINT SIN DOT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05C2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "׃",
+      "code": "U+05C3",
+      "name": "HEBREW PUNCTUATION SOF PASUQ",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/05C3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ׄ",
+      "code": "U+05C4",
+      "name": "HEBREW MARK UPPER DOT",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05C4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ׅ",
+      "code": "U+05C5",
+      "name": "HEBREW MARK LOWER DOT",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05C5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "׆",
+      "code": "U+05C6",
+      "name": "HEBREW PUNCTUATION NUN HAFUKHA",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/05C6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ׇ",
+      "code": "U+05C7",
+      "name": "HEBREW POINT QAMATS QATAN",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05C7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "׈",
+      "code": "U+05C8",
+      "name": "HEBREW POINT SHEVA NA MUDGASH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05C8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "׉",
+      "code": "U+05C9",
+      "name": "HEBREW POINT DAGESH HAZAQ MUDGASH",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/05C9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05CA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05CB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05CC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05CD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05CE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05CF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "א",
+      "code": "U+05D0",
+      "name": "HEBREW LETTER ALEF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ב",
+      "code": "U+05D1",
+      "name": "HEBREW LETTER BET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ג",
+      "code": "U+05D2",
+      "name": "HEBREW LETTER GIMEL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ד",
+      "code": "U+05D3",
+      "name": "HEBREW LETTER DALET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ה",
+      "code": "U+05D4",
+      "name": "HEBREW LETTER HE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ו",
+      "code": "U+05D5",
+      "name": "HEBREW LETTER VAV",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ז",
+      "code": "U+05D6",
+      "name": "HEBREW LETTER ZAYIN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ח",
+      "code": "U+05D7",
+      "name": "HEBREW LETTER HET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ט",
+      "code": "U+05D8",
+      "name": "HEBREW LETTER TET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "י",
+      "code": "U+05D9",
+      "name": "HEBREW LETTER YOD",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ך",
+      "code": "U+05DA",
+      "name": "HEBREW LETTER FINAL KAF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "כ",
+      "code": "U+05DB",
+      "name": "HEBREW LETTER KAF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ל",
+      "code": "U+05DC",
+      "name": "HEBREW LETTER LAMED",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ם",
+      "code": "U+05DD",
+      "name": "HEBREW LETTER FINAL MEM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "מ",
+      "code": "U+05DE",
+      "name": "HEBREW LETTER MEM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ן",
+      "code": "U+05DF",
+      "name": "HEBREW LETTER FINAL NUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "נ",
+      "code": "U+05E0",
+      "name": "HEBREW LETTER NUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ס",
+      "code": "U+05E1",
+      "name": "HEBREW LETTER SAMEKH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ע",
+      "code": "U+05E2",
+      "name": "HEBREW LETTER AYIN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ף",
+      "code": "U+05E3",
+      "name": "HEBREW LETTER FINAL PE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "פ",
+      "code": "U+05E4",
+      "name": "HEBREW LETTER PE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ץ",
+      "code": "U+05E5",
+      "name": "HEBREW LETTER FINAL TSADI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "צ",
+      "code": "U+05E6",
+      "name": "HEBREW LETTER TSADI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ק",
+      "code": "U+05E7",
+      "name": "HEBREW LETTER QOF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ר",
+      "code": "U+05E8",
+      "name": "HEBREW LETTER RESH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ש",
+      "code": "U+05E9",
+      "name": "HEBREW LETTER SHIN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ת",
+      "code": "U+05EA",
+      "name": "HEBREW LETTER TAV",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05EB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05EC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05ED",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05EE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ׯ",
+      "code": "U+05EF",
+      "name": "HEBREW YOD TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "װ",
+      "code": "U+05F0",
+      "name": "HEBREW LIGATURE YIDDISH DOUBLE VAV",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ױ",
+      "code": "U+05F1",
+      "name": "HEBREW LIGATURE YIDDISH VAV YOD",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ײ",
+      "code": "U+05F2",
+      "name": "HEBREW LIGATURE YIDDISH DOUBLE YOD",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hebrew"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "׳",
+      "code": "U+05F3",
+      "name": "HEBREW PUNCTUATION GERESH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/05F3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "״",
+      "code": "U+05F4",
+      "name": "HEBREW PUNCTUATION GERSHAYIM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Hebrew"
+      ],
+      "block": "Hebrew",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/05F4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05F5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05F6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05F7",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05F8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05F9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05FA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05FB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05FC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05FD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05FE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+05FF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hebrew",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

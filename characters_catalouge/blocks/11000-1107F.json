@@ -1,0 +1,3317 @@
+{
+  "block": "Brahmi",
+  "start": "U+11000",
+  "end": "U+1107F",
+  "version": "18.0.0",
+  "record_count": 128,
+  "assigned_count": 115,
+  "private_use_count": 0,
+  "unassigned_count": 13,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "𑀀",
+      "code": "U+11000",
+      "name": "BRAHMI SIGN CANDRABINDU",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11000.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀁",
+      "code": "U+11001",
+      "name": "BRAHMI SIGN ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11001.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀂",
+      "code": "U+11002",
+      "name": "BRAHMI SIGN VISARGA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11002.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀃",
+      "code": "U+11003",
+      "name": "BRAHMI SIGN JIHVAMULIYA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀄",
+      "code": "U+11004",
+      "name": "BRAHMI SIGN UPADHMANIYA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀅",
+      "code": "U+11005",
+      "name": "BRAHMI LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀆",
+      "code": "U+11006",
+      "name": "BRAHMI LETTER AA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀇",
+      "code": "U+11007",
+      "name": "BRAHMI LETTER I",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀈",
+      "code": "U+11008",
+      "name": "BRAHMI LETTER II",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀉",
+      "code": "U+11009",
+      "name": "BRAHMI LETTER U",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀊",
+      "code": "U+1100A",
+      "name": "BRAHMI LETTER UU",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀋",
+      "code": "U+1100B",
+      "name": "BRAHMI LETTER VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀌",
+      "code": "U+1100C",
+      "name": "BRAHMI LETTER VOCALIC RR",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀍",
+      "code": "U+1100D",
+      "name": "BRAHMI LETTER VOCALIC L",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀎",
+      "code": "U+1100E",
+      "name": "BRAHMI LETTER VOCALIC LL",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀏",
+      "code": "U+1100F",
+      "name": "BRAHMI LETTER E",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀐",
+      "code": "U+11010",
+      "name": "BRAHMI LETTER AI",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀑",
+      "code": "U+11011",
+      "name": "BRAHMI LETTER O",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀒",
+      "code": "U+11012",
+      "name": "BRAHMI LETTER AU",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀓",
+      "code": "U+11013",
+      "name": "BRAHMI LETTER KA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀔",
+      "code": "U+11014",
+      "name": "BRAHMI LETTER KHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀕",
+      "code": "U+11015",
+      "name": "BRAHMI LETTER GA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀖",
+      "code": "U+11016",
+      "name": "BRAHMI LETTER GHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀗",
+      "code": "U+11017",
+      "name": "BRAHMI LETTER NGA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀘",
+      "code": "U+11018",
+      "name": "BRAHMI LETTER CA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀙",
+      "code": "U+11019",
+      "name": "BRAHMI LETTER CHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀚",
+      "code": "U+1101A",
+      "name": "BRAHMI LETTER JA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀛",
+      "code": "U+1101B",
+      "name": "BRAHMI LETTER JHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀜",
+      "code": "U+1101C",
+      "name": "BRAHMI LETTER NYA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀝",
+      "code": "U+1101D",
+      "name": "BRAHMI LETTER TTA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀞",
+      "code": "U+1101E",
+      "name": "BRAHMI LETTER TTHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀟",
+      "code": "U+1101F",
+      "name": "BRAHMI LETTER DDA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀠",
+      "code": "U+11020",
+      "name": "BRAHMI LETTER DDHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀡",
+      "code": "U+11021",
+      "name": "BRAHMI LETTER NNA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀢",
+      "code": "U+11022",
+      "name": "BRAHMI LETTER TA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀣",
+      "code": "U+11023",
+      "name": "BRAHMI LETTER THA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀤",
+      "code": "U+11024",
+      "name": "BRAHMI LETTER DA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀥",
+      "code": "U+11025",
+      "name": "BRAHMI LETTER DHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀦",
+      "code": "U+11026",
+      "name": "BRAHMI LETTER NA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀧",
+      "code": "U+11027",
+      "name": "BRAHMI LETTER PA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀨",
+      "code": "U+11028",
+      "name": "BRAHMI LETTER PHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀩",
+      "code": "U+11029",
+      "name": "BRAHMI LETTER BA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀪",
+      "code": "U+1102A",
+      "name": "BRAHMI LETTER BHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀫",
+      "code": "U+1102B",
+      "name": "BRAHMI LETTER MA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀬",
+      "code": "U+1102C",
+      "name": "BRAHMI LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀭",
+      "code": "U+1102D",
+      "name": "BRAHMI LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀮",
+      "code": "U+1102E",
+      "name": "BRAHMI LETTER LA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀯",
+      "code": "U+1102F",
+      "name": "BRAHMI LETTER VA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀰",
+      "code": "U+11030",
+      "name": "BRAHMI LETTER SHA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀱",
+      "code": "U+11031",
+      "name": "BRAHMI LETTER SSA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀲",
+      "code": "U+11032",
+      "name": "BRAHMI LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀳",
+      "code": "U+11033",
+      "name": "BRAHMI LETTER HA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀴",
+      "code": "U+11034",
+      "name": "BRAHMI LETTER LLA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀵",
+      "code": "U+11035",
+      "name": "BRAHMI LETTER OLD TAMIL LLLA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀶",
+      "code": "U+11036",
+      "name": "BRAHMI LETTER OLD TAMIL RRA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀷",
+      "code": "U+11037",
+      "name": "BRAHMI LETTER OLD TAMIL NNNA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀸",
+      "code": "U+11038",
+      "name": "BRAHMI VOWEL SIGN AA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11038.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀹",
+      "code": "U+11039",
+      "name": "BRAHMI VOWEL SIGN BHATTIPROLU AA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11039.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀺",
+      "code": "U+1103A",
+      "name": "BRAHMI VOWEL SIGN I",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1103A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀻",
+      "code": "U+1103B",
+      "name": "BRAHMI VOWEL SIGN II",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1103B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀼",
+      "code": "U+1103C",
+      "name": "BRAHMI VOWEL SIGN U",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1103C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀽",
+      "code": "U+1103D",
+      "name": "BRAHMI VOWEL SIGN UU",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1103D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀾",
+      "code": "U+1103E",
+      "name": "BRAHMI VOWEL SIGN VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1103E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑀿",
+      "code": "U+1103F",
+      "name": "BRAHMI VOWEL SIGN VOCALIC RR",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1103F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁀",
+      "code": "U+11040",
+      "name": "BRAHMI VOWEL SIGN VOCALIC L",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11040.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁁",
+      "code": "U+11041",
+      "name": "BRAHMI VOWEL SIGN VOCALIC LL",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11041.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁂",
+      "code": "U+11042",
+      "name": "BRAHMI VOWEL SIGN E",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11042.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁃",
+      "code": "U+11043",
+      "name": "BRAHMI VOWEL SIGN AI",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11043.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁄",
+      "code": "U+11044",
+      "name": "BRAHMI VOWEL SIGN O",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11044.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁅",
+      "code": "U+11045",
+      "name": "BRAHMI VOWEL SIGN AU",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11045.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁆",
+      "code": "U+11046",
+      "name": "BRAHMI VIRAMA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11046.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁇",
+      "code": "U+11047",
+      "name": "BRAHMI DANDA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11047.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁈",
+      "code": "U+11048",
+      "name": "BRAHMI DOUBLE DANDA",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11048.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁉",
+      "code": "U+11049",
+      "name": "BRAHMI PUNCTUATION DOT",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/11049.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁊",
+      "code": "U+1104A",
+      "name": "BRAHMI PUNCTUATION DOUBLE DOT",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/1104A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁋",
+      "code": "U+1104B",
+      "name": "BRAHMI PUNCTUATION LINE",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/1104B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁌",
+      "code": "U+1104C",
+      "name": "BRAHMI PUNCTUATION CRESCENT BAR",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/1104C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁍",
+      "code": "U+1104D",
+      "name": "BRAHMI PUNCTUATION LOTUS",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Punctuation character.",
+      "image": "images/historic/1104D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1104E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1104F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11050",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11051",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁒",
+      "code": "U+11052",
+      "name": "BRAHMI NUMBER ONE",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁓",
+      "code": "U+11053",
+      "name": "BRAHMI NUMBER TWO",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁔",
+      "code": "U+11054",
+      "name": "BRAHMI NUMBER THREE",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁕",
+      "code": "U+11055",
+      "name": "BRAHMI NUMBER FOUR",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁖",
+      "code": "U+11056",
+      "name": "BRAHMI NUMBER FIVE",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁗",
+      "code": "U+11057",
+      "name": "BRAHMI NUMBER SIX",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁘",
+      "code": "U+11058",
+      "name": "BRAHMI NUMBER SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁙",
+      "code": "U+11059",
+      "name": "BRAHMI NUMBER EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁚",
+      "code": "U+1105A",
+      "name": "BRAHMI NUMBER NINE",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁛",
+      "code": "U+1105B",
+      "name": "BRAHMI NUMBER TEN",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁜",
+      "code": "U+1105C",
+      "name": "BRAHMI NUMBER TWENTY",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁝",
+      "code": "U+1105D",
+      "name": "BRAHMI NUMBER THIRTY",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁞",
+      "code": "U+1105E",
+      "name": "BRAHMI NUMBER FORTY",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁟",
+      "code": "U+1105F",
+      "name": "BRAHMI NUMBER FIFTY",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁠",
+      "code": "U+11060",
+      "name": "BRAHMI NUMBER SIXTY",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁡",
+      "code": "U+11061",
+      "name": "BRAHMI NUMBER SEVENTY",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁢",
+      "code": "U+11062",
+      "name": "BRAHMI NUMBER EIGHTY",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁣",
+      "code": "U+11063",
+      "name": "BRAHMI NUMBER NINETY",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁤",
+      "code": "U+11064",
+      "name": "BRAHMI NUMBER ONE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁥",
+      "code": "U+11065",
+      "name": "BRAHMI NUMBER ONE THOUSAND",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁦",
+      "code": "U+11066",
+      "name": "BRAHMI DIGIT ZERO",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁧",
+      "code": "U+11067",
+      "name": "BRAHMI DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁨",
+      "code": "U+11068",
+      "name": "BRAHMI DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁩",
+      "code": "U+11069",
+      "name": "BRAHMI DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁪",
+      "code": "U+1106A",
+      "name": "BRAHMI DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁫",
+      "code": "U+1106B",
+      "name": "BRAHMI DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁬",
+      "code": "U+1106C",
+      "name": "BRAHMI DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁭",
+      "code": "U+1106D",
+      "name": "BRAHMI DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁮",
+      "code": "U+1106E",
+      "name": "BRAHMI DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁯",
+      "code": "U+1106F",
+      "name": "BRAHMI DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁰",
+      "code": "U+11070",
+      "name": "BRAHMI SIGN OLD TAMIL VIRAMA",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11070.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁱",
+      "code": "U+11071",
+      "name": "BRAHMI LETTER OLD TAMIL SHORT E",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁲",
+      "code": "U+11072",
+      "name": "BRAHMI LETTER OLD TAMIL SHORT O",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁳",
+      "code": "U+11073",
+      "name": "BRAHMI VOWEL SIGN OLD TAMIL SHORT E",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11073.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁴",
+      "code": "U+11074",
+      "name": "BRAHMI VOWEL SIGN OLD TAMIL SHORT O",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/11074.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁵",
+      "code": "U+11075",
+      "name": "BRAHMI LETTER OLD TAMIL LLA",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11076",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11077",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11078",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11079",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1107A",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1107B",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1107C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1107D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1107E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Brahmi",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑁿",
+      "code": "U+1107F",
+      "name": "BRAHMI NUMBER JOINER",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Brahmi"
+      ],
+      "block": "Brahmi",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1107F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

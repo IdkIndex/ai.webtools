@@ -1,0 +1,2485 @@
+{
+  "block": "Soyombo",
+  "start": "U+11A50",
+  "end": "U+11AAF",
+  "version": "18.0.0",
+  "record_count": 96,
+  "assigned_count": 83,
+  "private_use_count": 0,
+  "unassigned_count": 13,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "𑩐",
+      "code": "U+11A50",
+      "name": "SOYOMBO LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩑",
+      "code": "U+11A51",
+      "name": "SOYOMBO VOWEL SIGN I",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A51.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩒",
+      "code": "U+11A52",
+      "name": "SOYOMBO VOWEL SIGN UE",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A52.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩓",
+      "code": "U+11A53",
+      "name": "SOYOMBO VOWEL SIGN U",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A53.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩔",
+      "code": "U+11A54",
+      "name": "SOYOMBO VOWEL SIGN E",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A54.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩕",
+      "code": "U+11A55",
+      "name": "SOYOMBO VOWEL SIGN O",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A55.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩖",
+      "code": "U+11A56",
+      "name": "SOYOMBO VOWEL SIGN OE",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A56.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩗",
+      "code": "U+11A57",
+      "name": "SOYOMBO VOWEL SIGN AI",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A57.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩘",
+      "code": "U+11A58",
+      "name": "SOYOMBO VOWEL SIGN AU",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A58.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩙",
+      "code": "U+11A59",
+      "name": "SOYOMBO VOWEL SIGN VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A59.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩚",
+      "code": "U+11A5A",
+      "name": "SOYOMBO VOWEL SIGN VOCALIC L",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A5A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩛",
+      "code": "U+11A5B",
+      "name": "SOYOMBO VOWEL LENGTH MARK",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A5B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩜",
+      "code": "U+11A5C",
+      "name": "SOYOMBO LETTER KA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩝",
+      "code": "U+11A5D",
+      "name": "SOYOMBO LETTER KHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩞",
+      "code": "U+11A5E",
+      "name": "SOYOMBO LETTER GA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩟",
+      "code": "U+11A5F",
+      "name": "SOYOMBO LETTER GHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩠",
+      "code": "U+11A60",
+      "name": "SOYOMBO LETTER NGA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩡",
+      "code": "U+11A61",
+      "name": "SOYOMBO LETTER CA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩢",
+      "code": "U+11A62",
+      "name": "SOYOMBO LETTER CHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩣",
+      "code": "U+11A63",
+      "name": "SOYOMBO LETTER JA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩤",
+      "code": "U+11A64",
+      "name": "SOYOMBO LETTER JHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩥",
+      "code": "U+11A65",
+      "name": "SOYOMBO LETTER NYA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩦",
+      "code": "U+11A66",
+      "name": "SOYOMBO LETTER TTA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩧",
+      "code": "U+11A67",
+      "name": "SOYOMBO LETTER TTHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩨",
+      "code": "U+11A68",
+      "name": "SOYOMBO LETTER DDA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩩",
+      "code": "U+11A69",
+      "name": "SOYOMBO LETTER DDHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩪",
+      "code": "U+11A6A",
+      "name": "SOYOMBO LETTER NNA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩫",
+      "code": "U+11A6B",
+      "name": "SOYOMBO LETTER TA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩬",
+      "code": "U+11A6C",
+      "name": "SOYOMBO LETTER THA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩭",
+      "code": "U+11A6D",
+      "name": "SOYOMBO LETTER DA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩮",
+      "code": "U+11A6E",
+      "name": "SOYOMBO LETTER DHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩯",
+      "code": "U+11A6F",
+      "name": "SOYOMBO LETTER NA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩰",
+      "code": "U+11A70",
+      "name": "SOYOMBO LETTER PA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩱",
+      "code": "U+11A71",
+      "name": "SOYOMBO LETTER PHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩲",
+      "code": "U+11A72",
+      "name": "SOYOMBO LETTER BA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩳",
+      "code": "U+11A73",
+      "name": "SOYOMBO LETTER BHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩴",
+      "code": "U+11A74",
+      "name": "SOYOMBO LETTER MA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩵",
+      "code": "U+11A75",
+      "name": "SOYOMBO LETTER TSA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩶",
+      "code": "U+11A76",
+      "name": "SOYOMBO LETTER TSHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩷",
+      "code": "U+11A77",
+      "name": "SOYOMBO LETTER DZA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩸",
+      "code": "U+11A78",
+      "name": "SOYOMBO LETTER ZHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩹",
+      "code": "U+11A79",
+      "name": "SOYOMBO LETTER ZA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩺",
+      "code": "U+11A7A",
+      "name": "SOYOMBO LETTER -A",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩻",
+      "code": "U+11A7B",
+      "name": "SOYOMBO LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩼",
+      "code": "U+11A7C",
+      "name": "SOYOMBO LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩽",
+      "code": "U+11A7D",
+      "name": "SOYOMBO LETTER LA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩾",
+      "code": "U+11A7E",
+      "name": "SOYOMBO LETTER VA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑩿",
+      "code": "U+11A7F",
+      "name": "SOYOMBO LETTER SHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪀",
+      "code": "U+11A80",
+      "name": "SOYOMBO LETTER SSA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪁",
+      "code": "U+11A81",
+      "name": "SOYOMBO LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪂",
+      "code": "U+11A82",
+      "name": "SOYOMBO LETTER HA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪃",
+      "code": "U+11A83",
+      "name": "SOYOMBO LETTER KSSA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪄",
+      "code": "U+11A84",
+      "name": "SOYOMBO SIGN JIHVAMULIYA",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪅",
+      "code": "U+11A85",
+      "name": "SOYOMBO SIGN UPADHMANIYA",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪆",
+      "code": "U+11A86",
+      "name": "SOYOMBO CLUSTER-INITIAL LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪇",
+      "code": "U+11A87",
+      "name": "SOYOMBO CLUSTER-INITIAL LETTER LA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪈",
+      "code": "U+11A88",
+      "name": "SOYOMBO CLUSTER-INITIAL LETTER SHA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪉",
+      "code": "U+11A89",
+      "name": "SOYOMBO CLUSTER-INITIAL LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪊",
+      "code": "U+11A8A",
+      "name": "SOYOMBO FINAL CONSONANT SIGN G",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A8A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪋",
+      "code": "U+11A8B",
+      "name": "SOYOMBO FINAL CONSONANT SIGN K",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A8B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪌",
+      "code": "U+11A8C",
+      "name": "SOYOMBO FINAL CONSONANT SIGN NG",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A8C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪍",
+      "code": "U+11A8D",
+      "name": "SOYOMBO FINAL CONSONANT SIGN D",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A8D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪎",
+      "code": "U+11A8E",
+      "name": "SOYOMBO FINAL CONSONANT SIGN N",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A8E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪏",
+      "code": "U+11A8F",
+      "name": "SOYOMBO FINAL CONSONANT SIGN B",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A8F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪐",
+      "code": "U+11A90",
+      "name": "SOYOMBO FINAL CONSONANT SIGN M",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A90.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪑",
+      "code": "U+11A91",
+      "name": "SOYOMBO FINAL CONSONANT SIGN R",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A91.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪒",
+      "code": "U+11A92",
+      "name": "SOYOMBO FINAL CONSONANT SIGN L",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A92.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪓",
+      "code": "U+11A93",
+      "name": "SOYOMBO FINAL CONSONANT SIGN SH",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A93.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪔",
+      "code": "U+11A94",
+      "name": "SOYOMBO FINAL CONSONANT SIGN S",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A94.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪕",
+      "code": "U+11A95",
+      "name": "SOYOMBO FINAL CONSONANT SIGN -A",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A95.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪖",
+      "code": "U+11A96",
+      "name": "SOYOMBO SIGN ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A96.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪗",
+      "code": "U+11A97",
+      "name": "SOYOMBO SIGN VISARGA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A97.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪘",
+      "code": "U+11A98",
+      "name": "SOYOMBO GEMINATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A98.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪙",
+      "code": "U+11A99",
+      "name": "SOYOMBO SUBJOINER",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/11A99.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪚",
+      "code": "U+11A9A",
+      "name": "SOYOMBO MARK TSHEG",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/11A9A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪛",
+      "code": "U+11A9B",
+      "name": "SOYOMBO MARK SHAD",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/11A9B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪜",
+      "code": "U+11A9C",
+      "name": "SOYOMBO MARK DOUBLE SHAD",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/11A9C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪝",
+      "code": "U+11A9D",
+      "name": "SOYOMBO MARK PLUTA",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪞",
+      "code": "U+11A9E",
+      "name": "SOYOMBO HEAD MARK WITH MOON AND SUN AND TRIPLE FLAME",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/11A9E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪟",
+      "code": "U+11A9F",
+      "name": "SOYOMBO HEAD MARK WITH MOON AND SUN AND FLAME",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/11A9F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪠",
+      "code": "U+11AA0",
+      "name": "SOYOMBO HEAD MARK WITH MOON AND SUN",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/11AA0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪡",
+      "code": "U+11AA1",
+      "name": "SOYOMBO TERMINAL MARK-1",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/11AA1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𑪢",
+      "code": "U+11AA2",
+      "name": "SOYOMBO TERMINAL MARK-2",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Soyombo"
+      ],
+      "block": "Soyombo",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/11AA2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AA3",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AA4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AA5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AA6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AA7",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AA8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AA9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AAA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AAB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AAC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AAD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AAE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+11AAF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Soyombo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

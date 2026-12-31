@@ -1,0 +1,6765 @@
+{
+  "block": "Arabic",
+  "start": "U+0600",
+  "end": "U+06FF",
+  "version": "18.0.0",
+  "record_count": 256,
+  "assigned_count": 256,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "؀",
+      "code": "U+0600",
+      "name": "ARABIC NUMBER SIGN",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/0600.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؁",
+      "code": "U+0601",
+      "name": "ARABIC SIGN SANAH",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/0601.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؂",
+      "code": "U+0602",
+      "name": "ARABIC FOOTNOTE MARKER",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/0602.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؃",
+      "code": "U+0603",
+      "name": "ARABIC SIGN SAFHA",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/0603.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؄",
+      "code": "U+0604",
+      "name": "ARABIC SIGN SAMVAT",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/0604.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؅",
+      "code": "U+0605",
+      "name": "ARABIC NUMBER MARK ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Arabic",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/0605.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؆",
+      "code": "U+0606",
+      "name": "ARABIC-INDIC CUBE ROOT",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/0606.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؇",
+      "code": "U+0607",
+      "name": "ARABIC-INDIC FOURTH ROOT",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/0607.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؈",
+      "code": "U+0608",
+      "name": "ARABIC RAY",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/0608.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؉",
+      "code": "U+0609",
+      "name": "ARABIC-INDIC PER MILLE SIGN",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/0609.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؊",
+      "code": "U+060A",
+      "name": "ARABIC-INDIC PER TEN THOUSAND SIGN",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/060A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؋",
+      "code": "U+060B",
+      "name": "AFGHANI SIGN",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Sc",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Currency symbol.",
+      "image": "images/symbols/060B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "،",
+      "code": "U+060C",
+      "name": "ARABIC COMMA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Gara",
+        "Nkoo",
+        "Rohg",
+        "Syrc",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/060C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؍",
+      "code": "U+060D",
+      "name": "ARABIC DATE SEPARATOR",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/060D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؎",
+      "code": "U+060E",
+      "name": "ARABIC POETIC VERSE SIGN",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other symbol.",
+      "image": "images/symbols/060E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؏",
+      "code": "U+060F",
+      "name": "ARABIC SIGN MISRA",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other symbol.",
+      "image": "images/symbols/060F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؐ",
+      "code": "U+0610",
+      "name": "ARABIC SIGN SALLALLAHOU ALAYHE WASSALLAM",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0610.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؑ",
+      "code": "U+0611",
+      "name": "ARABIC SIGN ALAYHE ASSALLAM",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0611.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؒ",
+      "code": "U+0612",
+      "name": "ARABIC SIGN RAHMATULLAH ALAYHE",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0612.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؓ",
+      "code": "U+0613",
+      "name": "ARABIC SIGN RADI ALLAHOU ANHU",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0613.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؔ",
+      "code": "U+0614",
+      "name": "ARABIC SIGN TAKHALLUS",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0614.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؕ",
+      "code": "U+0615",
+      "name": "ARABIC SMALL HIGH TAH",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0615.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؖ",
+      "code": "U+0616",
+      "name": "ARABIC SMALL HIGH LIGATURE ALEF WITH LAM WITH YEH",
+      "aliases": [
+        "ARABIC SMALL HIGH LIGATURE ALEF WITH YEH BARREE"
+      ],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0616.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؗ",
+      "code": "U+0617",
+      "name": "ARABIC SMALL HIGH ZAIN",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0617.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؘ",
+      "code": "U+0618",
+      "name": "ARABIC SMALL FATHA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0618.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؙ",
+      "code": "U+0619",
+      "name": "ARABIC SMALL DAMMA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0619.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؚ",
+      "code": "U+061A",
+      "name": "ARABIC SMALL KASRA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/061A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؛",
+      "code": "U+061B",
+      "name": "ARABIC SEMICOLON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Gara",
+        "Nkoo",
+        "Rohg",
+        "Syrc",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/061B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؜",
+      "code": "U+061C",
+      "name": "ARABIC LETTER MARK",
+      "aliases": [
+        "ALM"
+      ],
+      "added_on": "Unicode 6.3",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Syrc",
+        "Thaa"
+      ],
+      "block": "Arabic",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/061C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؝",
+      "code": "U+061D",
+      "name": "ARABIC END OF TEXT MARK",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/061D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؞",
+      "code": "U+061E",
+      "name": "ARABIC TRIPLE DOT PUNCTUATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/061E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "؟",
+      "code": "U+061F",
+      "name": "ARABIC QUESTION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Adlm",
+        "Arab",
+        "Gara",
+        "Nkoo",
+        "Rohg",
+        "Syrc",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/061F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؠ",
+      "code": "U+0620",
+      "name": "ARABIC LETTER KASHMIRI YEH",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ء",
+      "code": "U+0621",
+      "name": "ARABIC LETTER HAMZA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "آ",
+      "code": "U+0622",
+      "name": "ARABIC LETTER ALEF WITH MADDA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "أ",
+      "code": "U+0623",
+      "name": "ARABIC LETTER ALEF WITH HAMZA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؤ",
+      "code": "U+0624",
+      "name": "ARABIC LETTER WAW WITH HAMZA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "إ",
+      "code": "U+0625",
+      "name": "ARABIC LETTER ALEF WITH HAMZA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ئ",
+      "code": "U+0626",
+      "name": "ARABIC LETTER YEH WITH HAMZA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ا",
+      "code": "U+0627",
+      "name": "ARABIC LETTER ALEF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ب",
+      "code": "U+0628",
+      "name": "ARABIC LETTER BEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ة",
+      "code": "U+0629",
+      "name": "ARABIC LETTER TEH MARBUTA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ت",
+      "code": "U+062A",
+      "name": "ARABIC LETTER TEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ث",
+      "code": "U+062B",
+      "name": "ARABIC LETTER THEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ج",
+      "code": "U+062C",
+      "name": "ARABIC LETTER JEEM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ح",
+      "code": "U+062D",
+      "name": "ARABIC LETTER HAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "خ",
+      "code": "U+062E",
+      "name": "ARABIC LETTER KHAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "د",
+      "code": "U+062F",
+      "name": "ARABIC LETTER DAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ذ",
+      "code": "U+0630",
+      "name": "ARABIC LETTER THAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ر",
+      "code": "U+0631",
+      "name": "ARABIC LETTER REH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ز",
+      "code": "U+0632",
+      "name": "ARABIC LETTER ZAIN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "س",
+      "code": "U+0633",
+      "name": "ARABIC LETTER SEEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ش",
+      "code": "U+0634",
+      "name": "ARABIC LETTER SHEEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ص",
+      "code": "U+0635",
+      "name": "ARABIC LETTER SAD",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ض",
+      "code": "U+0636",
+      "name": "ARABIC LETTER DAD",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ط",
+      "code": "U+0637",
+      "name": "ARABIC LETTER TAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ظ",
+      "code": "U+0638",
+      "name": "ARABIC LETTER ZAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ع",
+      "code": "U+0639",
+      "name": "ARABIC LETTER AIN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "غ",
+      "code": "U+063A",
+      "name": "ARABIC LETTER GHAIN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ػ",
+      "code": "U+063B",
+      "name": "ARABIC LETTER KEHEH WITH TWO DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؼ",
+      "code": "U+063C",
+      "name": "ARABIC LETTER KEHEH WITH THREE DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؽ",
+      "code": "U+063D",
+      "name": "ARABIC LETTER FARSI YEH WITH INVERTED V",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؾ",
+      "code": "U+063E",
+      "name": "ARABIC LETTER FARSI YEH WITH TWO DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ؿ",
+      "code": "U+063F",
+      "name": "ARABIC LETTER FARSI YEH WITH THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ـ",
+      "code": "U+0640",
+      "name": "ARABIC TATWEEL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Common",
+        "Adlm",
+        "Arab",
+        "Mand",
+        "Mani",
+        "Ougr",
+        "Phlp",
+        "Rohg",
+        "Sogd",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ف",
+      "code": "U+0641",
+      "name": "ARABIC LETTER FEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ق",
+      "code": "U+0642",
+      "name": "ARABIC LETTER QAF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ك",
+      "code": "U+0643",
+      "name": "ARABIC LETTER KAF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ل",
+      "code": "U+0644",
+      "name": "ARABIC LETTER LAM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "م",
+      "code": "U+0645",
+      "name": "ARABIC LETTER MEEM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ن",
+      "code": "U+0646",
+      "name": "ARABIC LETTER NOON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ه",
+      "code": "U+0647",
+      "name": "ARABIC LETTER HEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "و",
+      "code": "U+0648",
+      "name": "ARABIC LETTER WAW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ى",
+      "code": "U+0649",
+      "name": "ARABIC LETTER ALEF MAKSURA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ي",
+      "code": "U+064A",
+      "name": "ARABIC LETTER YEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ً",
+      "code": "U+064B",
+      "name": "ARABIC FATHATAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/064B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٌ",
+      "code": "U+064C",
+      "name": "ARABIC DAMMATAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/064C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٍ",
+      "code": "U+064D",
+      "name": "ARABIC KASRATAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/064D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "َ",
+      "code": "U+064E",
+      "name": "ARABIC FATHA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/064E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ُ",
+      "code": "U+064F",
+      "name": "ARABIC DAMMA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/064F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ِ",
+      "code": "U+0650",
+      "name": "ARABIC KASRA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0650.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ّ",
+      "code": "U+0651",
+      "name": "ARABIC SHADDA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0651.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ْ",
+      "code": "U+0652",
+      "name": "ARABIC SUKUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0652.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٓ",
+      "code": "U+0653",
+      "name": "ARABIC MADDAH ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0653.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٔ",
+      "code": "U+0654",
+      "name": "ARABIC HAMZA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0654.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٕ",
+      "code": "U+0655",
+      "name": "ARABIC HAMZA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0655.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٖ",
+      "code": "U+0656",
+      "name": "ARABIC SUBSCRIPT ALEF",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0656.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٗ",
+      "code": "U+0657",
+      "name": "ARABIC INVERTED DAMMA",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0657.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٘",
+      "code": "U+0658",
+      "name": "ARABIC MARK NOON GHUNNA",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0658.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٙ",
+      "code": "U+0659",
+      "name": "ARABIC ZWARAKAY",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0659.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٚ",
+      "code": "U+065A",
+      "name": "ARABIC VOWEL SIGN SMALL V ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/065A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٛ",
+      "code": "U+065B",
+      "name": "ARABIC VOWEL SIGN INVERTED SMALL V ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/065B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٜ",
+      "code": "U+065C",
+      "name": "ARABIC VOWEL SIGN DOT BELOW",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/065C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٝ",
+      "code": "U+065D",
+      "name": "ARABIC REVERSED DAMMA",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/065D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٞ",
+      "code": "U+065E",
+      "name": "ARABIC FATHA WITH TWO DOTS",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/065E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٟ",
+      "code": "U+065F",
+      "name": "ARABIC WAVY HAMZA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/065F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٠",
+      "code": "U+0660",
+      "name": "ARABIC-INDIC DIGIT ZERO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "١",
+      "code": "U+0661",
+      "name": "ARABIC-INDIC DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٢",
+      "code": "U+0662",
+      "name": "ARABIC-INDIC DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٣",
+      "code": "U+0663",
+      "name": "ARABIC-INDIC DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٤",
+      "code": "U+0664",
+      "name": "ARABIC-INDIC DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٥",
+      "code": "U+0665",
+      "name": "ARABIC-INDIC DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٦",
+      "code": "U+0666",
+      "name": "ARABIC-INDIC DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٧",
+      "code": "U+0667",
+      "name": "ARABIC-INDIC DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٨",
+      "code": "U+0668",
+      "name": "ARABIC-INDIC DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٩",
+      "code": "U+0669",
+      "name": "ARABIC-INDIC DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Thaa",
+        "Yezi"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٪",
+      "code": "U+066A",
+      "name": "ARABIC PERCENT SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/066A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٫",
+      "code": "U+066B",
+      "name": "ARABIC DECIMAL SEPARATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/066B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٬",
+      "code": "U+066C",
+      "name": "ARABIC THOUSANDS SEPARATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/066C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "٭",
+      "code": "U+066D",
+      "name": "ARABIC FIVE POINTED STAR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/066D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٮ",
+      "code": "U+066E",
+      "name": "ARABIC LETTER DOTLESS BEH",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٯ",
+      "code": "U+066F",
+      "name": "ARABIC LETTER DOTLESS QAF",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٰ",
+      "code": "U+0670",
+      "name": "ARABIC LETTER SUPERSCRIPT ALEF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Syrc"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/0670.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٱ",
+      "code": "U+0671",
+      "name": "ARABIC LETTER ALEF WASLA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٲ",
+      "code": "U+0672",
+      "name": "ARABIC LETTER ALEF WITH WAVY HAMZA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٳ",
+      "code": "U+0673",
+      "name": "ARABIC LETTER ALEF WITH WAVY HAMZA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٴ",
+      "code": "U+0674",
+      "name": "ARABIC LETTER HIGH HAMZA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٵ",
+      "code": "U+0675",
+      "name": "ARABIC LETTER HIGH HAMZA ALEF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٶ",
+      "code": "U+0676",
+      "name": "ARABIC LETTER HIGH HAMZA WAW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٷ",
+      "code": "U+0677",
+      "name": "ARABIC LETTER U WITH HAMZA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٸ",
+      "code": "U+0678",
+      "name": "ARABIC LETTER HIGH HAMZA YEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٹ",
+      "code": "U+0679",
+      "name": "ARABIC LETTER TTEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٺ",
+      "code": "U+067A",
+      "name": "ARABIC LETTER TTEHEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٻ",
+      "code": "U+067B",
+      "name": "ARABIC LETTER BEEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ټ",
+      "code": "U+067C",
+      "name": "ARABIC LETTER TEH WITH RING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٽ",
+      "code": "U+067D",
+      "name": "ARABIC LETTER TEH WITH THREE DOTS ABOVE DOWNWARDS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "پ",
+      "code": "U+067E",
+      "name": "ARABIC LETTER PEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ٿ",
+      "code": "U+067F",
+      "name": "ARABIC LETTER TEHEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڀ",
+      "code": "U+0680",
+      "name": "ARABIC LETTER BEHEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ځ",
+      "code": "U+0681",
+      "name": "ARABIC LETTER HAH WITH HAMZA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڂ",
+      "code": "U+0682",
+      "name": "ARABIC LETTER HAH WITH TWO DOTS VERTICAL ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڃ",
+      "code": "U+0683",
+      "name": "ARABIC LETTER NYEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڄ",
+      "code": "U+0684",
+      "name": "ARABIC LETTER DYEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "څ",
+      "code": "U+0685",
+      "name": "ARABIC LETTER HAH WITH THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "چ",
+      "code": "U+0686",
+      "name": "ARABIC LETTER TCHEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڇ",
+      "code": "U+0687",
+      "name": "ARABIC LETTER TCHEHEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڈ",
+      "code": "U+0688",
+      "name": "ARABIC LETTER DDAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ډ",
+      "code": "U+0689",
+      "name": "ARABIC LETTER DAL WITH RING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڊ",
+      "code": "U+068A",
+      "name": "ARABIC LETTER DAL WITH DOT BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڋ",
+      "code": "U+068B",
+      "name": "ARABIC LETTER DAL WITH DOT BELOW AND SMALL TAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڌ",
+      "code": "U+068C",
+      "name": "ARABIC LETTER DAHAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڍ",
+      "code": "U+068D",
+      "name": "ARABIC LETTER DDAHAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڎ",
+      "code": "U+068E",
+      "name": "ARABIC LETTER DUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڏ",
+      "code": "U+068F",
+      "name": "ARABIC LETTER DAL WITH THREE DOTS ABOVE DOWNWARDS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڐ",
+      "code": "U+0690",
+      "name": "ARABIC LETTER DAL WITH FOUR DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڑ",
+      "code": "U+0691",
+      "name": "ARABIC LETTER RREH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڒ",
+      "code": "U+0692",
+      "name": "ARABIC LETTER REH WITH SMALL V",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ړ",
+      "code": "U+0693",
+      "name": "ARABIC LETTER REH WITH RING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڔ",
+      "code": "U+0694",
+      "name": "ARABIC LETTER REH WITH DOT BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڕ",
+      "code": "U+0695",
+      "name": "ARABIC LETTER REH WITH SMALL V BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ږ",
+      "code": "U+0696",
+      "name": "ARABIC LETTER REH WITH DOT BELOW AND DOT ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڗ",
+      "code": "U+0697",
+      "name": "ARABIC LETTER REH WITH TWO DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ژ",
+      "code": "U+0698",
+      "name": "ARABIC LETTER JEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڙ",
+      "code": "U+0699",
+      "name": "ARABIC LETTER REH WITH FOUR DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ښ",
+      "code": "U+069A",
+      "name": "ARABIC LETTER SEEN WITH DOT BELOW AND DOT ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڛ",
+      "code": "U+069B",
+      "name": "ARABIC LETTER SEEN WITH THREE DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڜ",
+      "code": "U+069C",
+      "name": "ARABIC LETTER SEEN WITH THREE DOTS BELOW AND THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڝ",
+      "code": "U+069D",
+      "name": "ARABIC LETTER SAD WITH TWO DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڞ",
+      "code": "U+069E",
+      "name": "ARABIC LETTER SAD WITH THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڟ",
+      "code": "U+069F",
+      "name": "ARABIC LETTER TAH WITH THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڠ",
+      "code": "U+06A0",
+      "name": "ARABIC LETTER AIN WITH THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڡ",
+      "code": "U+06A1",
+      "name": "ARABIC LETTER DOTLESS FEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڢ",
+      "code": "U+06A2",
+      "name": "ARABIC LETTER FEH WITH DOT MOVED BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڣ",
+      "code": "U+06A3",
+      "name": "ARABIC LETTER FEH WITH DOT BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڤ",
+      "code": "U+06A4",
+      "name": "ARABIC LETTER VEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڥ",
+      "code": "U+06A5",
+      "name": "ARABIC LETTER FEH WITH THREE DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڦ",
+      "code": "U+06A6",
+      "name": "ARABIC LETTER PEHEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڧ",
+      "code": "U+06A7",
+      "name": "ARABIC LETTER QAF WITH DOT ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڨ",
+      "code": "U+06A8",
+      "name": "ARABIC LETTER QAF WITH THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ک",
+      "code": "U+06A9",
+      "name": "ARABIC LETTER KEHEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڪ",
+      "code": "U+06AA",
+      "name": "ARABIC LETTER SWASH KAF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ګ",
+      "code": "U+06AB",
+      "name": "ARABIC LETTER KAF WITH RING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڬ",
+      "code": "U+06AC",
+      "name": "ARABIC LETTER KAF WITH DOT ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڭ",
+      "code": "U+06AD",
+      "name": "ARABIC LETTER NG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڮ",
+      "code": "U+06AE",
+      "name": "ARABIC LETTER KAF WITH THREE DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "گ",
+      "code": "U+06AF",
+      "name": "ARABIC LETTER GAF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڰ",
+      "code": "U+06B0",
+      "name": "ARABIC LETTER GAF WITH RING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڱ",
+      "code": "U+06B1",
+      "name": "ARABIC LETTER NGOEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڲ",
+      "code": "U+06B2",
+      "name": "ARABIC LETTER GAF WITH TWO DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڳ",
+      "code": "U+06B3",
+      "name": "ARABIC LETTER GUEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڴ",
+      "code": "U+06B4",
+      "name": "ARABIC LETTER GAF WITH THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڵ",
+      "code": "U+06B5",
+      "name": "ARABIC LETTER LAM WITH SMALL V",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڶ",
+      "code": "U+06B6",
+      "name": "ARABIC LETTER LAM WITH DOT ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڷ",
+      "code": "U+06B7",
+      "name": "ARABIC LETTER LAM WITH THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڸ",
+      "code": "U+06B8",
+      "name": "ARABIC LETTER LAM WITH THREE DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڹ",
+      "code": "U+06B9",
+      "name": "ARABIC LETTER NOON WITH DOT BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ں",
+      "code": "U+06BA",
+      "name": "ARABIC LETTER NOON GHUNNA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڻ",
+      "code": "U+06BB",
+      "name": "ARABIC LETTER RNOON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڼ",
+      "code": "U+06BC",
+      "name": "ARABIC LETTER NOON WITH RING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڽ",
+      "code": "U+06BD",
+      "name": "ARABIC LETTER NOON WITH THREE DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ھ",
+      "code": "U+06BE",
+      "name": "ARABIC LETTER HEH DOACHASHMEE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ڿ",
+      "code": "U+06BF",
+      "name": "ARABIC LETTER TCHEH WITH DOT ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۀ",
+      "code": "U+06C0",
+      "name": "ARABIC LETTER HEH WITH YEH ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ہ",
+      "code": "U+06C1",
+      "name": "ARABIC LETTER HEH GOAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۂ",
+      "code": "U+06C2",
+      "name": "ARABIC LETTER HEH GOAL WITH HAMZA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۃ",
+      "code": "U+06C3",
+      "name": "ARABIC LETTER TEH MARBUTA GOAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۄ",
+      "code": "U+06C4",
+      "name": "ARABIC LETTER WAW WITH RING",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۅ",
+      "code": "U+06C5",
+      "name": "ARABIC LETTER KIRGHIZ OE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۆ",
+      "code": "U+06C6",
+      "name": "ARABIC LETTER OE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۇ",
+      "code": "U+06C7",
+      "name": "ARABIC LETTER U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۈ",
+      "code": "U+06C8",
+      "name": "ARABIC LETTER YU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۉ",
+      "code": "U+06C9",
+      "name": "ARABIC LETTER KIRGHIZ YU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۊ",
+      "code": "U+06CA",
+      "name": "ARABIC LETTER WAW WITH TWO DOTS ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۋ",
+      "code": "U+06CB",
+      "name": "ARABIC LETTER VE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ی",
+      "code": "U+06CC",
+      "name": "ARABIC LETTER FARSI YEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۍ",
+      "code": "U+06CD",
+      "name": "ARABIC LETTER YEH WITH TAIL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ێ",
+      "code": "U+06CE",
+      "name": "ARABIC LETTER YEH WITH SMALL V",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۏ",
+      "code": "U+06CF",
+      "name": "ARABIC LETTER WAW WITH DOT ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ې",
+      "code": "U+06D0",
+      "name": "ARABIC LETTER E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۑ",
+      "code": "U+06D1",
+      "name": "ARABIC LETTER YEH WITH THREE DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ے",
+      "code": "U+06D2",
+      "name": "ARABIC LETTER YEH BARREE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۓ",
+      "code": "U+06D3",
+      "name": "ARABIC LETTER YEH BARREE WITH HAMZA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۔",
+      "code": "U+06D4",
+      "name": "ARABIC FULL STOP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Arabic",
+        "Arab",
+        "Rohg"
+      ],
+      "block": "Arabic",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/06D4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ە",
+      "code": "U+06D5",
+      "name": "ARABIC LETTER AE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۖ",
+      "code": "U+06D6",
+      "name": "ARABIC SMALL HIGH LIGATURE SAD WITH LAM WITH ALEF MAKSURA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06D6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۗ",
+      "code": "U+06D7",
+      "name": "ARABIC SMALL HIGH LIGATURE QAF WITH LAM WITH ALEF MAKSURA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06D7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۘ",
+      "code": "U+06D8",
+      "name": "ARABIC SMALL HIGH MEEM INITIAL FORM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06D8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۙ",
+      "code": "U+06D9",
+      "name": "ARABIC SMALL HIGH LAM ALEF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06D9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۚ",
+      "code": "U+06DA",
+      "name": "ARABIC SMALL HIGH JEEM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06DA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۛ",
+      "code": "U+06DB",
+      "name": "ARABIC SMALL HIGH THREE DOTS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06DB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۜ",
+      "code": "U+06DC",
+      "name": "ARABIC SMALL HIGH SEEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06DC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۝",
+      "code": "U+06DD",
+      "name": "ARABIC END OF AYAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Arabic",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/06DD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۞",
+      "code": "U+06DE",
+      "name": "ARABIC START OF RUB EL HIZB",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other symbol.",
+      "image": "images/symbols/06DE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۟",
+      "code": "U+06DF",
+      "name": "ARABIC SMALL HIGH ROUNDED ZERO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06DF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۠",
+      "code": "U+06E0",
+      "name": "ARABIC SMALL HIGH UPRIGHT RECTANGULAR ZERO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06E0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۡ",
+      "code": "U+06E1",
+      "name": "ARABIC SMALL HIGH DOTLESS HEAD OF KHAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06E1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۢ",
+      "code": "U+06E2",
+      "name": "ARABIC SMALL HIGH MEEM ISOLATED FORM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06E2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۣ",
+      "code": "U+06E3",
+      "name": "ARABIC SMALL LOW SEEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06E3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۤ",
+      "code": "U+06E4",
+      "name": "ARABIC SMALL HIGH MADDA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06E4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۥ",
+      "code": "U+06E5",
+      "name": "ARABIC SMALL WAW",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۦ",
+      "code": "U+06E6",
+      "name": "ARABIC SMALL YEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lm",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۧ",
+      "code": "U+06E7",
+      "name": "ARABIC SMALL HIGH YEH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06E7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۨ",
+      "code": "U+06E8",
+      "name": "ARABIC SMALL HIGH NOON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06E8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۩",
+      "code": "U+06E9",
+      "name": "ARABIC PLACE OF SAJDAH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other symbol.",
+      "image": "images/symbols/06E9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۪",
+      "code": "U+06EA",
+      "name": "ARABIC EMPTY CENTRE LOW STOP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06EA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۫",
+      "code": "U+06EB",
+      "name": "ARABIC EMPTY CENTRE HIGH STOP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06EB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۬",
+      "code": "U+06EC",
+      "name": "ARABIC ROUNDED HIGH STOP WITH FILLED CENTRE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06EC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۭ",
+      "code": "U+06ED",
+      "name": "ARABIC SMALL LOW MEEM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/06ED.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۮ",
+      "code": "U+06EE",
+      "name": "ARABIC LETTER DAL WITH INVERTED V",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۯ",
+      "code": "U+06EF",
+      "name": "ARABIC LETTER REH WITH INVERTED V",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۰",
+      "code": "U+06F0",
+      "name": "EXTENDED ARABIC-INDIC DIGIT ZERO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۱",
+      "code": "U+06F1",
+      "name": "EXTENDED ARABIC-INDIC DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۲",
+      "code": "U+06F2",
+      "name": "EXTENDED ARABIC-INDIC DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۳",
+      "code": "U+06F3",
+      "name": "EXTENDED ARABIC-INDIC DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۴",
+      "code": "U+06F4",
+      "name": "EXTENDED ARABIC-INDIC DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۵",
+      "code": "U+06F5",
+      "name": "EXTENDED ARABIC-INDIC DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۶",
+      "code": "U+06F6",
+      "name": "EXTENDED ARABIC-INDIC DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۷",
+      "code": "U+06F7",
+      "name": "EXTENDED ARABIC-INDIC DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۸",
+      "code": "U+06F8",
+      "name": "EXTENDED ARABIC-INDIC DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۹",
+      "code": "U+06F9",
+      "name": "EXTENDED ARABIC-INDIC DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۺ",
+      "code": "U+06FA",
+      "name": "ARABIC LETTER SHEEN WITH DOT BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۻ",
+      "code": "U+06FB",
+      "name": "ARABIC LETTER DAD WITH DOT BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۼ",
+      "code": "U+06FC",
+      "name": "ARABIC LETTER GHAIN WITH DOT BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۽",
+      "code": "U+06FD",
+      "name": "ARABIC SIGN SINDHI AMPERSAND",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other symbol.",
+      "image": "images/symbols/06FD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "۾",
+      "code": "U+06FE",
+      "name": "ARABIC SIGN SINDHI POSTPOSITION MEN",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other symbol.",
+      "image": "images/symbols/06FE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ۿ",
+      "code": "U+06FF",
+      "name": "ARABIC LETTER HEH WITH INVERTED V",
+      "aliases": [],
+      "added_on": "Unicode 4.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

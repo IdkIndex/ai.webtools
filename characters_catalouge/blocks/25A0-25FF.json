@@ -1,0 +1,2511 @@
+{
+  "block": "Geometric Shapes",
+  "start": "U+25A0",
+  "end": "U+25FF",
+  "version": "18.0.0",
+  "record_count": 96,
+  "assigned_count": 96,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "■",
+      "code": "U+25A0",
+      "name": "BLACK SQUARE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "□",
+      "code": "U+25A1",
+      "name": "WHITE SQUARE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▢",
+      "code": "U+25A2",
+      "name": "WHITE SQUARE WITH ROUNDED CORNERS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▣",
+      "code": "U+25A3",
+      "name": "WHITE SQUARE CONTAINING BLACK SMALL SQUARE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▤",
+      "code": "U+25A4",
+      "name": "SQUARE WITH HORIZONTAL FILL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▥",
+      "code": "U+25A5",
+      "name": "SQUARE WITH VERTICAL FILL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▦",
+      "code": "U+25A6",
+      "name": "SQUARE WITH ORTHOGONAL CROSSHATCH FILL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▧",
+      "code": "U+25A7",
+      "name": "SQUARE WITH UPPER LEFT TO LOWER RIGHT FILL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▨",
+      "code": "U+25A8",
+      "name": "SQUARE WITH UPPER RIGHT TO LOWER LEFT FILL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▩",
+      "code": "U+25A9",
+      "name": "SQUARE WITH DIAGONAL CROSSHATCH FILL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25A9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▪",
+      "code": "U+25AA",
+      "name": "BLACK SMALL SQUARE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25AA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▫",
+      "code": "U+25AB",
+      "name": "WHITE SMALL SQUARE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25AB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▬",
+      "code": "U+25AC",
+      "name": "BLACK RECTANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25AC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▭",
+      "code": "U+25AD",
+      "name": "WHITE RECTANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25AD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▮",
+      "code": "U+25AE",
+      "name": "BLACK VERTICAL RECTANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25AE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▯",
+      "code": "U+25AF",
+      "name": "WHITE VERTICAL RECTANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25AF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▰",
+      "code": "U+25B0",
+      "name": "BLACK PARALLELOGRAM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25B0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▱",
+      "code": "U+25B1",
+      "name": "WHITE PARALLELOGRAM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25B1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▲",
+      "code": "U+25B2",
+      "name": "BLACK UP-POINTING TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25B2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "△",
+      "code": "U+25B3",
+      "name": "WHITE UP-POINTING TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25B3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▴",
+      "code": "U+25B4",
+      "name": "BLACK UP-POINTING SMALL TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25B4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▵",
+      "code": "U+25B5",
+      "name": "WHITE UP-POINTING SMALL TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25B5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▶",
+      "code": "U+25B6",
+      "name": "BLACK RIGHT-POINTING TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25B6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▷",
+      "code": "U+25B7",
+      "name": "WHITE RIGHT-POINTING TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25B7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▸",
+      "code": "U+25B8",
+      "name": "BLACK RIGHT-POINTING SMALL TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25B8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▹",
+      "code": "U+25B9",
+      "name": "WHITE RIGHT-POINTING SMALL TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25B9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "►",
+      "code": "U+25BA",
+      "name": "BLACK RIGHT-POINTING POINTER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25BA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▻",
+      "code": "U+25BB",
+      "name": "WHITE RIGHT-POINTING POINTER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25BB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▼",
+      "code": "U+25BC",
+      "name": "BLACK DOWN-POINTING TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25BC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▽",
+      "code": "U+25BD",
+      "name": "WHITE DOWN-POINTING TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25BD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▾",
+      "code": "U+25BE",
+      "name": "BLACK DOWN-POINTING SMALL TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25BE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "▿",
+      "code": "U+25BF",
+      "name": "WHITE DOWN-POINTING SMALL TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25BF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◀",
+      "code": "U+25C0",
+      "name": "BLACK LEFT-POINTING TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25C0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◁",
+      "code": "U+25C1",
+      "name": "WHITE LEFT-POINTING TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25C1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◂",
+      "code": "U+25C2",
+      "name": "BLACK LEFT-POINTING SMALL TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25C2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◃",
+      "code": "U+25C3",
+      "name": "WHITE LEFT-POINTING SMALL TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25C3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◄",
+      "code": "U+25C4",
+      "name": "BLACK LEFT-POINTING POINTER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25C4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◅",
+      "code": "U+25C5",
+      "name": "WHITE LEFT-POINTING POINTER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25C5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◆",
+      "code": "U+25C6",
+      "name": "BLACK DIAMOND",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25C6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◇",
+      "code": "U+25C7",
+      "name": "WHITE DIAMOND",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25C7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◈",
+      "code": "U+25C8",
+      "name": "WHITE DIAMOND CONTAINING BLACK SMALL DIAMOND",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25C8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◉",
+      "code": "U+25C9",
+      "name": "FISHEYE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25C9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◊",
+      "code": "U+25CA",
+      "name": "LOZENGE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25CA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "○",
+      "code": "U+25CB",
+      "name": "WHITE CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25CB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◌",
+      "code": "U+25CC",
+      "name": "DOTTED CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25CC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◍",
+      "code": "U+25CD",
+      "name": "CIRCLE WITH VERTICAL FILL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25CD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◎",
+      "code": "U+25CE",
+      "name": "BULLSEYE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25CE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "●",
+      "code": "U+25CF",
+      "name": "BLACK CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25CF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◐",
+      "code": "U+25D0",
+      "name": "CIRCLE WITH LEFT HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◑",
+      "code": "U+25D1",
+      "name": "CIRCLE WITH RIGHT HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◒",
+      "code": "U+25D2",
+      "name": "CIRCLE WITH LOWER HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◓",
+      "code": "U+25D3",
+      "name": "CIRCLE WITH UPPER HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◔",
+      "code": "U+25D4",
+      "name": "CIRCLE WITH UPPER RIGHT QUADRANT BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◕",
+      "code": "U+25D5",
+      "name": "CIRCLE WITH ALL BUT UPPER LEFT QUADRANT BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◖",
+      "code": "U+25D6",
+      "name": "LEFT HALF BLACK CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◗",
+      "code": "U+25D7",
+      "name": "RIGHT HALF BLACK CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◘",
+      "code": "U+25D8",
+      "name": "INVERSE BULLET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◙",
+      "code": "U+25D9",
+      "name": "INVERSE WHITE CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25D9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◚",
+      "code": "U+25DA",
+      "name": "UPPER HALF INVERSE WHITE CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25DA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◛",
+      "code": "U+25DB",
+      "name": "LOWER HALF INVERSE WHITE CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25DB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◜",
+      "code": "U+25DC",
+      "name": "UPPER LEFT QUADRANT CIRCULAR ARC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25DC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◝",
+      "code": "U+25DD",
+      "name": "UPPER RIGHT QUADRANT CIRCULAR ARC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25DD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◞",
+      "code": "U+25DE",
+      "name": "LOWER RIGHT QUADRANT CIRCULAR ARC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25DE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◟",
+      "code": "U+25DF",
+      "name": "LOWER LEFT QUADRANT CIRCULAR ARC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25DF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◠",
+      "code": "U+25E0",
+      "name": "UPPER HALF CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◡",
+      "code": "U+25E1",
+      "name": "LOWER HALF CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◢",
+      "code": "U+25E2",
+      "name": "BLACK LOWER RIGHT TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◣",
+      "code": "U+25E3",
+      "name": "BLACK LOWER LEFT TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◤",
+      "code": "U+25E4",
+      "name": "BLACK UPPER LEFT TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◥",
+      "code": "U+25E5",
+      "name": "BLACK UPPER RIGHT TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◦",
+      "code": "U+25E6",
+      "name": "WHITE BULLET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◧",
+      "code": "U+25E7",
+      "name": "SQUARE WITH LEFT HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◨",
+      "code": "U+25E8",
+      "name": "SQUARE WITH RIGHT HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◩",
+      "code": "U+25E9",
+      "name": "SQUARE WITH UPPER LEFT DIAGONAL HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25E9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◪",
+      "code": "U+25EA",
+      "name": "SQUARE WITH LOWER RIGHT DIAGONAL HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25EA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◫",
+      "code": "U+25EB",
+      "name": "WHITE SQUARE WITH VERTICAL BISECTING LINE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25EB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◬",
+      "code": "U+25EC",
+      "name": "WHITE UP-POINTING TRIANGLE WITH DOT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25EC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◭",
+      "code": "U+25ED",
+      "name": "UP-POINTING TRIANGLE WITH LEFT HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25ED.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◮",
+      "code": "U+25EE",
+      "name": "UP-POINTING TRIANGLE WITH RIGHT HALF BLACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25EE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◯",
+      "code": "U+25EF",
+      "name": "LARGE CIRCLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25EF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◰",
+      "code": "U+25F0",
+      "name": "WHITE SQUARE WITH UPPER LEFT QUADRANT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25F0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◱",
+      "code": "U+25F1",
+      "name": "WHITE SQUARE WITH LOWER LEFT QUADRANT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25F1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◲",
+      "code": "U+25F2",
+      "name": "WHITE SQUARE WITH LOWER RIGHT QUADRANT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25F2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◳",
+      "code": "U+25F3",
+      "name": "WHITE SQUARE WITH UPPER RIGHT QUADRANT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25F3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◴",
+      "code": "U+25F4",
+      "name": "WHITE CIRCLE WITH UPPER LEFT QUADRANT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25F4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◵",
+      "code": "U+25F5",
+      "name": "WHITE CIRCLE WITH LOWER LEFT QUADRANT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25F5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◶",
+      "code": "U+25F6",
+      "name": "WHITE CIRCLE WITH LOWER RIGHT QUADRANT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25F6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◷",
+      "code": "U+25F7",
+      "name": "WHITE CIRCLE WITH UPPER RIGHT QUADRANT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Other symbol.",
+      "image": "images/symbols/25F7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◸",
+      "code": "U+25F8",
+      "name": "UPPER LEFT TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25F8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◹",
+      "code": "U+25F9",
+      "name": "UPPER RIGHT TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25F9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◺",
+      "code": "U+25FA",
+      "name": "LOWER LEFT TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25FA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◻",
+      "code": "U+25FB",
+      "name": "WHITE MEDIUM SQUARE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25FB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◼",
+      "code": "U+25FC",
+      "name": "BLACK MEDIUM SQUARE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25FC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◽",
+      "code": "U+25FD",
+      "name": "WHITE MEDIUM SMALL SQUARE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25FD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◾",
+      "code": "U+25FE",
+      "name": "BLACK MEDIUM SMALL SQUARE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25FE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "◿",
+      "code": "U+25FF",
+      "name": "LOWER RIGHT TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Geometric Shapes"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Geometric Shapes",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/25FF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

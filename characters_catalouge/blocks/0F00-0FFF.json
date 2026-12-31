@@ -1,0 +1,6583 @@
+{
+  "block": "Tibetan",
+  "start": "U+0F00",
+  "end": "U+0FFF",
+  "version": "18.0.0",
+  "record_count": 256,
+  "assigned_count": 211,
+  "private_use_count": 0,
+  "unassigned_count": 45,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "ༀ",
+      "code": "U+0F00",
+      "name": "TIBETAN SYLLABLE OM",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༁",
+      "code": "U+0F01",
+      "name": "TIBETAN MARK GTER YIG MGO TRUNCATED A",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F01.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༂",
+      "code": "U+0F02",
+      "name": "TIBETAN MARK GTER YIG MGO -UM RNAM BCAD MA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F02.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༃",
+      "code": "U+0F03",
+      "name": "TIBETAN MARK GTER YIG MGO -UM GTER TSHEG MA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F03.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༄",
+      "code": "U+0F04",
+      "name": "TIBETAN MARK INITIAL YIG MGO MDUN MA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F04.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༅",
+      "code": "U+0F05",
+      "name": "TIBETAN MARK CLOSING YIG MGO SGAB MA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F05.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༆",
+      "code": "U+0F06",
+      "name": "TIBETAN MARK CARET YIG MGO PHUR SHAD MA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F06.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༇",
+      "code": "U+0F07",
+      "name": "TIBETAN MARK YIG MGO TSHEG SHAD MA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F07.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༈",
+      "code": "U+0F08",
+      "name": "TIBETAN MARK SBRUL SHAD",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F08.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༉",
+      "code": "U+0F09",
+      "name": "TIBETAN MARK BSKUR YIG MGO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F09.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༊",
+      "code": "U+0F0A",
+      "name": "TIBETAN MARK BKA- SHOG YIG MGO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F0A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "་",
+      "code": "U+0F0B",
+      "name": "TIBETAN MARK INTERSYLLABIC TSHEG",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F0B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༌",
+      "code": "U+0F0C",
+      "name": "TIBETAN MARK DELIMITER TSHEG BSTAR",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F0C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "།",
+      "code": "U+0F0D",
+      "name": "TIBETAN MARK SHAD",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F0D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༎",
+      "code": "U+0F0E",
+      "name": "TIBETAN MARK NYIS SHAD",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F0E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༏",
+      "code": "U+0F0F",
+      "name": "TIBETAN MARK TSHEG SHAD",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F0F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༐",
+      "code": "U+0F10",
+      "name": "TIBETAN MARK NYIS TSHEG SHAD",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F10.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༑",
+      "code": "U+0F11",
+      "name": "TIBETAN MARK RIN CHEN SPUNGS SHAD",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F11.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༒",
+      "code": "U+0F12",
+      "name": "TIBETAN MARK RGYA GRAM SHAD",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F12.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༓",
+      "code": "U+0F13",
+      "name": "TIBETAN MARK CARET -DZUD RTAGS ME LONG CAN",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F13.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༔",
+      "code": "U+0F14",
+      "name": "TIBETAN MARK GTER TSHEG",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F14.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༕",
+      "code": "U+0F15",
+      "name": "TIBETAN LOGOTYPE SIGN CHAD RTAGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F15.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༖",
+      "code": "U+0F16",
+      "name": "TIBETAN LOGOTYPE SIGN LHAG RTAGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F16.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༗",
+      "code": "U+0F17",
+      "name": "TIBETAN ASTROLOGICAL SIGN SGRA GCAN -CHAR RTAGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F17.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༘",
+      "code": "U+0F18",
+      "name": "TIBETAN ASTROLOGICAL SIGN -KHYUD PA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F18.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༙",
+      "code": "U+0F19",
+      "name": "TIBETAN ASTROLOGICAL SIGN SDONG TSHUGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F19.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༚",
+      "code": "U+0F1A",
+      "name": "TIBETAN SIGN RDEL DKAR GCIG",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F1A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༛",
+      "code": "U+0F1B",
+      "name": "TIBETAN SIGN RDEL DKAR GNYIS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F1B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༜",
+      "code": "U+0F1C",
+      "name": "TIBETAN SIGN RDEL DKAR GSUM",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F1C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༝",
+      "code": "U+0F1D",
+      "name": "TIBETAN SIGN RDEL NAG GCIG",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F1D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༞",
+      "code": "U+0F1E",
+      "name": "TIBETAN SIGN RDEL NAG GNYIS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F1E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༟",
+      "code": "U+0F1F",
+      "name": "TIBETAN SIGN RDEL DKAR RDEL NAG",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F1F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༠",
+      "code": "U+0F20",
+      "name": "TIBETAN DIGIT ZERO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༡",
+      "code": "U+0F21",
+      "name": "TIBETAN DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༢",
+      "code": "U+0F22",
+      "name": "TIBETAN DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༣",
+      "code": "U+0F23",
+      "name": "TIBETAN DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༤",
+      "code": "U+0F24",
+      "name": "TIBETAN DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༥",
+      "code": "U+0F25",
+      "name": "TIBETAN DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༦",
+      "code": "U+0F26",
+      "name": "TIBETAN DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༧",
+      "code": "U+0F27",
+      "name": "TIBETAN DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༨",
+      "code": "U+0F28",
+      "name": "TIBETAN DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༩",
+      "code": "U+0F29",
+      "name": "TIBETAN DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༪",
+      "code": "U+0F2A",
+      "name": "TIBETAN DIGIT HALF ONE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༫",
+      "code": "U+0F2B",
+      "name": "TIBETAN DIGIT HALF TWO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༬",
+      "code": "U+0F2C",
+      "name": "TIBETAN DIGIT HALF THREE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༭",
+      "code": "U+0F2D",
+      "name": "TIBETAN DIGIT HALF FOUR",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༮",
+      "code": "U+0F2E",
+      "name": "TIBETAN DIGIT HALF FIVE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༯",
+      "code": "U+0F2F",
+      "name": "TIBETAN DIGIT HALF SIX",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༰",
+      "code": "U+0F30",
+      "name": "TIBETAN DIGIT HALF SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༱",
+      "code": "U+0F31",
+      "name": "TIBETAN DIGIT HALF EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༲",
+      "code": "U+0F32",
+      "name": "TIBETAN DIGIT HALF NINE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༳",
+      "code": "U+0F33",
+      "name": "TIBETAN DIGIT HALF ZERO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༴",
+      "code": "U+0F34",
+      "name": "TIBETAN MARK BSDUS RTAGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F34.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༵",
+      "code": "U+0F35",
+      "name": "TIBETAN MARK NGAS BZUNG NYI ZLA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F35.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༶",
+      "code": "U+0F36",
+      "name": "TIBETAN MARK CARET -DZUD RTAGS BZHI MIG CAN",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F36.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༷",
+      "code": "U+0F37",
+      "name": "TIBETAN MARK NGAS BZUNG SGOR RTAGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F37.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༸",
+      "code": "U+0F38",
+      "name": "TIBETAN MARK CHE MGO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0F38.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༹",
+      "code": "U+0F39",
+      "name": "TIBETAN MARK TSA -PHRU",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F39.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༺",
+      "code": "U+0F3A",
+      "name": "TIBETAN MARK GUG RTAGS GYON",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F3A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༻",
+      "code": "U+0F3B",
+      "name": "TIBETAN MARK GUG RTAGS GYAS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F3B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༼",
+      "code": "U+0F3C",
+      "name": "TIBETAN MARK ANG KHANG GYON",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Ps",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F3C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༽",
+      "code": "U+0F3D",
+      "name": "TIBETAN MARK ANG KHANG GYAS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Pe",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F3D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༾",
+      "code": "U+0F3E",
+      "name": "TIBETAN SIGN YAR TSHES",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F3E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "༿",
+      "code": "U+0F3F",
+      "name": "TIBETAN SIGN MAR TSHES",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F3F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཀ",
+      "code": "U+0F40",
+      "name": "TIBETAN LETTER KA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཁ",
+      "code": "U+0F41",
+      "name": "TIBETAN LETTER KHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ག",
+      "code": "U+0F42",
+      "name": "TIBETAN LETTER GA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "གྷ",
+      "code": "U+0F43",
+      "name": "TIBETAN LETTER GHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ང",
+      "code": "U+0F44",
+      "name": "TIBETAN LETTER NGA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཅ",
+      "code": "U+0F45",
+      "name": "TIBETAN LETTER CA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཆ",
+      "code": "U+0F46",
+      "name": "TIBETAN LETTER CHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཇ",
+      "code": "U+0F47",
+      "name": "TIBETAN LETTER JA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0F48",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཉ",
+      "code": "U+0F49",
+      "name": "TIBETAN LETTER NYA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཊ",
+      "code": "U+0F4A",
+      "name": "TIBETAN LETTER TTA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཋ",
+      "code": "U+0F4B",
+      "name": "TIBETAN LETTER TTHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཌ",
+      "code": "U+0F4C",
+      "name": "TIBETAN LETTER DDA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཌྷ",
+      "code": "U+0F4D",
+      "name": "TIBETAN LETTER DDHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཎ",
+      "code": "U+0F4E",
+      "name": "TIBETAN LETTER NNA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཏ",
+      "code": "U+0F4F",
+      "name": "TIBETAN LETTER TA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཐ",
+      "code": "U+0F50",
+      "name": "TIBETAN LETTER THA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ད",
+      "code": "U+0F51",
+      "name": "TIBETAN LETTER DA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "དྷ",
+      "code": "U+0F52",
+      "name": "TIBETAN LETTER DHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ན",
+      "code": "U+0F53",
+      "name": "TIBETAN LETTER NA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "པ",
+      "code": "U+0F54",
+      "name": "TIBETAN LETTER PA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཕ",
+      "code": "U+0F55",
+      "name": "TIBETAN LETTER PHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "བ",
+      "code": "U+0F56",
+      "name": "TIBETAN LETTER BA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "བྷ",
+      "code": "U+0F57",
+      "name": "TIBETAN LETTER BHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "མ",
+      "code": "U+0F58",
+      "name": "TIBETAN LETTER MA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཙ",
+      "code": "U+0F59",
+      "name": "TIBETAN LETTER TSA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཚ",
+      "code": "U+0F5A",
+      "name": "TIBETAN LETTER TSHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཛ",
+      "code": "U+0F5B",
+      "name": "TIBETAN LETTER DZA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཛྷ",
+      "code": "U+0F5C",
+      "name": "TIBETAN LETTER DZHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཝ",
+      "code": "U+0F5D",
+      "name": "TIBETAN LETTER WA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཞ",
+      "code": "U+0F5E",
+      "name": "TIBETAN LETTER ZHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཟ",
+      "code": "U+0F5F",
+      "name": "TIBETAN LETTER ZA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "འ",
+      "code": "U+0F60",
+      "name": "TIBETAN LETTER -A",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཡ",
+      "code": "U+0F61",
+      "name": "TIBETAN LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ར",
+      "code": "U+0F62",
+      "name": "TIBETAN LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ལ",
+      "code": "U+0F63",
+      "name": "TIBETAN LETTER LA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཤ",
+      "code": "U+0F64",
+      "name": "TIBETAN LETTER SHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཥ",
+      "code": "U+0F65",
+      "name": "TIBETAN LETTER SSA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ས",
+      "code": "U+0F66",
+      "name": "TIBETAN LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཧ",
+      "code": "U+0F67",
+      "name": "TIBETAN LETTER HA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཨ",
+      "code": "U+0F68",
+      "name": "TIBETAN LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཀྵ",
+      "code": "U+0F69",
+      "name": "TIBETAN LETTER KSSA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཪ",
+      "code": "U+0F6A",
+      "name": "TIBETAN LETTER FIXED-FORM RA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཫ",
+      "code": "U+0F6B",
+      "name": "TIBETAN LETTER KKA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཬ",
+      "code": "U+0F6C",
+      "name": "TIBETAN LETTER RRA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0F6D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0F6E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0F6F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0F70",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཱ",
+      "code": "U+0F71",
+      "name": "TIBETAN VOWEL SIGN AA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F71.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ི",
+      "code": "U+0F72",
+      "name": "TIBETAN VOWEL SIGN I",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F72.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཱི",
+      "code": "U+0F73",
+      "name": "TIBETAN VOWEL SIGN II",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F73.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ུ",
+      "code": "U+0F74",
+      "name": "TIBETAN VOWEL SIGN U",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F74.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཱུ",
+      "code": "U+0F75",
+      "name": "TIBETAN VOWEL SIGN UU",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F75.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྲྀ",
+      "code": "U+0F76",
+      "name": "TIBETAN VOWEL SIGN VOCALIC R",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F76.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཷ",
+      "code": "U+0F77",
+      "name": "TIBETAN VOWEL SIGN VOCALIC RR",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F77.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ླྀ",
+      "code": "U+0F78",
+      "name": "TIBETAN VOWEL SIGN VOCALIC L",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F78.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཹ",
+      "code": "U+0F79",
+      "name": "TIBETAN VOWEL SIGN VOCALIC LL",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F79.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ེ",
+      "code": "U+0F7A",
+      "name": "TIBETAN VOWEL SIGN E",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F7A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཻ",
+      "code": "U+0F7B",
+      "name": "TIBETAN VOWEL SIGN EE",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F7B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ོ",
+      "code": "U+0F7C",
+      "name": "TIBETAN VOWEL SIGN O",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F7C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཽ",
+      "code": "U+0F7D",
+      "name": "TIBETAN VOWEL SIGN OO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F7D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཾ",
+      "code": "U+0F7E",
+      "name": "TIBETAN SIGN RJES SU NGA RO",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F7E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཿ",
+      "code": "U+0F7F",
+      "name": "TIBETAN SIGN RNAM BCAD",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F7F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྀ",
+      "code": "U+0F80",
+      "name": "TIBETAN VOWEL SIGN REVERSED I",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F80.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ཱྀ",
+      "code": "U+0F81",
+      "name": "TIBETAN VOWEL SIGN REVERSED II",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F81.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྂ",
+      "code": "U+0F82",
+      "name": "TIBETAN SIGN NYI ZLA NAA DA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F82.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྃ",
+      "code": "U+0F83",
+      "name": "TIBETAN SIGN SNA LDAN",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F83.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "྄",
+      "code": "U+0F84",
+      "name": "TIBETAN MARK HALANTA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F84.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "྅",
+      "code": "U+0F85",
+      "name": "TIBETAN MARK PALUTA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0F85.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "྆",
+      "code": "U+0F86",
+      "name": "TIBETAN SIGN LCI RTAGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F86.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "྇",
+      "code": "U+0F87",
+      "name": "TIBETAN SIGN YANG RTAGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F87.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྈ",
+      "code": "U+0F88",
+      "name": "TIBETAN SIGN LCE TSA CAN",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྉ",
+      "code": "U+0F89",
+      "name": "TIBETAN SIGN MCHU CAN",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྊ",
+      "code": "U+0F8A",
+      "name": "TIBETAN SIGN GRU CAN RGYINGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྋ",
+      "code": "U+0F8B",
+      "name": "TIBETAN SIGN GRU MED RGYINGS",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྌ",
+      "code": "U+0F8C",
+      "name": "TIBETAN SIGN INVERTED MCHU CAN",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྍ",
+      "code": "U+0F8D",
+      "name": "TIBETAN SUBJOINED SIGN LCE TSA CAN",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F8D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྎ",
+      "code": "U+0F8E",
+      "name": "TIBETAN SUBJOINED SIGN MCHU CAN",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F8E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྏ",
+      "code": "U+0F8F",
+      "name": "TIBETAN SUBJOINED SIGN INVERTED MCHU CAN",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F8F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྐ",
+      "code": "U+0F90",
+      "name": "TIBETAN SUBJOINED LETTER KA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F90.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྑ",
+      "code": "U+0F91",
+      "name": "TIBETAN SUBJOINED LETTER KHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F91.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྒ",
+      "code": "U+0F92",
+      "name": "TIBETAN SUBJOINED LETTER GA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F92.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྒྷ",
+      "code": "U+0F93",
+      "name": "TIBETAN SUBJOINED LETTER GHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F93.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྔ",
+      "code": "U+0F94",
+      "name": "TIBETAN SUBJOINED LETTER NGA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F94.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྕ",
+      "code": "U+0F95",
+      "name": "TIBETAN SUBJOINED LETTER CA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F95.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྖ",
+      "code": "U+0F96",
+      "name": "TIBETAN SUBJOINED LETTER CHA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F96.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྗ",
+      "code": "U+0F97",
+      "name": "TIBETAN SUBJOINED LETTER JA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F97.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0F98",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྙ",
+      "code": "U+0F99",
+      "name": "TIBETAN SUBJOINED LETTER NYA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F99.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྚ",
+      "code": "U+0F9A",
+      "name": "TIBETAN SUBJOINED LETTER TTA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F9A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྛ",
+      "code": "U+0F9B",
+      "name": "TIBETAN SUBJOINED LETTER TTHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F9B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྜ",
+      "code": "U+0F9C",
+      "name": "TIBETAN SUBJOINED LETTER DDA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F9C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྜྷ",
+      "code": "U+0F9D",
+      "name": "TIBETAN SUBJOINED LETTER DDHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F9D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྞ",
+      "code": "U+0F9E",
+      "name": "TIBETAN SUBJOINED LETTER NNA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F9E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྟ",
+      "code": "U+0F9F",
+      "name": "TIBETAN SUBJOINED LETTER TA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0F9F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྠ",
+      "code": "U+0FA0",
+      "name": "TIBETAN SUBJOINED LETTER THA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྡ",
+      "code": "U+0FA1",
+      "name": "TIBETAN SUBJOINED LETTER DA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྡྷ",
+      "code": "U+0FA2",
+      "name": "TIBETAN SUBJOINED LETTER DHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྣ",
+      "code": "U+0FA3",
+      "name": "TIBETAN SUBJOINED LETTER NA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྤ",
+      "code": "U+0FA4",
+      "name": "TIBETAN SUBJOINED LETTER PA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྥ",
+      "code": "U+0FA5",
+      "name": "TIBETAN SUBJOINED LETTER PHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྦ",
+      "code": "U+0FA6",
+      "name": "TIBETAN SUBJOINED LETTER BA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྦྷ",
+      "code": "U+0FA7",
+      "name": "TIBETAN SUBJOINED LETTER BHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྨ",
+      "code": "U+0FA8",
+      "name": "TIBETAN SUBJOINED LETTER MA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྩ",
+      "code": "U+0FA9",
+      "name": "TIBETAN SUBJOINED LETTER TSA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FA9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྪ",
+      "code": "U+0FAA",
+      "name": "TIBETAN SUBJOINED LETTER TSHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FAA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྫ",
+      "code": "U+0FAB",
+      "name": "TIBETAN SUBJOINED LETTER DZA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FAB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྫྷ",
+      "code": "U+0FAC",
+      "name": "TIBETAN SUBJOINED LETTER DZHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FAC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྭ",
+      "code": "U+0FAD",
+      "name": "TIBETAN SUBJOINED LETTER WA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FAD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྮ",
+      "code": "U+0FAE",
+      "name": "TIBETAN SUBJOINED LETTER ZHA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FAE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྯ",
+      "code": "U+0FAF",
+      "name": "TIBETAN SUBJOINED LETTER ZA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FAF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྰ",
+      "code": "U+0FB0",
+      "name": "TIBETAN SUBJOINED LETTER -A",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྱ",
+      "code": "U+0FB1",
+      "name": "TIBETAN SUBJOINED LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྲ",
+      "code": "U+0FB2",
+      "name": "TIBETAN SUBJOINED LETTER RA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ླ",
+      "code": "U+0FB3",
+      "name": "TIBETAN SUBJOINED LETTER LA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྴ",
+      "code": "U+0FB4",
+      "name": "TIBETAN SUBJOINED LETTER SHA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྵ",
+      "code": "U+0FB5",
+      "name": "TIBETAN SUBJOINED LETTER SSA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྶ",
+      "code": "U+0FB6",
+      "name": "TIBETAN SUBJOINED LETTER SA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྷ",
+      "code": "U+0FB7",
+      "name": "TIBETAN SUBJOINED LETTER HA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྸ",
+      "code": "U+0FB8",
+      "name": "TIBETAN SUBJOINED LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྐྵ",
+      "code": "U+0FB9",
+      "name": "TIBETAN SUBJOINED LETTER KSSA",
+      "aliases": [],
+      "added_on": "Unicode 2.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FB9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྺ",
+      "code": "U+0FBA",
+      "name": "TIBETAN SUBJOINED LETTER FIXED-FORM WA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FBA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྻ",
+      "code": "U+0FBB",
+      "name": "TIBETAN SUBJOINED LETTER FIXED-FORM YA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FBB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ྼ",
+      "code": "U+0FBC",
+      "name": "TIBETAN SUBJOINED LETTER FIXED-FORM RA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FBC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FBD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "྾",
+      "code": "U+0FBE",
+      "name": "TIBETAN KU RU KHA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FBE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "྿",
+      "code": "U+0FBF",
+      "name": "TIBETAN KU RU KHA BZHI MIG CAN",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FBF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿀",
+      "code": "U+0FC0",
+      "name": "TIBETAN CANTILLATION SIGN HEAVY BEAT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FC0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿁",
+      "code": "U+0FC1",
+      "name": "TIBETAN CANTILLATION SIGN LIGHT BEAT",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FC1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿂",
+      "code": "U+0FC2",
+      "name": "TIBETAN CANTILLATION SIGN CANG TE-U",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FC2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿃",
+      "code": "U+0FC3",
+      "name": "TIBETAN CANTILLATION SIGN SBUB -CHAL",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FC3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿄",
+      "code": "U+0FC4",
+      "name": "TIBETAN SYMBOL DRIL BU",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FC4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿅",
+      "code": "U+0FC5",
+      "name": "TIBETAN SYMBOL RDO RJE",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FC5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿆",
+      "code": "U+0FC6",
+      "name": "TIBETAN SYMBOL PADMA GDAN",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/0FC6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿇",
+      "code": "U+0FC7",
+      "name": "TIBETAN SYMBOL RDO RJE RGYA GRAM",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FC7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿈",
+      "code": "U+0FC8",
+      "name": "TIBETAN SYMBOL PHUR PA",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FC8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿉",
+      "code": "U+0FC9",
+      "name": "TIBETAN SYMBOL NOR BU",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FC9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿊",
+      "code": "U+0FCA",
+      "name": "TIBETAN SYMBOL NOR BU NYIS -KHYIL",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FCA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿋",
+      "code": "U+0FCB",
+      "name": "TIBETAN SYMBOL NOR BU GSUM -KHYIL",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FCB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿌",
+      "code": "U+0FCC",
+      "name": "TIBETAN SYMBOL NOR BU BZHI -KHYIL",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FCC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FCD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿎",
+      "code": "U+0FCE",
+      "name": "TIBETAN SIGN RDEL NAG RDEL DKAR",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FCE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿏",
+      "code": "U+0FCF",
+      "name": "TIBETAN SIGN RDEL NAG GSUM",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FCF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿐",
+      "code": "U+0FD0",
+      "name": "TIBETAN MARK BSKA- SHOG GI MGO RGYAN",
+      "aliases": [
+        "TIBETAN MARK BKA- SHOG GI MGO RGYAN"
+      ],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0FD0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿑",
+      "code": "U+0FD1",
+      "name": "TIBETAN MARK MNYAM YIG GI MGO RGYAN",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0FD1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿒",
+      "code": "U+0FD2",
+      "name": "TIBETAN MARK NYIS TSHEG",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0FD2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿓",
+      "code": "U+0FD3",
+      "name": "TIBETAN MARK INITIAL BRDA RNYING YIG MGO MDUN MA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0FD3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿔",
+      "code": "U+0FD4",
+      "name": "TIBETAN MARK CLOSING BRDA RNYING YIG MGO SGAB MA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0FD4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿕",
+      "code": "U+0FD5",
+      "name": "RIGHT-FACING SVASTI SIGN",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FD5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿖",
+      "code": "U+0FD6",
+      "name": "LEFT-FACING SVASTI SIGN",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FD6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿗",
+      "code": "U+0FD7",
+      "name": "RIGHT-FACING SVASTI SIGN WITH DOTS",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FD7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿘",
+      "code": "U+0FD8",
+      "name": "LEFT-FACING SVASTI SIGN WITH DOTS",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Tibetan",
+      "detail": "Other symbol.",
+      "image": "images/historic/0FD8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿙",
+      "code": "U+0FD9",
+      "name": "TIBETAN MARK LEADING MCHAN RTAGS",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0FD9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "࿚",
+      "code": "U+0FDA",
+      "name": "TIBETAN MARK TRAILING MCHAN RTAGS",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Tibetan"
+      ],
+      "block": "Tibetan",
+      "detail": "Punctuation character.",
+      "image": "images/historic/0FDA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FDB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FDC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FDD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FDE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FDF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE0",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE1",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE2",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE3",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE7",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FE9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FEA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FEB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FEC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FED",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FEE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FEF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF0",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF1",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF2",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF3",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF7",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FF9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FFA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FFB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FFC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FFD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FFE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+0FFF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Tibetan",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

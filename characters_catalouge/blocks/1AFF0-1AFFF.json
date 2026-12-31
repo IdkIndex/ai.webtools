@@ -1,0 +1,425 @@
+{
+  "block": "Kana Extended-B",
+  "start": "U+1AFF0",
+  "end": "U+1AFFF",
+  "version": "18.0.0",
+  "record_count": 16,
+  "assigned_count": 13,
+  "private_use_count": 0,
+  "unassigned_count": 3,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "𚿰",
+      "code": "U+1AFF0",
+      "name": "KATAKANA LETTER MINNAN TONE-2",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿱",
+      "code": "U+1AFF1",
+      "name": "KATAKANA LETTER MINNAN TONE-3",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿲",
+      "code": "U+1AFF2",
+      "name": "KATAKANA LETTER MINNAN TONE-4",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿳",
+      "code": "U+1AFF3",
+      "name": "KATAKANA LETTER MINNAN TONE-5",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1AFF4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kana Extended-B",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿵",
+      "code": "U+1AFF5",
+      "name": "KATAKANA LETTER MINNAN TONE-7",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿶",
+      "code": "U+1AFF6",
+      "name": "KATAKANA LETTER MINNAN TONE-8",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿷",
+      "code": "U+1AFF7",
+      "name": "KATAKANA LETTER MINNAN NASALIZED TONE-1",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿸",
+      "code": "U+1AFF8",
+      "name": "KATAKANA LETTER MINNAN NASALIZED TONE-2",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿹",
+      "code": "U+1AFF9",
+      "name": "KATAKANA LETTER MINNAN NASALIZED TONE-3",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿺",
+      "code": "U+1AFFA",
+      "name": "KATAKANA LETTER MINNAN NASALIZED TONE-4",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿻",
+      "code": "U+1AFFB",
+      "name": "KATAKANA LETTER MINNAN NASALIZED TONE-5",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1AFFC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kana Extended-B",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿽",
+      "code": "U+1AFFD",
+      "name": "KATAKANA LETTER MINNAN NASALIZED TONE-7",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𚿾",
+      "code": "U+1AFFE",
+      "name": "KATAKANA LETTER MINNAN NASALIZED TONE-8",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Kana"
+      },
+      "scripts": [
+        "Katakana"
+      ],
+      "block": "Kana Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1AFFF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Kana Extended-B",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "block": "Supplemental Arrows-A",
+  "start": "U+27F0",
+  "end": "U+27FF",
+  "version": "18.0.0",
+  "record_count": 16,
+  "assigned_count": 16,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "⟰",
+      "code": "U+27F0",
+      "name": "UPWARDS QUADRUPLE ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟱",
+      "code": "U+27F1",
+      "name": "DOWNWARDS QUADRUPLE ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟲",
+      "code": "U+27F2",
+      "name": "ANTICLOCKWISE GAPPED CIRCLE ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟳",
+      "code": "U+27F3",
+      "name": "CLOCKWISE GAPPED CIRCLE ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟴",
+      "code": "U+27F4",
+      "name": "RIGHT ARROW WITH CIRCLED PLUS",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟵",
+      "code": "U+27F5",
+      "name": "LONG LEFTWARDS ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟶",
+      "code": "U+27F6",
+      "name": "LONG RIGHTWARDS ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟷",
+      "code": "U+27F7",
+      "name": "LONG LEFT RIGHT ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟸",
+      "code": "U+27F8",
+      "name": "LONG LEFTWARDS DOUBLE ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟹",
+      "code": "U+27F9",
+      "name": "LONG RIGHTWARDS DOUBLE ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27F9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟺",
+      "code": "U+27FA",
+      "name": "LONG LEFT RIGHT DOUBLE ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27FA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟻",
+      "code": "U+27FB",
+      "name": "LONG LEFTWARDS ARROW FROM BAR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27FB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟼",
+      "code": "U+27FC",
+      "name": "LONG RIGHTWARDS ARROW FROM BAR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27FC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟽",
+      "code": "U+27FD",
+      "name": "LONG LEFTWARDS DOUBLE ARROW FROM BAR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27FD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟾",
+      "code": "U+27FE",
+      "name": "LONG RIGHTWARDS DOUBLE ARROW FROM BAR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27FE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⟿",
+      "code": "U+27FF",
+      "name": "LONG RIGHTWARDS SQUIGGLE ARROW",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Arrows"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Supplemental Arrows-A",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/27FF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

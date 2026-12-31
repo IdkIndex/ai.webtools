@@ -1,0 +1,6679 @@
+{
+  "block": "Hangul Jamo",
+  "start": "U+1100",
+  "end": "U+11FF",
+  "version": "18.0.0",
+  "record_count": 256,
+  "assigned_count": 256,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "ᄀ",
+      "code": "U+1100",
+      "name": "HANGUL CHOSEONG KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1100.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄁ",
+      "code": "U+1101",
+      "name": "HANGUL CHOSEONG SSANGKIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1101.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄂ",
+      "code": "U+1102",
+      "name": "HANGUL CHOSEONG NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1102.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄃ",
+      "code": "U+1103",
+      "name": "HANGUL CHOSEONG TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1103.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄄ",
+      "code": "U+1104",
+      "name": "HANGUL CHOSEONG SSANGTIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1104.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄅ",
+      "code": "U+1105",
+      "name": "HANGUL CHOSEONG RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1105.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄆ",
+      "code": "U+1106",
+      "name": "HANGUL CHOSEONG MIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1106.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄇ",
+      "code": "U+1107",
+      "name": "HANGUL CHOSEONG PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1107.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄈ",
+      "code": "U+1108",
+      "name": "HANGUL CHOSEONG SSANGPIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1108.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄉ",
+      "code": "U+1109",
+      "name": "HANGUL CHOSEONG SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1109.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄊ",
+      "code": "U+110A",
+      "name": "HANGUL CHOSEONG SSANGSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/110A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄋ",
+      "code": "U+110B",
+      "name": "HANGUL CHOSEONG IEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/110B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄌ",
+      "code": "U+110C",
+      "name": "HANGUL CHOSEONG CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/110C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄍ",
+      "code": "U+110D",
+      "name": "HANGUL CHOSEONG SSANGCIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/110D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄎ",
+      "code": "U+110E",
+      "name": "HANGUL CHOSEONG CHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/110E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄏ",
+      "code": "U+110F",
+      "name": "HANGUL CHOSEONG KHIEUKH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/110F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄐ",
+      "code": "U+1110",
+      "name": "HANGUL CHOSEONG THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1110.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄑ",
+      "code": "U+1111",
+      "name": "HANGUL CHOSEONG PHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1111.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄒ",
+      "code": "U+1112",
+      "name": "HANGUL CHOSEONG HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1112.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄓ",
+      "code": "U+1113",
+      "name": "HANGUL CHOSEONG NIEUN-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1113.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄔ",
+      "code": "U+1114",
+      "name": "HANGUL CHOSEONG SSANGNIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1114.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄕ",
+      "code": "U+1115",
+      "name": "HANGUL CHOSEONG NIEUN-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1115.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄖ",
+      "code": "U+1116",
+      "name": "HANGUL CHOSEONG NIEUN-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1116.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄗ",
+      "code": "U+1117",
+      "name": "HANGUL CHOSEONG TIKEUT-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1117.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄘ",
+      "code": "U+1118",
+      "name": "HANGUL CHOSEONG RIEUL-NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1118.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄙ",
+      "code": "U+1119",
+      "name": "HANGUL CHOSEONG SSANGRIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1119.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄚ",
+      "code": "U+111A",
+      "name": "HANGUL CHOSEONG RIEUL-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/111A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄛ",
+      "code": "U+111B",
+      "name": "HANGUL CHOSEONG KAPYEOUNRIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/111B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄜ",
+      "code": "U+111C",
+      "name": "HANGUL CHOSEONG MIEUM-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/111C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄝ",
+      "code": "U+111D",
+      "name": "HANGUL CHOSEONG KAPYEOUNMIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/111D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄞ",
+      "code": "U+111E",
+      "name": "HANGUL CHOSEONG PIEUP-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/111E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄟ",
+      "code": "U+111F",
+      "name": "HANGUL CHOSEONG PIEUP-NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/111F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄠ",
+      "code": "U+1120",
+      "name": "HANGUL CHOSEONG PIEUP-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1120.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄡ",
+      "code": "U+1121",
+      "name": "HANGUL CHOSEONG PIEUP-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1121.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄢ",
+      "code": "U+1122",
+      "name": "HANGUL CHOSEONG PIEUP-SIOS-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1122.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄣ",
+      "code": "U+1123",
+      "name": "HANGUL CHOSEONG PIEUP-SIOS-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1123.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄤ",
+      "code": "U+1124",
+      "name": "HANGUL CHOSEONG PIEUP-SIOS-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1124.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄥ",
+      "code": "U+1125",
+      "name": "HANGUL CHOSEONG PIEUP-SSANGSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1125.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄦ",
+      "code": "U+1126",
+      "name": "HANGUL CHOSEONG PIEUP-SIOS-CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1126.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄧ",
+      "code": "U+1127",
+      "name": "HANGUL CHOSEONG PIEUP-CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1127.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄨ",
+      "code": "U+1128",
+      "name": "HANGUL CHOSEONG PIEUP-CHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1128.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄩ",
+      "code": "U+1129",
+      "name": "HANGUL CHOSEONG PIEUP-THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1129.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄪ",
+      "code": "U+112A",
+      "name": "HANGUL CHOSEONG PIEUP-PHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/112A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄫ",
+      "code": "U+112B",
+      "name": "HANGUL CHOSEONG KAPYEOUNPIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/112B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄬ",
+      "code": "U+112C",
+      "name": "HANGUL CHOSEONG KAPYEOUNSSANGPIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/112C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄭ",
+      "code": "U+112D",
+      "name": "HANGUL CHOSEONG SIOS-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/112D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄮ",
+      "code": "U+112E",
+      "name": "HANGUL CHOSEONG SIOS-NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/112E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄯ",
+      "code": "U+112F",
+      "name": "HANGUL CHOSEONG SIOS-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/112F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄰ",
+      "code": "U+1130",
+      "name": "HANGUL CHOSEONG SIOS-RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1130.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄱ",
+      "code": "U+1131",
+      "name": "HANGUL CHOSEONG SIOS-MIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1131.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄲ",
+      "code": "U+1132",
+      "name": "HANGUL CHOSEONG SIOS-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1132.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄳ",
+      "code": "U+1133",
+      "name": "HANGUL CHOSEONG SIOS-PIEUP-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1133.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄴ",
+      "code": "U+1134",
+      "name": "HANGUL CHOSEONG SIOS-SSANGSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1134.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄵ",
+      "code": "U+1135",
+      "name": "HANGUL CHOSEONG SIOS-IEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1135.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄶ",
+      "code": "U+1136",
+      "name": "HANGUL CHOSEONG SIOS-CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1136.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄷ",
+      "code": "U+1137",
+      "name": "HANGUL CHOSEONG SIOS-CHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1137.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄸ",
+      "code": "U+1138",
+      "name": "HANGUL CHOSEONG SIOS-KHIEUKH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1138.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄹ",
+      "code": "U+1139",
+      "name": "HANGUL CHOSEONG SIOS-THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1139.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄺ",
+      "code": "U+113A",
+      "name": "HANGUL CHOSEONG SIOS-PHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/113A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄻ",
+      "code": "U+113B",
+      "name": "HANGUL CHOSEONG SIOS-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/113B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄼ",
+      "code": "U+113C",
+      "name": "HANGUL CHOSEONG CHITUEUMSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/113C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄽ",
+      "code": "U+113D",
+      "name": "HANGUL CHOSEONG CHITUEUMSSANGSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/113D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄾ",
+      "code": "U+113E",
+      "name": "HANGUL CHOSEONG CEONGCHIEUMSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/113E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᄿ",
+      "code": "U+113F",
+      "name": "HANGUL CHOSEONG CEONGCHIEUMSSANGSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/113F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅀ",
+      "code": "U+1140",
+      "name": "HANGUL CHOSEONG PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1140.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅁ",
+      "code": "U+1141",
+      "name": "HANGUL CHOSEONG IEUNG-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1141.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅂ",
+      "code": "U+1142",
+      "name": "HANGUL CHOSEONG IEUNG-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1142.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅃ",
+      "code": "U+1143",
+      "name": "HANGUL CHOSEONG IEUNG-MIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1143.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅄ",
+      "code": "U+1144",
+      "name": "HANGUL CHOSEONG IEUNG-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1144.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅅ",
+      "code": "U+1145",
+      "name": "HANGUL CHOSEONG IEUNG-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1145.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅆ",
+      "code": "U+1146",
+      "name": "HANGUL CHOSEONG IEUNG-PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1146.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅇ",
+      "code": "U+1147",
+      "name": "HANGUL CHOSEONG SSANGIEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1147.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅈ",
+      "code": "U+1148",
+      "name": "HANGUL CHOSEONG IEUNG-CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1148.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅉ",
+      "code": "U+1149",
+      "name": "HANGUL CHOSEONG IEUNG-CHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1149.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅊ",
+      "code": "U+114A",
+      "name": "HANGUL CHOSEONG IEUNG-THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/114A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅋ",
+      "code": "U+114B",
+      "name": "HANGUL CHOSEONG IEUNG-PHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/114B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅌ",
+      "code": "U+114C",
+      "name": "HANGUL CHOSEONG YESIEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/114C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅍ",
+      "code": "U+114D",
+      "name": "HANGUL CHOSEONG CIEUC-IEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/114D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅎ",
+      "code": "U+114E",
+      "name": "HANGUL CHOSEONG CHITUEUMCIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/114E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅏ",
+      "code": "U+114F",
+      "name": "HANGUL CHOSEONG CHITUEUMSSANGCIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/114F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅐ",
+      "code": "U+1150",
+      "name": "HANGUL CHOSEONG CEONGCHIEUMCIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1150.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅑ",
+      "code": "U+1151",
+      "name": "HANGUL CHOSEONG CEONGCHIEUMSSANGCIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1151.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅒ",
+      "code": "U+1152",
+      "name": "HANGUL CHOSEONG CHIEUCH-KHIEUKH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1152.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅓ",
+      "code": "U+1153",
+      "name": "HANGUL CHOSEONG CHIEUCH-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1153.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅔ",
+      "code": "U+1154",
+      "name": "HANGUL CHOSEONG CHITUEUMCHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1154.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅕ",
+      "code": "U+1155",
+      "name": "HANGUL CHOSEONG CEONGCHIEUMCHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1155.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅖ",
+      "code": "U+1156",
+      "name": "HANGUL CHOSEONG PHIEUPH-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1156.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅗ",
+      "code": "U+1157",
+      "name": "HANGUL CHOSEONG KAPYEOUNPHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1157.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅘ",
+      "code": "U+1158",
+      "name": "HANGUL CHOSEONG SSANGHIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1158.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅙ",
+      "code": "U+1159",
+      "name": "HANGUL CHOSEONG YEORINHIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1159.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅚ",
+      "code": "U+115A",
+      "name": "HANGUL CHOSEONG KIYEOK-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/115A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅛ",
+      "code": "U+115B",
+      "name": "HANGUL CHOSEONG NIEUN-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/115B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅜ",
+      "code": "U+115C",
+      "name": "HANGUL CHOSEONG NIEUN-CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/115C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅝ",
+      "code": "U+115D",
+      "name": "HANGUL CHOSEONG NIEUN-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/115D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅞ",
+      "code": "U+115E",
+      "name": "HANGUL CHOSEONG TIKEUT-RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/115E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅟ",
+      "code": "U+115F",
+      "name": "HANGUL CHOSEONG FILLER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/115F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅠ",
+      "code": "U+1160",
+      "name": "HANGUL JUNGSEONG FILLER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1160.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅡ",
+      "code": "U+1161",
+      "name": "HANGUL JUNGSEONG A",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1161.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅢ",
+      "code": "U+1162",
+      "name": "HANGUL JUNGSEONG AE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1162.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅣ",
+      "code": "U+1163",
+      "name": "HANGUL JUNGSEONG YA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1163.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅤ",
+      "code": "U+1164",
+      "name": "HANGUL JUNGSEONG YAE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1164.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅥ",
+      "code": "U+1165",
+      "name": "HANGUL JUNGSEONG EO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1165.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅦ",
+      "code": "U+1166",
+      "name": "HANGUL JUNGSEONG E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1166.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅧ",
+      "code": "U+1167",
+      "name": "HANGUL JUNGSEONG YEO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1167.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅨ",
+      "code": "U+1168",
+      "name": "HANGUL JUNGSEONG YE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1168.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅩ",
+      "code": "U+1169",
+      "name": "HANGUL JUNGSEONG O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1169.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅪ",
+      "code": "U+116A",
+      "name": "HANGUL JUNGSEONG WA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/116A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅫ",
+      "code": "U+116B",
+      "name": "HANGUL JUNGSEONG WAE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/116B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅬ",
+      "code": "U+116C",
+      "name": "HANGUL JUNGSEONG OE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/116C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅭ",
+      "code": "U+116D",
+      "name": "HANGUL JUNGSEONG YO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/116D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅮ",
+      "code": "U+116E",
+      "name": "HANGUL JUNGSEONG U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/116E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅯ",
+      "code": "U+116F",
+      "name": "HANGUL JUNGSEONG WEO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/116F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅰ",
+      "code": "U+1170",
+      "name": "HANGUL JUNGSEONG WE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1170.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅱ",
+      "code": "U+1171",
+      "name": "HANGUL JUNGSEONG WI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1171.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅲ",
+      "code": "U+1172",
+      "name": "HANGUL JUNGSEONG YU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1172.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅳ",
+      "code": "U+1173",
+      "name": "HANGUL JUNGSEONG EU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1173.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅴ",
+      "code": "U+1174",
+      "name": "HANGUL JUNGSEONG YI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1174.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅵ",
+      "code": "U+1175",
+      "name": "HANGUL JUNGSEONG I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1175.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅶ",
+      "code": "U+1176",
+      "name": "HANGUL JUNGSEONG A-O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1176.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅷ",
+      "code": "U+1177",
+      "name": "HANGUL JUNGSEONG A-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1177.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅸ",
+      "code": "U+1178",
+      "name": "HANGUL JUNGSEONG YA-O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1178.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅹ",
+      "code": "U+1179",
+      "name": "HANGUL JUNGSEONG YA-YO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1179.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅺ",
+      "code": "U+117A",
+      "name": "HANGUL JUNGSEONG EO-O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/117A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅻ",
+      "code": "U+117B",
+      "name": "HANGUL JUNGSEONG EO-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/117B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅼ",
+      "code": "U+117C",
+      "name": "HANGUL JUNGSEONG EO-EU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/117C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅽ",
+      "code": "U+117D",
+      "name": "HANGUL JUNGSEONG YEO-O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/117D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅾ",
+      "code": "U+117E",
+      "name": "HANGUL JUNGSEONG YEO-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/117E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᅿ",
+      "code": "U+117F",
+      "name": "HANGUL JUNGSEONG O-EO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/117F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆀ",
+      "code": "U+1180",
+      "name": "HANGUL JUNGSEONG O-E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1180.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆁ",
+      "code": "U+1181",
+      "name": "HANGUL JUNGSEONG O-YE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1181.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆂ",
+      "code": "U+1182",
+      "name": "HANGUL JUNGSEONG O-O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1182.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆃ",
+      "code": "U+1183",
+      "name": "HANGUL JUNGSEONG O-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1183.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆄ",
+      "code": "U+1184",
+      "name": "HANGUL JUNGSEONG YO-YA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1184.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆅ",
+      "code": "U+1185",
+      "name": "HANGUL JUNGSEONG YO-YAE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1185.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆆ",
+      "code": "U+1186",
+      "name": "HANGUL JUNGSEONG YO-YEO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1186.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆇ",
+      "code": "U+1187",
+      "name": "HANGUL JUNGSEONG YO-O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1187.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆈ",
+      "code": "U+1188",
+      "name": "HANGUL JUNGSEONG YO-I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1188.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆉ",
+      "code": "U+1189",
+      "name": "HANGUL JUNGSEONG U-A",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1189.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆊ",
+      "code": "U+118A",
+      "name": "HANGUL JUNGSEONG U-AE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/118A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆋ",
+      "code": "U+118B",
+      "name": "HANGUL JUNGSEONG U-EO-EU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/118B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆌ",
+      "code": "U+118C",
+      "name": "HANGUL JUNGSEONG U-YE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/118C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆍ",
+      "code": "U+118D",
+      "name": "HANGUL JUNGSEONG U-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/118D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆎ",
+      "code": "U+118E",
+      "name": "HANGUL JUNGSEONG YU-A",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/118E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆏ",
+      "code": "U+118F",
+      "name": "HANGUL JUNGSEONG YU-EO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/118F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆐ",
+      "code": "U+1190",
+      "name": "HANGUL JUNGSEONG YU-E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1190.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆑ",
+      "code": "U+1191",
+      "name": "HANGUL JUNGSEONG YU-YEO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1191.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆒ",
+      "code": "U+1192",
+      "name": "HANGUL JUNGSEONG YU-YE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1192.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆓ",
+      "code": "U+1193",
+      "name": "HANGUL JUNGSEONG YU-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1193.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆔ",
+      "code": "U+1194",
+      "name": "HANGUL JUNGSEONG YU-I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1194.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆕ",
+      "code": "U+1195",
+      "name": "HANGUL JUNGSEONG EU-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1195.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆖ",
+      "code": "U+1196",
+      "name": "HANGUL JUNGSEONG EU-EU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1196.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆗ",
+      "code": "U+1197",
+      "name": "HANGUL JUNGSEONG YI-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1197.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆘ",
+      "code": "U+1198",
+      "name": "HANGUL JUNGSEONG I-A",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1198.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆙ",
+      "code": "U+1199",
+      "name": "HANGUL JUNGSEONG I-YA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1199.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆚ",
+      "code": "U+119A",
+      "name": "HANGUL JUNGSEONG I-O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/119A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆛ",
+      "code": "U+119B",
+      "name": "HANGUL JUNGSEONG I-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/119B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆜ",
+      "code": "U+119C",
+      "name": "HANGUL JUNGSEONG I-EU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/119C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆝ",
+      "code": "U+119D",
+      "name": "HANGUL JUNGSEONG I-ARAEA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/119D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆞ",
+      "code": "U+119E",
+      "name": "HANGUL JUNGSEONG ARAEA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/119E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆟ",
+      "code": "U+119F",
+      "name": "HANGUL JUNGSEONG ARAEA-EO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/119F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆠ",
+      "code": "U+11A0",
+      "name": "HANGUL JUNGSEONG ARAEA-U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆡ",
+      "code": "U+11A1",
+      "name": "HANGUL JUNGSEONG ARAEA-I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆢ",
+      "code": "U+11A2",
+      "name": "HANGUL JUNGSEONG SSANGARAEA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆣ",
+      "code": "U+11A3",
+      "name": "HANGUL JUNGSEONG A-EU",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆤ",
+      "code": "U+11A4",
+      "name": "HANGUL JUNGSEONG YA-U",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆥ",
+      "code": "U+11A5",
+      "name": "HANGUL JUNGSEONG YEO-YA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆦ",
+      "code": "U+11A6",
+      "name": "HANGUL JUNGSEONG O-YA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆧ",
+      "code": "U+11A7",
+      "name": "HANGUL JUNGSEONG O-YAE",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆨ",
+      "code": "U+11A8",
+      "name": "HANGUL JONGSEONG KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆩ",
+      "code": "U+11A9",
+      "name": "HANGUL JONGSEONG SSANGKIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11A9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆪ",
+      "code": "U+11AA",
+      "name": "HANGUL JONGSEONG KIYEOK-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11AA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆫ",
+      "code": "U+11AB",
+      "name": "HANGUL JONGSEONG NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11AB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆬ",
+      "code": "U+11AC",
+      "name": "HANGUL JONGSEONG NIEUN-CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11AC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆭ",
+      "code": "U+11AD",
+      "name": "HANGUL JONGSEONG NIEUN-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11AD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆮ",
+      "code": "U+11AE",
+      "name": "HANGUL JONGSEONG TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11AE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆯ",
+      "code": "U+11AF",
+      "name": "HANGUL JONGSEONG RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11AF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆰ",
+      "code": "U+11B0",
+      "name": "HANGUL JONGSEONG RIEUL-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆱ",
+      "code": "U+11B1",
+      "name": "HANGUL JONGSEONG RIEUL-MIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆲ",
+      "code": "U+11B2",
+      "name": "HANGUL JONGSEONG RIEUL-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆳ",
+      "code": "U+11B3",
+      "name": "HANGUL JONGSEONG RIEUL-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆴ",
+      "code": "U+11B4",
+      "name": "HANGUL JONGSEONG RIEUL-THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆵ",
+      "code": "U+11B5",
+      "name": "HANGUL JONGSEONG RIEUL-PHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆶ",
+      "code": "U+11B6",
+      "name": "HANGUL JONGSEONG RIEUL-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆷ",
+      "code": "U+11B7",
+      "name": "HANGUL JONGSEONG MIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆸ",
+      "code": "U+11B8",
+      "name": "HANGUL JONGSEONG PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆹ",
+      "code": "U+11B9",
+      "name": "HANGUL JONGSEONG PIEUP-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11B9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆺ",
+      "code": "U+11BA",
+      "name": "HANGUL JONGSEONG SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11BA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆻ",
+      "code": "U+11BB",
+      "name": "HANGUL JONGSEONG SSANGSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11BB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆼ",
+      "code": "U+11BC",
+      "name": "HANGUL JONGSEONG IEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11BC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆽ",
+      "code": "U+11BD",
+      "name": "HANGUL JONGSEONG CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11BD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆾ",
+      "code": "U+11BE",
+      "name": "HANGUL JONGSEONG CHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11BE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᆿ",
+      "code": "U+11BF",
+      "name": "HANGUL JONGSEONG KHIEUKH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11BF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇀ",
+      "code": "U+11C0",
+      "name": "HANGUL JONGSEONG THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇁ",
+      "code": "U+11C1",
+      "name": "HANGUL JONGSEONG PHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇂ",
+      "code": "U+11C2",
+      "name": "HANGUL JONGSEONG HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇃ",
+      "code": "U+11C3",
+      "name": "HANGUL JONGSEONG KIYEOK-RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇄ",
+      "code": "U+11C4",
+      "name": "HANGUL JONGSEONG KIYEOK-SIOS-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇅ",
+      "code": "U+11C5",
+      "name": "HANGUL JONGSEONG NIEUN-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇆ",
+      "code": "U+11C6",
+      "name": "HANGUL JONGSEONG NIEUN-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇇ",
+      "code": "U+11C7",
+      "name": "HANGUL JONGSEONG NIEUN-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇈ",
+      "code": "U+11C8",
+      "name": "HANGUL JONGSEONG NIEUN-PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇉ",
+      "code": "U+11C9",
+      "name": "HANGUL JONGSEONG NIEUN-THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11C9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇊ",
+      "code": "U+11CA",
+      "name": "HANGUL JONGSEONG TIKEUT-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11CA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇋ",
+      "code": "U+11CB",
+      "name": "HANGUL JONGSEONG TIKEUT-RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11CB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇌ",
+      "code": "U+11CC",
+      "name": "HANGUL JONGSEONG RIEUL-KIYEOK-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11CC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇍ",
+      "code": "U+11CD",
+      "name": "HANGUL JONGSEONG RIEUL-NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11CD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇎ",
+      "code": "U+11CE",
+      "name": "HANGUL JONGSEONG RIEUL-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11CE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇏ",
+      "code": "U+11CF",
+      "name": "HANGUL JONGSEONG RIEUL-TIKEUT-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11CF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇐ",
+      "code": "U+11D0",
+      "name": "HANGUL JONGSEONG SSANGRIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇑ",
+      "code": "U+11D1",
+      "name": "HANGUL JONGSEONG RIEUL-MIEUM-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇒ",
+      "code": "U+11D2",
+      "name": "HANGUL JONGSEONG RIEUL-MIEUM-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇓ",
+      "code": "U+11D3",
+      "name": "HANGUL JONGSEONG RIEUL-PIEUP-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇔ",
+      "code": "U+11D4",
+      "name": "HANGUL JONGSEONG RIEUL-PIEUP-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇕ",
+      "code": "U+11D5",
+      "name": "HANGUL JONGSEONG RIEUL-KAPYEOUNPIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇖ",
+      "code": "U+11D6",
+      "name": "HANGUL JONGSEONG RIEUL-SSANGSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇗ",
+      "code": "U+11D7",
+      "name": "HANGUL JONGSEONG RIEUL-PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇘ",
+      "code": "U+11D8",
+      "name": "HANGUL JONGSEONG RIEUL-KHIEUKH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇙ",
+      "code": "U+11D9",
+      "name": "HANGUL JONGSEONG RIEUL-YEORINHIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11D9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇚ",
+      "code": "U+11DA",
+      "name": "HANGUL JONGSEONG MIEUM-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11DA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇛ",
+      "code": "U+11DB",
+      "name": "HANGUL JONGSEONG MIEUM-RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11DB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇜ",
+      "code": "U+11DC",
+      "name": "HANGUL JONGSEONG MIEUM-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11DC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇝ",
+      "code": "U+11DD",
+      "name": "HANGUL JONGSEONG MIEUM-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11DD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇞ",
+      "code": "U+11DE",
+      "name": "HANGUL JONGSEONG MIEUM-SSANGSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11DE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇟ",
+      "code": "U+11DF",
+      "name": "HANGUL JONGSEONG MIEUM-PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11DF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇠ",
+      "code": "U+11E0",
+      "name": "HANGUL JONGSEONG MIEUM-CHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇡ",
+      "code": "U+11E1",
+      "name": "HANGUL JONGSEONG MIEUM-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇢ",
+      "code": "U+11E2",
+      "name": "HANGUL JONGSEONG KAPYEOUNMIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇣ",
+      "code": "U+11E3",
+      "name": "HANGUL JONGSEONG PIEUP-RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇤ",
+      "code": "U+11E4",
+      "name": "HANGUL JONGSEONG PIEUP-PHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇥ",
+      "code": "U+11E5",
+      "name": "HANGUL JONGSEONG PIEUP-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇦ",
+      "code": "U+11E6",
+      "name": "HANGUL JONGSEONG KAPYEOUNPIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇧ",
+      "code": "U+11E7",
+      "name": "HANGUL JONGSEONG SIOS-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇨ",
+      "code": "U+11E8",
+      "name": "HANGUL JONGSEONG SIOS-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇩ",
+      "code": "U+11E9",
+      "name": "HANGUL JONGSEONG SIOS-RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11E9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇪ",
+      "code": "U+11EA",
+      "name": "HANGUL JONGSEONG SIOS-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11EA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇫ",
+      "code": "U+11EB",
+      "name": "HANGUL JONGSEONG PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11EB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇬ",
+      "code": "U+11EC",
+      "name": "HANGUL JONGSEONG IEUNG-KIYEOK",
+      "aliases": [
+        "HANGUL JONGSEONG YESIEUNG-KIYEOK"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11EC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇭ",
+      "code": "U+11ED",
+      "name": "HANGUL JONGSEONG IEUNG-SSANGKIYEOK",
+      "aliases": [
+        "HANGUL JONGSEONG YESIEUNG-SSANGKIYEOK"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11ED.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇮ",
+      "code": "U+11EE",
+      "name": "HANGUL JONGSEONG SSANGIEUNG",
+      "aliases": [
+        "HANGUL JONGSEONG SSANGYESIEUNG"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11EE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇯ",
+      "code": "U+11EF",
+      "name": "HANGUL JONGSEONG IEUNG-KHIEUKH",
+      "aliases": [
+        "HANGUL JONGSEONG YESIEUNG-KHIEUKH"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11EF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇰ",
+      "code": "U+11F0",
+      "name": "HANGUL JONGSEONG YESIEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇱ",
+      "code": "U+11F1",
+      "name": "HANGUL JONGSEONG YESIEUNG-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇲ",
+      "code": "U+11F2",
+      "name": "HANGUL JONGSEONG YESIEUNG-PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇳ",
+      "code": "U+11F3",
+      "name": "HANGUL JONGSEONG PHIEUPH-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇴ",
+      "code": "U+11F4",
+      "name": "HANGUL JONGSEONG KAPYEOUNPHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇵ",
+      "code": "U+11F5",
+      "name": "HANGUL JONGSEONG HIEUH-NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇶ",
+      "code": "U+11F6",
+      "name": "HANGUL JONGSEONG HIEUH-RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇷ",
+      "code": "U+11F7",
+      "name": "HANGUL JONGSEONG HIEUH-MIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇸ",
+      "code": "U+11F8",
+      "name": "HANGUL JONGSEONG HIEUH-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇹ",
+      "code": "U+11F9",
+      "name": "HANGUL JONGSEONG YEORINHIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11F9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇺ",
+      "code": "U+11FA",
+      "name": "HANGUL JONGSEONG KIYEOK-NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11FA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇻ",
+      "code": "U+11FB",
+      "name": "HANGUL JONGSEONG KIYEOK-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11FB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇼ",
+      "code": "U+11FC",
+      "name": "HANGUL JONGSEONG KIYEOK-CHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11FC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇽ",
+      "code": "U+11FD",
+      "name": "HANGUL JONGSEONG KIYEOK-KHIEUKH",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11FD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇾ",
+      "code": "U+11FE",
+      "name": "HANGUL JONGSEONG KIYEOK-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11FE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᇿ",
+      "code": "U+11FF",
+      "name": "HANGUL JONGSEONG SSANGNIEUN",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/11FF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

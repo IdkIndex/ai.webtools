@@ -1,0 +1,845 @@
+{
+  "block": "Myanmar Extended-B",
+  "start": "U+A9E0",
+  "end": "U+A9FF",
+  "version": "18.0.0",
+  "record_count": 32,
+  "assigned_count": 31,
+  "private_use_count": 0,
+  "unassigned_count": 1,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "ꧠ",
+      "code": "U+A9E0",
+      "name": "MYANMAR LETTER SHAN GHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧡ",
+      "code": "U+A9E1",
+      "name": "MYANMAR LETTER SHAN CHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧢ",
+      "code": "U+A9E2",
+      "name": "MYANMAR LETTER SHAN JHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧣ",
+      "code": "U+A9E3",
+      "name": "MYANMAR LETTER SHAN NNA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧤ",
+      "code": "U+A9E4",
+      "name": "MYANMAR LETTER SHAN BHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧥ",
+      "code": "U+A9E5",
+      "name": "MYANMAR SIGN SHAN SAW",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/A9E5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧦ",
+      "code": "U+A9E6",
+      "name": "MYANMAR MODIFIER LETTER SHAN REDUPLICATION",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lm",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Modifier letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧧ",
+      "code": "U+A9E7",
+      "name": "MYANMAR LETTER TAI LAING NYA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧨ",
+      "code": "U+A9E8",
+      "name": "MYANMAR LETTER TAI LAING FA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧩ",
+      "code": "U+A9E9",
+      "name": "MYANMAR LETTER TAI LAING GA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧪ",
+      "code": "U+A9EA",
+      "name": "MYANMAR LETTER TAI LAING GHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧫ",
+      "code": "U+A9EB",
+      "name": "MYANMAR LETTER TAI LAING JA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧬ",
+      "code": "U+A9EC",
+      "name": "MYANMAR LETTER TAI LAING JHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧭ",
+      "code": "U+A9ED",
+      "name": "MYANMAR LETTER TAI LAING DDA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧮ",
+      "code": "U+A9EE",
+      "name": "MYANMAR LETTER TAI LAING DDHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧯ",
+      "code": "U+A9EF",
+      "name": "MYANMAR LETTER TAI LAING NNA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧰",
+      "code": "U+A9F0",
+      "name": "MYANMAR TAI LAING DIGIT ZERO",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧱",
+      "code": "U+A9F1",
+      "name": "MYANMAR TAI LAING DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧲",
+      "code": "U+A9F2",
+      "name": "MYANMAR TAI LAING DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧳",
+      "code": "U+A9F3",
+      "name": "MYANMAR TAI LAING DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧴",
+      "code": "U+A9F4",
+      "name": "MYANMAR TAI LAING DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧵",
+      "code": "U+A9F5",
+      "name": "MYANMAR TAI LAING DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧶",
+      "code": "U+A9F6",
+      "name": "MYANMAR TAI LAING DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧷",
+      "code": "U+A9F7",
+      "name": "MYANMAR TAI LAING DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧸",
+      "code": "U+A9F8",
+      "name": "MYANMAR TAI LAING DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "꧹",
+      "code": "U+A9F9",
+      "name": "MYANMAR TAI LAING DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Nd",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Decimal digit.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧺ",
+      "code": "U+A9FA",
+      "name": "MYANMAR LETTER TAI LAING LLA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧻ",
+      "code": "U+A9FB",
+      "name": "MYANMAR LETTER TAI LAING DA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧼ",
+      "code": "U+A9FC",
+      "name": "MYANMAR LETTER TAI LAING DHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧽ",
+      "code": "U+A9FD",
+      "name": "MYANMAR LETTER TAI LAING BA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ꧾ",
+      "code": "U+A9FE",
+      "name": "MYANMAR LETTER TAI LAING BHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Myanmar"
+      ],
+      "block": "Myanmar Extended-B",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+A9FF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Myanmar Extended-B",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

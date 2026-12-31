@@ -1,0 +1,1685 @@
+{
+  "block": "Combining Diacritical Marks Supplement",
+  "start": "U+1DC0",
+  "end": "U+1DFF",
+  "version": "18.0.0",
+  "record_count": 64,
+  "assigned_count": 64,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "᷀",
+      "code": "U+1DC0",
+      "name": "COMBINING DOTTED GRAVE ACCENT",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Grek"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷁",
+      "code": "U+1DC1",
+      "name": "COMBINING DOTTED ACUTE ACCENT",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Grek"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷂",
+      "code": "U+1DC2",
+      "name": "COMBINING SNAKE BELOW",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷃",
+      "code": "U+1DC3",
+      "name": "COMBINING SUSPENSION MARK",
+      "aliases": [],
+      "added_on": "Unicode 4.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷄",
+      "code": "U+1DC4",
+      "name": "COMBINING MACRON-ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷅",
+      "code": "U+1DC5",
+      "name": "COMBINING GRAVE-MACRON",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷆",
+      "code": "U+1DC6",
+      "name": "COMBINING MACRON-GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷇",
+      "code": "U+1DC7",
+      "name": "COMBINING ACUTE-MACRON",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷈",
+      "code": "U+1DC8",
+      "name": "COMBINING GRAVE-ACUTE-GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷉",
+      "code": "U+1DC9",
+      "name": "COMBINING ACUTE-GRAVE-ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DC9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷊",
+      "code": "U+1DCA",
+      "name": "COMBINING LATIN SMALL LETTER R BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DCA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷋",
+      "code": "U+1DCB",
+      "name": "COMBINING BREVE-MACRON",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DCB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷌",
+      "code": "U+1DCC",
+      "name": "COMBINING MACRON-BREVE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DCC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷍",
+      "code": "U+1DCD",
+      "name": "COMBINING DOUBLE CIRCUMFLEX ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DCD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷎",
+      "code": "U+1DCE",
+      "name": "COMBINING OGONEK ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DCE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷏",
+      "code": "U+1DCF",
+      "name": "COMBINING ZIGZAG BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DCF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷐",
+      "code": "U+1DD0",
+      "name": "COMBINING IS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷑",
+      "code": "U+1DD1",
+      "name": "COMBINING UR ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷒",
+      "code": "U+1DD2",
+      "name": "COMBINING US ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷓ",
+      "code": "U+1DD3",
+      "name": "COMBINING LATIN SMALL LETTER FLATTENED OPEN A ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷔ",
+      "code": "U+1DD4",
+      "name": "COMBINING LATIN SMALL LETTER AE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷕ",
+      "code": "U+1DD5",
+      "name": "COMBINING LATIN SMALL LETTER AO",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷖ",
+      "code": "U+1DD6",
+      "name": "COMBINING LATIN SMALL LETTER AV",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷗ",
+      "code": "U+1DD7",
+      "name": "COMBINING LATIN SMALL LETTER C CEDILLA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷘ",
+      "code": "U+1DD8",
+      "name": "COMBINING LATIN SMALL LETTER INSULAR D",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷙ",
+      "code": "U+1DD9",
+      "name": "COMBINING LATIN SMALL LETTER ETH",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DD9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷚ",
+      "code": "U+1DDA",
+      "name": "COMBINING LATIN SMALL LETTER G",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DDA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷛ",
+      "code": "U+1DDB",
+      "name": "COMBINING LATIN LETTER SMALL CAPITAL G",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DDB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷜ",
+      "code": "U+1DDC",
+      "name": "COMBINING LATIN SMALL LETTER K",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DDC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷝ",
+      "code": "U+1DDD",
+      "name": "COMBINING LATIN SMALL LETTER L",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DDD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷞ",
+      "code": "U+1DDE",
+      "name": "COMBINING LATIN LETTER SMALL CAPITAL L",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DDE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷟ",
+      "code": "U+1DDF",
+      "name": "COMBINING LATIN LETTER SMALL CAPITAL M",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DDF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷠ",
+      "code": "U+1DE0",
+      "name": "COMBINING LATIN SMALL LETTER N",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷡ",
+      "code": "U+1DE1",
+      "name": "COMBINING LATIN LETTER SMALL CAPITAL N",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷢ",
+      "code": "U+1DE2",
+      "name": "COMBINING LATIN LETTER SMALL CAPITAL R",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷣ",
+      "code": "U+1DE3",
+      "name": "COMBINING LATIN SMALL LETTER R ROTUNDA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷤ",
+      "code": "U+1DE4",
+      "name": "COMBINING LATIN SMALL LETTER S",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷥ",
+      "code": "U+1DE5",
+      "name": "COMBINING LATIN SMALL LETTER LONG S",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷦ",
+      "code": "U+1DE6",
+      "name": "COMBINING LATIN SMALL LETTER Z",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷧ",
+      "code": "U+1DE7",
+      "name": "COMBINING LATIN SMALL LETTER ALPHA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷨ",
+      "code": "U+1DE8",
+      "name": "COMBINING LATIN SMALL LETTER B",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷩ",
+      "code": "U+1DE9",
+      "name": "COMBINING LATIN SMALL LETTER BETA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DE9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷪ",
+      "code": "U+1DEA",
+      "name": "COMBINING LATIN SMALL LETTER SCHWA",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DEA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷫ",
+      "code": "U+1DEB",
+      "name": "COMBINING LATIN SMALL LETTER F",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DEB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷬ",
+      "code": "U+1DEC",
+      "name": "COMBINING LATIN SMALL LETTER L WITH DOUBLE MIDDLE TILDE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DEC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷭ",
+      "code": "U+1DED",
+      "name": "COMBINING LATIN SMALL LETTER O WITH LIGHT CENTRALIZATION STROKE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DED.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷮ",
+      "code": "U+1DEE",
+      "name": "COMBINING LATIN SMALL LETTER P",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DEE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷯ",
+      "code": "U+1DEF",
+      "name": "COMBINING LATIN SMALL LETTER ESH",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DEF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷰ",
+      "code": "U+1DF0",
+      "name": "COMBINING LATIN SMALL LETTER U WITH LIGHT CENTRALIZATION STROKE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷱ",
+      "code": "U+1DF1",
+      "name": "COMBINING LATIN SMALL LETTER W",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷲ",
+      "code": "U+1DF2",
+      "name": "COMBINING LATIN SMALL LETTER A WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷳ",
+      "code": "U+1DF3",
+      "name": "COMBINING LATIN SMALL LETTER O WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᷴ",
+      "code": "U+1DF4",
+      "name": "COMBINING LATIN SMALL LETTER U WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷵",
+      "code": "U+1DF5",
+      "name": "COMBINING UP TACK ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷶",
+      "code": "U+1DF6",
+      "name": "COMBINING KAVYKA ABOVE RIGHT",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷷",
+      "code": "U+1DF7",
+      "name": "COMBINING KAVYKA ABOVE LEFT",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷸",
+      "code": "U+1DF8",
+      "name": "COMBINING DOT ABOVE LEFT",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Cyrl",
+        "Latn",
+        "Syrc"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷹",
+      "code": "U+1DF9",
+      "name": "COMBINING WIDE INVERTED BRIDGE BELOW",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DF9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷺",
+      "code": "U+1DFA",
+      "name": "COMBINING DOT BELOW LEFT",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Syrc"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DFA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷻",
+      "code": "U+1DFB",
+      "name": "COMBINING DELETION MARK",
+      "aliases": [],
+      "added_on": "Unicode 9.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DFB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷼",
+      "code": "U+1DFC",
+      "name": "COMBINING DOUBLE INVERTED BREVE BELOW",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DFC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷽",
+      "code": "U+1DFD",
+      "name": "COMBINING ALMOST EQUAL TO BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DFD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷾",
+      "code": "U+1DFE",
+      "name": "COMBINING LEFT ARROWHEAD ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DFE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᷿",
+      "code": "U+1DFF",
+      "name": "COMBINING RIGHT ARROWHEAD AND DOWN ARROWHEAD BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Combining Diacritical Marks Supplement",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1DFF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

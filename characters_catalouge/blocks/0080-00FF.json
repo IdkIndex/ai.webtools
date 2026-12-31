@@ -1,0 +1,3430 @@
+{
+  "block": "Latin-1 Supplement",
+  "start": "U+0080",
+  "end": "U+00FF",
+  "version": "18.0.0",
+  "record_count": 128,
+  "assigned_count": 96,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 32,
+  "characters": [
+    {
+      "character": "",
+      "code": "U+0080",
+      "name": "<control>",
+      "aliases": [
+        "PADDING CHARACTER",
+        "PAD"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0080.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0081",
+      "name": "<control>",
+      "aliases": [
+        "HIGH OCTET PRESET",
+        "HOP"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0081.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0082",
+      "name": "BREAK PERMITTED HERE",
+      "aliases": [
+        "BPH"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0082.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0083",
+      "name": "NO BREAK HERE",
+      "aliases": [
+        "NBH"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0083.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0084",
+      "name": "<control>",
+      "aliases": [
+        "IND"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0084.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0085",
+      "name": "NEXT LINE (NEL)",
+      "aliases": [
+        "NEL"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0085.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0086",
+      "name": "START OF SELECTED AREA",
+      "aliases": [
+        "SSA"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0086.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0087",
+      "name": "END OF SELECTED AREA",
+      "aliases": [
+        "ESA"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0087.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0088",
+      "name": "CHARACTER TABULATION SET",
+      "aliases": [
+        "HTS"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0088.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0089",
+      "name": "CHARACTER TABULATION WITH JUSTIFICATION",
+      "aliases": [
+        "HTJ"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0089.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+008A",
+      "name": "LINE TABULATION SET",
+      "aliases": [
+        "VTS"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/008A.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+008B",
+      "name": "PARTIAL LINE FORWARD",
+      "aliases": [
+        "PLD"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/008B.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+008C",
+      "name": "PARTIAL LINE BACKWARD",
+      "aliases": [
+        "PLU"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/008C.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+008D",
+      "name": "REVERSE LINE FEED",
+      "aliases": [
+        "RI"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/008D.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+008E",
+      "name": "SINGLE SHIFT TWO",
+      "aliases": [
+        "SS2"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/008E.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+008F",
+      "name": "SINGLE SHIFT THREE",
+      "aliases": [
+        "SS3"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/008F.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0090",
+      "name": "DEVICE CONTROL STRING",
+      "aliases": [
+        "DCS"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0090.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0091",
+      "name": "PRIVATE USE ONE",
+      "aliases": [
+        "PU1"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0091.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0092",
+      "name": "PRIVATE USE TWO",
+      "aliases": [
+        "PU2"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0092.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0093",
+      "name": "SET TRANSMIT STATE",
+      "aliases": [
+        "STS"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0093.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0094",
+      "name": "CANCEL CHARACTER",
+      "aliases": [
+        "CCH"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0094.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0095",
+      "name": "MESSAGE WAITING",
+      "aliases": [
+        "MW"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0095.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0096",
+      "name": "START OF GUARDED AREA",
+      "aliases": [
+        "SPA"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0096.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0097",
+      "name": "END OF GUARDED AREA",
+      "aliases": [
+        "EPA"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0097.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0098",
+      "name": "START OF STRING",
+      "aliases": [
+        "SOS"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0098.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+0099",
+      "name": "<control>",
+      "aliases": [
+        "SINGLE GRAPHIC CHARACTER INTRODUCER",
+        "SGC"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/0099.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+009A",
+      "name": "SINGLE CHARACTER INTRODUCER",
+      "aliases": [
+        "SCI"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/009A.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+009B",
+      "name": "CONTROL SEQUENCE INTRODUCER",
+      "aliases": [
+        "CSI"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/009B.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+009C",
+      "name": "STRING TERMINATOR",
+      "aliases": [
+        "ST"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/009C.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+009D",
+      "name": "OPERATING SYSTEM COMMAND",
+      "aliases": [
+        "OSC"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/009D.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+009E",
+      "name": "PRIVACY MESSAGE",
+      "aliases": [
+        "PM"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/009E.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "",
+      "code": "U+009F",
+      "name": "APPLICATION PROGRAM COMMAND",
+      "aliases": [
+        "APC"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cc",
+        "browsing": "Control Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "C1 control character.",
+      "image": "images/symbols/009F.png",
+      "deprecated": false,
+      "type": "control",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": " ",
+      "code": "U+00A0",
+      "name": "NO-BREAK SPACE",
+      "aliases": [
+        "NBSP"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Zs",
+        "browsing": "Separators"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Space character.",
+      "image": "images/symbols/00A0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¡",
+      "code": "U+00A1",
+      "name": "INVERTED EXCLAMATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/00A1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¢",
+      "code": "U+00A2",
+      "name": "CENT SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sc",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Currency symbol.",
+      "image": "images/symbols/00A2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "£",
+      "code": "U+00A3",
+      "name": "POUND SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sc",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Currency symbol.",
+      "image": "images/symbols/00A3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¤",
+      "code": "U+00A4",
+      "name": "CURRENCY SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sc",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Currency symbol.",
+      "image": "images/symbols/00A4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¥",
+      "code": "U+00A5",
+      "name": "YEN SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sc",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Currency symbol.",
+      "image": "images/symbols/00A5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¦",
+      "code": "U+00A6",
+      "name": "BROKEN BAR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other symbol.",
+      "image": "images/symbols/00A6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "§",
+      "code": "U+00A7",
+      "name": "SECTION SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/00A7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¨",
+      "code": "U+00A8",
+      "name": "DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/00A8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "©",
+      "code": "U+00A9",
+      "name": "COPYRIGHT SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other symbol.",
+      "image": "images/symbols/00A9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ª",
+      "code": "U+00AA",
+      "name": "FEMININE ORDINAL INDICATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "«",
+      "code": "U+00AB",
+      "name": "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pi",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/00AB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¬",
+      "code": "U+00AC",
+      "name": "NOT SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/00AC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "­",
+      "code": "U+00AD",
+      "name": "SOFT HYPHEN",
+      "aliases": [
+        "SHY"
+      ],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/symbols/00AD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "®",
+      "code": "U+00AE",
+      "name": "REGISTERED SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other symbol.",
+      "image": "images/symbols/00AE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¯",
+      "code": "U+00AF",
+      "name": "MACRON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/00AF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "°",
+      "code": "U+00B0",
+      "name": "DEGREE SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other symbol.",
+      "image": "images/symbols/00B0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "±",
+      "code": "U+00B1",
+      "name": "PLUS-MINUS SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/00B1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "²",
+      "code": "U+00B2",
+      "name": "SUPERSCRIPT TWO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "³",
+      "code": "U+00B3",
+      "name": "SUPERSCRIPT THREE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "´",
+      "code": "U+00B4",
+      "name": "ACUTE ACCENT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/00B4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "µ",
+      "code": "U+00B5",
+      "name": "MICRO SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¶",
+      "code": "U+00B6",
+      "name": "PILCROW SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/00B6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "·",
+      "code": "U+00B7",
+      "name": "MIDDLE DOT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Avst",
+        "Cari",
+        "Copt",
+        "Dupl",
+        "Elba",
+        "Geor",
+        "Glag",
+        "Gong",
+        "Goth",
+        "Grek",
+        "Hani",
+        "Latn",
+        "Lydi",
+        "Mahj",
+        "Perm",
+        "Shaw"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/00B7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¸",
+      "code": "U+00B8",
+      "name": "CEDILLA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sk",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Modifier symbol.",
+      "image": "images/symbols/00B8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¹",
+      "code": "U+00B9",
+      "name": "SUPERSCRIPT ONE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "º",
+      "code": "U+00BA",
+      "name": "MASCULINE ORDINAL INDICATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "»",
+      "code": "U+00BB",
+      "name": "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Pf",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/00BB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¼",
+      "code": "U+00BC",
+      "name": "VULGAR FRACTION ONE QUARTER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "½",
+      "code": "U+00BD",
+      "name": "VULGAR FRACTION ONE HALF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¾",
+      "code": "U+00BE",
+      "name": "VULGAR FRACTION THREE QUARTERS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "¿",
+      "code": "U+00BF",
+      "name": "INVERTED QUESTION MARK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/00BF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "À",
+      "code": "U+00C0",
+      "name": "LATIN CAPITAL LETTER A WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Á",
+      "code": "U+00C1",
+      "name": "LATIN CAPITAL LETTER A WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Â",
+      "code": "U+00C2",
+      "name": "LATIN CAPITAL LETTER A WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ã",
+      "code": "U+00C3",
+      "name": "LATIN CAPITAL LETTER A WITH TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ä",
+      "code": "U+00C4",
+      "name": "LATIN CAPITAL LETTER A WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Å",
+      "code": "U+00C5",
+      "name": "LATIN CAPITAL LETTER A WITH RING ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Æ",
+      "code": "U+00C6",
+      "name": "LATIN CAPITAL LETTER AE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ç",
+      "code": "U+00C7",
+      "name": "LATIN CAPITAL LETTER C WITH CEDILLA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "È",
+      "code": "U+00C8",
+      "name": "LATIN CAPITAL LETTER E WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "É",
+      "code": "U+00C9",
+      "name": "LATIN CAPITAL LETTER E WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ê",
+      "code": "U+00CA",
+      "name": "LATIN CAPITAL LETTER E WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ë",
+      "code": "U+00CB",
+      "name": "LATIN CAPITAL LETTER E WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ì",
+      "code": "U+00CC",
+      "name": "LATIN CAPITAL LETTER I WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Í",
+      "code": "U+00CD",
+      "name": "LATIN CAPITAL LETTER I WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Î",
+      "code": "U+00CE",
+      "name": "LATIN CAPITAL LETTER I WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ï",
+      "code": "U+00CF",
+      "name": "LATIN CAPITAL LETTER I WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ð",
+      "code": "U+00D0",
+      "name": "LATIN CAPITAL LETTER ETH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ñ",
+      "code": "U+00D1",
+      "name": "LATIN CAPITAL LETTER N WITH TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ò",
+      "code": "U+00D2",
+      "name": "LATIN CAPITAL LETTER O WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ó",
+      "code": "U+00D3",
+      "name": "LATIN CAPITAL LETTER O WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ô",
+      "code": "U+00D4",
+      "name": "LATIN CAPITAL LETTER O WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Õ",
+      "code": "U+00D5",
+      "name": "LATIN CAPITAL LETTER O WITH TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ö",
+      "code": "U+00D6",
+      "name": "LATIN CAPITAL LETTER O WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "×",
+      "code": "U+00D7",
+      "name": "MULTIPLICATION SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/00D7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ø",
+      "code": "U+00D8",
+      "name": "LATIN CAPITAL LETTER O WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ù",
+      "code": "U+00D9",
+      "name": "LATIN CAPITAL LETTER U WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ú",
+      "code": "U+00DA",
+      "name": "LATIN CAPITAL LETTER U WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Û",
+      "code": "U+00DB",
+      "name": "LATIN CAPITAL LETTER U WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ü",
+      "code": "U+00DC",
+      "name": "LATIN CAPITAL LETTER U WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ý",
+      "code": "U+00DD",
+      "name": "LATIN CAPITAL LETTER Y WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Þ",
+      "code": "U+00DE",
+      "name": "LATIN CAPITAL LETTER THORN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ß",
+      "code": "U+00DF",
+      "name": "LATIN SMALL LETTER SHARP S",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "à",
+      "code": "U+00E0",
+      "name": "LATIN SMALL LETTER A WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "á",
+      "code": "U+00E1",
+      "name": "LATIN SMALL LETTER A WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "â",
+      "code": "U+00E2",
+      "name": "LATIN SMALL LETTER A WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ã",
+      "code": "U+00E3",
+      "name": "LATIN SMALL LETTER A WITH TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ä",
+      "code": "U+00E4",
+      "name": "LATIN SMALL LETTER A WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "å",
+      "code": "U+00E5",
+      "name": "LATIN SMALL LETTER A WITH RING ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "æ",
+      "code": "U+00E6",
+      "name": "LATIN SMALL LETTER AE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ç",
+      "code": "U+00E7",
+      "name": "LATIN SMALL LETTER C WITH CEDILLA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "è",
+      "code": "U+00E8",
+      "name": "LATIN SMALL LETTER E WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "é",
+      "code": "U+00E9",
+      "name": "LATIN SMALL LETTER E WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ê",
+      "code": "U+00EA",
+      "name": "LATIN SMALL LETTER E WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ë",
+      "code": "U+00EB",
+      "name": "LATIN SMALL LETTER E WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ì",
+      "code": "U+00EC",
+      "name": "LATIN SMALL LETTER I WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "í",
+      "code": "U+00ED",
+      "name": "LATIN SMALL LETTER I WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "î",
+      "code": "U+00EE",
+      "name": "LATIN SMALL LETTER I WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ï",
+      "code": "U+00EF",
+      "name": "LATIN SMALL LETTER I WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ð",
+      "code": "U+00F0",
+      "name": "LATIN SMALL LETTER ETH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ñ",
+      "code": "U+00F1",
+      "name": "LATIN SMALL LETTER N WITH TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ò",
+      "code": "U+00F2",
+      "name": "LATIN SMALL LETTER O WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ó",
+      "code": "U+00F3",
+      "name": "LATIN SMALL LETTER O WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ô",
+      "code": "U+00F4",
+      "name": "LATIN SMALL LETTER O WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "õ",
+      "code": "U+00F5",
+      "name": "LATIN SMALL LETTER O WITH TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ö",
+      "code": "U+00F6",
+      "name": "LATIN SMALL LETTER O WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "÷",
+      "code": "U+00F7",
+      "name": "DIVISION SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/00F7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ø",
+      "code": "U+00F8",
+      "name": "LATIN SMALL LETTER O WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ù",
+      "code": "U+00F9",
+      "name": "LATIN SMALL LETTER U WITH GRAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ú",
+      "code": "U+00FA",
+      "name": "LATIN SMALL LETTER U WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "û",
+      "code": "U+00FB",
+      "name": "LATIN SMALL LETTER U WITH CIRCUMFLEX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ü",
+      "code": "U+00FC",
+      "name": "LATIN SMALL LETTER U WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ý",
+      "code": "U+00FD",
+      "name": "LATIN SMALL LETTER Y WITH ACUTE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "þ",
+      "code": "U+00FE",
+      "name": "LATIN SMALL LETTER THORN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ÿ",
+      "code": "U+00FF",
+      "name": "LATIN SMALL LETTER Y WITH DIAERESIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Latin Letters"
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "block": "Latin-1 Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

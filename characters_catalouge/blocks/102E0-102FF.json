@@ -1,0 +1,895 @@
+{
+  "block": "Coptic Epact Numbers",
+  "start": "U+102E0",
+  "end": "U+102FF",
+  "version": "18.0.0",
+  "record_count": 32,
+  "assigned_count": 28,
+  "private_use_count": 0,
+  "unassigned_count": 4,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "𐋠",
+      "code": "U+102E0",
+      "name": "COPTIC EPACT THOUSANDS MARK",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/102E0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋡",
+      "code": "U+102E1",
+      "name": "COPTIC EPACT DIGIT ONE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋢",
+      "code": "U+102E2",
+      "name": "COPTIC EPACT DIGIT TWO",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋣",
+      "code": "U+102E3",
+      "name": "COPTIC EPACT DIGIT THREE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋤",
+      "code": "U+102E4",
+      "name": "COPTIC EPACT DIGIT FOUR",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋥",
+      "code": "U+102E5",
+      "name": "COPTIC EPACT DIGIT FIVE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋦",
+      "code": "U+102E6",
+      "name": "COPTIC EPACT DIGIT SIX",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋧",
+      "code": "U+102E7",
+      "name": "COPTIC EPACT DIGIT SEVEN",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋨",
+      "code": "U+102E8",
+      "name": "COPTIC EPACT DIGIT EIGHT",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋩",
+      "code": "U+102E9",
+      "name": "COPTIC EPACT DIGIT NINE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋪",
+      "code": "U+102EA",
+      "name": "COPTIC EPACT NUMBER TEN",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋫",
+      "code": "U+102EB",
+      "name": "COPTIC EPACT NUMBER TWENTY",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋬",
+      "code": "U+102EC",
+      "name": "COPTIC EPACT NUMBER THIRTY",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋭",
+      "code": "U+102ED",
+      "name": "COPTIC EPACT NUMBER FORTY",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋮",
+      "code": "U+102EE",
+      "name": "COPTIC EPACT NUMBER FIFTY",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋯",
+      "code": "U+102EF",
+      "name": "COPTIC EPACT NUMBER SIXTY",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋰",
+      "code": "U+102F0",
+      "name": "COPTIC EPACT NUMBER SEVENTY",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋱",
+      "code": "U+102F1",
+      "name": "COPTIC EPACT NUMBER EIGHTY",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋲",
+      "code": "U+102F2",
+      "name": "COPTIC EPACT NUMBER NINETY",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋳",
+      "code": "U+102F3",
+      "name": "COPTIC EPACT NUMBER ONE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋴",
+      "code": "U+102F4",
+      "name": "COPTIC EPACT NUMBER TWO HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋵",
+      "code": "U+102F5",
+      "name": "COPTIC EPACT NUMBER THREE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋶",
+      "code": "U+102F6",
+      "name": "COPTIC EPACT NUMBER FOUR HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋷",
+      "code": "U+102F7",
+      "name": "COPTIC EPACT NUMBER FIVE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋸",
+      "code": "U+102F8",
+      "name": "COPTIC EPACT NUMBER SIX HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋹",
+      "code": "U+102F9",
+      "name": "COPTIC EPACT NUMBER SEVEN HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋺",
+      "code": "U+102FA",
+      "name": "COPTIC EPACT NUMBER EIGHT HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𐋻",
+      "code": "U+102FB",
+      "name": "COPTIC EPACT NUMBER NINE HUNDRED",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "No",
+        "browsing": "Numbers"
+      },
+      "scripts": [
+        "Common",
+        "Arab",
+        "Copt"
+      ],
+      "block": "Coptic Epact Numbers",
+      "detail": "Other numeric character.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+102FC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Coptic Epact Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+102FD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Coptic Epact Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+102FE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Coptic Epact Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+102FF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Coptic Epact Numbers",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

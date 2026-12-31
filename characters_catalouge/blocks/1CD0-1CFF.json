@@ -1,0 +1,1351 @@
+{
+  "block": "Vedic Extensions",
+  "start": "U+1CD0",
+  "end": "U+1CFF",
+  "version": "18.0.0",
+  "record_count": 48,
+  "assigned_count": 43,
+  "private_use_count": 0,
+  "unassigned_count": 5,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "᳐",
+      "code": "U+1CD0",
+      "name": "VEDIC TONE KARSHANA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Beng",
+        "Deva",
+        "Gran",
+        "Knda"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CD0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳑",
+      "code": "U+1CD1",
+      "name": "VEDIC TONE SHARA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CD1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳒",
+      "code": "U+1CD2",
+      "name": "VEDIC TONE PRENKHA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Beng",
+        "Deva",
+        "Gran",
+        "Knda"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CD2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳓",
+      "code": "U+1CD3",
+      "name": "VEDIC SIGN NIHSHVASA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Po",
+        "browsing": "Punctuation"
+      },
+      "scripts": [
+        "Common",
+        "Deva",
+        "Gran",
+        "Knda"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Punctuation character.",
+      "image": "images/symbols/1CD3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳔",
+      "code": "U+1CD4",
+      "name": "VEDIC SIGN YAJURVEDIC MIDLINE SVARITA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CD4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳕",
+      "code": "U+1CD5",
+      "name": "VEDIC TONE YAJURVEDIC AGGRAVATED INDEPENDENT SVARITA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Beng",
+        "Deva",
+        "Newa",
+        "Telu",
+        "Tirh"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CD5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳖",
+      "code": "U+1CD6",
+      "name": "VEDIC TONE YAJURVEDIC INDEPENDENT SVARITA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Beng",
+        "Deva",
+        "Telu"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CD6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳗",
+      "code": "U+1CD7",
+      "name": "VEDIC TONE YAJURVEDIC KATHAKA INDEPENDENT SVARITA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Newa",
+        "Shrd"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CD7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳘",
+      "code": "U+1CD8",
+      "name": "VEDIC TONE CANDRA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Beng",
+        "Deva",
+        "Newa",
+        "Telu"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CD8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳙",
+      "code": "U+1CD9",
+      "name": "VEDIC TONE YAJURVEDIC KATHAKA INDEPENDENT SVARITA SCHROEDER",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Shrd"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CD9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳚",
+      "code": "U+1CDA",
+      "name": "VEDIC TONE DOUBLE SVARITA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Knda",
+        "Mlym",
+        "Orya",
+        "Taml",
+        "Telu"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CDA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳛",
+      "code": "U+1CDB",
+      "name": "VEDIC TONE TRIPLE SVARITA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CDB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳜",
+      "code": "U+1CDC",
+      "name": "VEDIC TONE KATHAKA ANUDATTA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Shrd"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CDC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳝",
+      "code": "U+1CDD",
+      "name": "VEDIC TONE DOT BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Shrd"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CDD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳞",
+      "code": "U+1CDE",
+      "name": "VEDIC TONE TWO DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CDE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳟",
+      "code": "U+1CDF",
+      "name": "VEDIC TONE THREE DOTS BELOW",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CDF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳠",
+      "code": "U+1CE0",
+      "name": "VEDIC TONE RIGVEDIC KASHMIRI INDEPENDENT SVARITA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Shrd"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CE0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳡",
+      "code": "U+1CE1",
+      "name": "VEDIC TONE ATHARVAVEDIC INDEPENDENT SVARITA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common",
+        "Beng",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CE1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳢",
+      "code": "U+1CE2",
+      "name": "VEDIC SIGN VISARGA SVARITA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Newa",
+        "Tirh"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CE2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳣",
+      "code": "U+1CE3",
+      "name": "VEDIC SIGN VISARGA UDATTA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CE3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳤",
+      "code": "U+1CE4",
+      "name": "VEDIC SIGN REVERSED VISARGA UDATTA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CE4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳥",
+      "code": "U+1CE5",
+      "name": "VEDIC SIGN VISARGA ANUDATTA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CE5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳦",
+      "code": "U+1CE6",
+      "name": "VEDIC SIGN REVERSED VISARGA ANUDATTA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CE6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳧",
+      "code": "U+1CE7",
+      "name": "VEDIC SIGN VISARGA UDATTA WITH TAIL",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CE7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳨",
+      "code": "U+1CE8",
+      "name": "VEDIC SIGN VISARGA ANUDATTA WITH TAIL",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CE8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳩ",
+      "code": "U+1CE9",
+      "name": "VEDIC SIGN ANUSVARA ANTARGOMUKHA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Deva",
+        "Nand",
+        "Newa"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CE9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳪ",
+      "code": "U+1CEA",
+      "name": "VEDIC SIGN ANUSVARA BAHIRGOMUKHA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Beng",
+        "Deva",
+        "Shrd"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CEA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳫ",
+      "code": "U+1CEB",
+      "name": "VEDIC SIGN ANUSVARA VAMAGOMUKHA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Deva",
+        "Newa"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CEB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳬ",
+      "code": "U+1CEC",
+      "name": "VEDIC SIGN ANUSVARA VAMAGOMUKHA WITH TAIL",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CEC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳭",
+      "code": "U+1CED",
+      "name": "VEDIC SIGN TIRYAK",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Beng",
+        "Deva",
+        "Newa",
+        "Shrd"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CED.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳮ",
+      "code": "U+1CEE",
+      "name": "VEDIC SIGN HEXIFORM LONG ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CEE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳯ",
+      "code": "U+1CEF",
+      "name": "VEDIC SIGN LONG ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CEF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳰ",
+      "code": "U+1CF0",
+      "name": "VEDIC SIGN RTHANG LONG ANUSVARA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CF0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳱ",
+      "code": "U+1CF1",
+      "name": "VEDIC SIGN ANUSVARA UBHAYATO MUKHA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Deva"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CF1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳲ",
+      "code": "U+1CF2",
+      "name": "VEDIC SIGN ARDHAVISARGA",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Beng",
+        "Deva",
+        "Gran",
+        "Knda",
+        "Mlym",
+        "Nand",
+        "Orya",
+        "Sinh",
+        "Telu",
+        "Tirh",
+        "Tutg"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CF2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳳ",
+      "code": "U+1CF3",
+      "name": "VEDIC SIGN ROTATED ARDHAVISARGA",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Deva",
+        "Gran"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CF3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳴",
+      "code": "U+1CF4",
+      "name": "VEDIC TONE CANDRA ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Gran",
+        "Knda",
+        "Tutg"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CF4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳵ",
+      "code": "U+1CF5",
+      "name": "VEDIC SIGN JIHVAMULIYA",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Beng"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CF5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳶ",
+      "code": "U+1CF6",
+      "name": "VEDIC SIGN UPADHMANIYA",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Beng"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CF6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳷",
+      "code": "U+1CF7",
+      "name": "VEDIC SIGN ATIKRAMA",
+      "aliases": [],
+      "added_on": "Unicode 10.0",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common",
+        "Beng"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CF7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳸",
+      "code": "U+1CF8",
+      "name": "VEDIC TONE RING ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Gran"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CF8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "᳹",
+      "code": "U+1CF9",
+      "name": "VEDIC TONE DOUBLE RING ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited",
+        "Deva",
+        "Gran"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/symbols/1CF9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ᳺ",
+      "code": "U+1CFA",
+      "name": "VEDIC SIGN DOUBLE ANUSVARA ANTARGOMUKHA",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "Lo",
+        "browsing": "Letters"
+      },
+      "scripts": [
+        "Common",
+        "Nand"
+      ],
+      "block": "Vedic Extensions",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/1CFA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1CFB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Vedic Extensions",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1CFC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Vedic Extensions",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1CFD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Vedic Extensions",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1CFE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Vedic Extensions",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1CFF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Vedic Extensions",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

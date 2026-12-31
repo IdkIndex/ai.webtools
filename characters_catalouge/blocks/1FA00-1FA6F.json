@@ -1,0 +1,2907 @@
+{
+  "block": "Chess Symbols",
+  "start": "U+1FA00",
+  "end": "U+1FA6F",
+  "version": "18.0.0",
+  "record_count": 112,
+  "assigned_count": 102,
+  "private_use_count": 0,
+  "unassigned_count": 10,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "🨀",
+      "code": "U+1FA00",
+      "name": "NEUTRAL CHESS KING",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA00.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨁",
+      "code": "U+1FA01",
+      "name": "NEUTRAL CHESS QUEEN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA01.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨂",
+      "code": "U+1FA02",
+      "name": "NEUTRAL CHESS ROOK",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA02.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨃",
+      "code": "U+1FA03",
+      "name": "NEUTRAL CHESS BISHOP",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA03.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨄",
+      "code": "U+1FA04",
+      "name": "NEUTRAL CHESS KNIGHT",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA04.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨅",
+      "code": "U+1FA05",
+      "name": "NEUTRAL CHESS PAWN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA05.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨆",
+      "code": "U+1FA06",
+      "name": "WHITE CHESS KNIGHT ROTATED FORTY-FIVE DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA06.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨇",
+      "code": "U+1FA07",
+      "name": "BLACK CHESS KNIGHT ROTATED FORTY-FIVE DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA07.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨈",
+      "code": "U+1FA08",
+      "name": "NEUTRAL CHESS KNIGHT ROTATED FORTY-FIVE DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA08.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨉",
+      "code": "U+1FA09",
+      "name": "WHITE CHESS KING ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA09.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨊",
+      "code": "U+1FA0A",
+      "name": "WHITE CHESS QUEEN ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA0A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨋",
+      "code": "U+1FA0B",
+      "name": "WHITE CHESS ROOK ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA0B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨌",
+      "code": "U+1FA0C",
+      "name": "WHITE CHESS BISHOP ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA0C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨍",
+      "code": "U+1FA0D",
+      "name": "WHITE CHESS KNIGHT ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA0D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨎",
+      "code": "U+1FA0E",
+      "name": "WHITE CHESS PAWN ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA0E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨏",
+      "code": "U+1FA0F",
+      "name": "BLACK CHESS KING ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA0F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨐",
+      "code": "U+1FA10",
+      "name": "BLACK CHESS QUEEN ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA10.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨑",
+      "code": "U+1FA11",
+      "name": "BLACK CHESS ROOK ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA11.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨒",
+      "code": "U+1FA12",
+      "name": "BLACK CHESS BISHOP ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA12.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨓",
+      "code": "U+1FA13",
+      "name": "BLACK CHESS KNIGHT ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA13.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨔",
+      "code": "U+1FA14",
+      "name": "BLACK CHESS PAWN ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA14.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨕",
+      "code": "U+1FA15",
+      "name": "NEUTRAL CHESS KING ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA15.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨖",
+      "code": "U+1FA16",
+      "name": "NEUTRAL CHESS QUEEN ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA16.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨗",
+      "code": "U+1FA17",
+      "name": "NEUTRAL CHESS ROOK ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA17.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨘",
+      "code": "U+1FA18",
+      "name": "NEUTRAL CHESS BISHOP ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA18.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨙",
+      "code": "U+1FA19",
+      "name": "NEUTRAL CHESS KNIGHT ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA19.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨚",
+      "code": "U+1FA1A",
+      "name": "NEUTRAL CHESS PAWN ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA1A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨛",
+      "code": "U+1FA1B",
+      "name": "WHITE CHESS KNIGHT ROTATED ONE HUNDRED THIRTY-FIVE DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA1B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨜",
+      "code": "U+1FA1C",
+      "name": "BLACK CHESS KNIGHT ROTATED ONE HUNDRED THIRTY-FIVE DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA1C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨝",
+      "code": "U+1FA1D",
+      "name": "NEUTRAL CHESS KNIGHT ROTATED ONE HUNDRED THIRTY-FIVE DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA1D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨞",
+      "code": "U+1FA1E",
+      "name": "WHITE CHESS TURNED KING",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA1E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨟",
+      "code": "U+1FA1F",
+      "name": "WHITE CHESS TURNED QUEEN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA1F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨠",
+      "code": "U+1FA20",
+      "name": "WHITE CHESS TURNED ROOK",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA20.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨡",
+      "code": "U+1FA21",
+      "name": "WHITE CHESS TURNED BISHOP",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA21.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨢",
+      "code": "U+1FA22",
+      "name": "WHITE CHESS TURNED KNIGHT",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA22.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨣",
+      "code": "U+1FA23",
+      "name": "WHITE CHESS TURNED PAWN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA23.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨤",
+      "code": "U+1FA24",
+      "name": "BLACK CHESS TURNED KING",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA24.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨥",
+      "code": "U+1FA25",
+      "name": "BLACK CHESS TURNED QUEEN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA25.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨦",
+      "code": "U+1FA26",
+      "name": "BLACK CHESS TURNED ROOK",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA26.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨧",
+      "code": "U+1FA27",
+      "name": "BLACK CHESS TURNED BISHOP",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA27.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨨",
+      "code": "U+1FA28",
+      "name": "BLACK CHESS TURNED KNIGHT",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA28.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨩",
+      "code": "U+1FA29",
+      "name": "BLACK CHESS TURNED PAWN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA29.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨪",
+      "code": "U+1FA2A",
+      "name": "NEUTRAL CHESS TURNED KING",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA2A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨫",
+      "code": "U+1FA2B",
+      "name": "NEUTRAL CHESS TURNED QUEEN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA2B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨬",
+      "code": "U+1FA2C",
+      "name": "NEUTRAL CHESS TURNED ROOK",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA2C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨭",
+      "code": "U+1FA2D",
+      "name": "NEUTRAL CHESS TURNED BISHOP",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA2D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨮",
+      "code": "U+1FA2E",
+      "name": "NEUTRAL CHESS TURNED KNIGHT",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA2E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨯",
+      "code": "U+1FA2F",
+      "name": "NEUTRAL CHESS TURNED PAWN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA2F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨰",
+      "code": "U+1FA30",
+      "name": "WHITE CHESS KNIGHT ROTATED TWO HUNDRED TWENTY-FIVE DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA30.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨱",
+      "code": "U+1FA31",
+      "name": "BLACK CHESS KNIGHT ROTATED TWO HUNDRED TWENTY-FIVE DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA31.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨲",
+      "code": "U+1FA32",
+      "name": "NEUTRAL CHESS KNIGHT ROTATED TWO HUNDRED TWENTY-FIVE DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA32.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨳",
+      "code": "U+1FA33",
+      "name": "WHITE CHESS KING ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA33.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨴",
+      "code": "U+1FA34",
+      "name": "WHITE CHESS QUEEN ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA34.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨵",
+      "code": "U+1FA35",
+      "name": "WHITE CHESS ROOK ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA35.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨶",
+      "code": "U+1FA36",
+      "name": "WHITE CHESS BISHOP ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA36.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨷",
+      "code": "U+1FA37",
+      "name": "WHITE CHESS KNIGHT ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA37.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨸",
+      "code": "U+1FA38",
+      "name": "WHITE CHESS PAWN ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA38.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨹",
+      "code": "U+1FA39",
+      "name": "BLACK CHESS KING ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA39.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨺",
+      "code": "U+1FA3A",
+      "name": "BLACK CHESS QUEEN ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA3A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨻",
+      "code": "U+1FA3B",
+      "name": "BLACK CHESS ROOK ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA3B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨼",
+      "code": "U+1FA3C",
+      "name": "BLACK CHESS BISHOP ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA3C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨽",
+      "code": "U+1FA3D",
+      "name": "BLACK CHESS KNIGHT ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA3D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨾",
+      "code": "U+1FA3E",
+      "name": "BLACK CHESS PAWN ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA3E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🨿",
+      "code": "U+1FA3F",
+      "name": "NEUTRAL CHESS KING ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA3F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩀",
+      "code": "U+1FA40",
+      "name": "NEUTRAL CHESS QUEEN ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA40.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩁",
+      "code": "U+1FA41",
+      "name": "NEUTRAL CHESS ROOK ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA41.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩂",
+      "code": "U+1FA42",
+      "name": "NEUTRAL CHESS BISHOP ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA42.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩃",
+      "code": "U+1FA43",
+      "name": "NEUTRAL CHESS KNIGHT ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA43.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩄",
+      "code": "U+1FA44",
+      "name": "NEUTRAL CHESS PAWN ROTATED TWO HUNDRED SEVENTY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA44.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩅",
+      "code": "U+1FA45",
+      "name": "WHITE CHESS KNIGHT ROTATED THREE HUNDRED FIFTEEN DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA45.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩆",
+      "code": "U+1FA46",
+      "name": "BLACK CHESS KNIGHT ROTATED THREE HUNDRED FIFTEEN DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA46.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩇",
+      "code": "U+1FA47",
+      "name": "NEUTRAL CHESS KNIGHT ROTATED THREE HUNDRED FIFTEEN DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA47.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩈",
+      "code": "U+1FA48",
+      "name": "WHITE CHESS EQUIHOPPER",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA48.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩉",
+      "code": "U+1FA49",
+      "name": "BLACK CHESS EQUIHOPPER",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA49.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩊",
+      "code": "U+1FA4A",
+      "name": "NEUTRAL CHESS EQUIHOPPER",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA4A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩋",
+      "code": "U+1FA4B",
+      "name": "WHITE CHESS EQUIHOPPER ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA4B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩌",
+      "code": "U+1FA4C",
+      "name": "BLACK CHESS EQUIHOPPER ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA4C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩍",
+      "code": "U+1FA4D",
+      "name": "NEUTRAL CHESS EQUIHOPPER ROTATED NINETY DEGREES",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA4D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩎",
+      "code": "U+1FA4E",
+      "name": "WHITE CHESS KNIGHT-QUEEN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA4E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩏",
+      "code": "U+1FA4F",
+      "name": "WHITE CHESS KNIGHT-ROOK",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA4F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩐",
+      "code": "U+1FA50",
+      "name": "WHITE CHESS KNIGHT-BISHOP",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA50.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩑",
+      "code": "U+1FA51",
+      "name": "BLACK CHESS KNIGHT-QUEEN",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA51.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩒",
+      "code": "U+1FA52",
+      "name": "BLACK CHESS KNIGHT-ROOK",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA52.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩓",
+      "code": "U+1FA53",
+      "name": "BLACK CHESS KNIGHT-BISHOP",
+      "aliases": [],
+      "added_on": "Unicode 12.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA53.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩔",
+      "code": "U+1FA54",
+      "name": "WHITE CHESS FERZ",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA54.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩕",
+      "code": "U+1FA55",
+      "name": "WHITE CHESS ALFIL",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA55.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩖",
+      "code": "U+1FA56",
+      "name": "BLACK CHESS FERZ",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA56.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩗",
+      "code": "U+1FA57",
+      "name": "BLACK CHESS ALFIL",
+      "aliases": [],
+      "added_on": "Unicode 17.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA57.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA58",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA59",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA5A",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA5B",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA5C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA5D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA5E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA5F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩠",
+      "code": "U+1FA60",
+      "name": "XIANGQI RED GENERAL",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA60.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩡",
+      "code": "U+1FA61",
+      "name": "XIANGQI RED MANDARIN",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA61.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩢",
+      "code": "U+1FA62",
+      "name": "XIANGQI RED ELEPHANT",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA62.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩣",
+      "code": "U+1FA63",
+      "name": "XIANGQI RED HORSE",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA63.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩤",
+      "code": "U+1FA64",
+      "name": "XIANGQI RED CHARIOT",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA64.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩥",
+      "code": "U+1FA65",
+      "name": "XIANGQI RED CANNON",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA65.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩦",
+      "code": "U+1FA66",
+      "name": "XIANGQI RED SOLDIER",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA66.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩧",
+      "code": "U+1FA67",
+      "name": "XIANGQI BLACK GENERAL",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA67.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩨",
+      "code": "U+1FA68",
+      "name": "XIANGQI BLACK MANDARIN",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA68.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩩",
+      "code": "U+1FA69",
+      "name": "XIANGQI BLACK ELEPHANT",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA69.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩪",
+      "code": "U+1FA6A",
+      "name": "XIANGQI BLACK HORSE",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA6A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩫",
+      "code": "U+1FA6B",
+      "name": "XIANGQI BLACK CHARIOT",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA6B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩬",
+      "code": "U+1FA6C",
+      "name": "XIANGQI BLACK CANNON",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA6C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "🩭",
+      "code": "U+1FA6D",
+      "name": "XIANGQI BLACK SOLDIER",
+      "aliases": [],
+      "added_on": "Unicode 11.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Chess Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1FA6D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA6E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1FA6F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Chess Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6671 @@
+{
+  "block": "Musical Symbols",
+  "start": "U+1D100",
+  "end": "U+1D1FF",
+  "version": "18.0.0",
+  "record_count": 256,
+  "assigned_count": 256,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "𝄀",
+      "code": "U+1D100",
+      "name": "MUSICAL SYMBOL SINGLE BARLINE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D100.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄁",
+      "code": "U+1D101",
+      "name": "MUSICAL SYMBOL DOUBLE BARLINE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D101.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄂",
+      "code": "U+1D102",
+      "name": "MUSICAL SYMBOL FINAL BARLINE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D102.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄃",
+      "code": "U+1D103",
+      "name": "MUSICAL SYMBOL REVERSE FINAL BARLINE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D103.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄄",
+      "code": "U+1D104",
+      "name": "MUSICAL SYMBOL DASHED BARLINE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D104.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄅",
+      "code": "U+1D105",
+      "name": "MUSICAL SYMBOL SHORT BARLINE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D105.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄆",
+      "code": "U+1D106",
+      "name": "MUSICAL SYMBOL LEFT REPEAT SIGN",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D106.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄇",
+      "code": "U+1D107",
+      "name": "MUSICAL SYMBOL RIGHT REPEAT SIGN",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D107.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄈",
+      "code": "U+1D108",
+      "name": "MUSICAL SYMBOL REPEAT DOTS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D108.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄉",
+      "code": "U+1D109",
+      "name": "MUSICAL SYMBOL DAL SEGNO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D109.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄊",
+      "code": "U+1D10A",
+      "name": "MUSICAL SYMBOL DA CAPO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D10A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄋",
+      "code": "U+1D10B",
+      "name": "MUSICAL SYMBOL SEGNO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D10B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄌",
+      "code": "U+1D10C",
+      "name": "MUSICAL SYMBOL CODA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D10C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄍",
+      "code": "U+1D10D",
+      "name": "MUSICAL SYMBOL REPEATED FIGURE-1",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D10D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄎",
+      "code": "U+1D10E",
+      "name": "MUSICAL SYMBOL REPEATED FIGURE-2",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D10E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄏",
+      "code": "U+1D10F",
+      "name": "MUSICAL SYMBOL REPEATED FIGURE-3",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D10F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄐",
+      "code": "U+1D110",
+      "name": "MUSICAL SYMBOL FERMATA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D110.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄑",
+      "code": "U+1D111",
+      "name": "MUSICAL SYMBOL FERMATA BELOW",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D111.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄒",
+      "code": "U+1D112",
+      "name": "MUSICAL SYMBOL BREATH MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D112.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄓",
+      "code": "U+1D113",
+      "name": "MUSICAL SYMBOL CAESURA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D113.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄔",
+      "code": "U+1D114",
+      "name": "MUSICAL SYMBOL BRACE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D114.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄕",
+      "code": "U+1D115",
+      "name": "MUSICAL SYMBOL BRACKET",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D115.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄖",
+      "code": "U+1D116",
+      "name": "MUSICAL SYMBOL ONE-LINE STAFF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D116.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄗",
+      "code": "U+1D117",
+      "name": "MUSICAL SYMBOL TWO-LINE STAFF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D117.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄘",
+      "code": "U+1D118",
+      "name": "MUSICAL SYMBOL THREE-LINE STAFF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D118.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄙",
+      "code": "U+1D119",
+      "name": "MUSICAL SYMBOL FOUR-LINE STAFF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D119.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄚",
+      "code": "U+1D11A",
+      "name": "MUSICAL SYMBOL FIVE-LINE STAFF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D11A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄛",
+      "code": "U+1D11B",
+      "name": "MUSICAL SYMBOL SIX-LINE STAFF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D11B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄜",
+      "code": "U+1D11C",
+      "name": "MUSICAL SYMBOL SIX-STRING FRETBOARD",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D11C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄝",
+      "code": "U+1D11D",
+      "name": "MUSICAL SYMBOL FOUR-STRING FRETBOARD",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D11D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄞",
+      "code": "U+1D11E",
+      "name": "MUSICAL SYMBOL G CLEF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D11E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄟",
+      "code": "U+1D11F",
+      "name": "MUSICAL SYMBOL G CLEF OTTAVA ALTA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D11F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄠",
+      "code": "U+1D120",
+      "name": "MUSICAL SYMBOL G CLEF OTTAVA BASSA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D120.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄡",
+      "code": "U+1D121",
+      "name": "MUSICAL SYMBOL C CLEF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D121.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄢",
+      "code": "U+1D122",
+      "name": "MUSICAL SYMBOL F CLEF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D122.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄣",
+      "code": "U+1D123",
+      "name": "MUSICAL SYMBOL F CLEF OTTAVA ALTA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D123.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄤",
+      "code": "U+1D124",
+      "name": "MUSICAL SYMBOL F CLEF OTTAVA BASSA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D124.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄥",
+      "code": "U+1D125",
+      "name": "MUSICAL SYMBOL DRUM CLEF-1",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D125.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄦",
+      "code": "U+1D126",
+      "name": "MUSICAL SYMBOL DRUM CLEF-2",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D126.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄧",
+      "code": "U+1D127",
+      "name": "MUSICAL SYMBOL COMBINING STRESS",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D127.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄨",
+      "code": "U+1D128",
+      "name": "MUSICAL SYMBOL COMBINING UNSTRESS",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D128.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄩",
+      "code": "U+1D129",
+      "name": "MUSICAL SYMBOL MULTIPLE MEASURE REST",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D129.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄪",
+      "code": "U+1D12A",
+      "name": "MUSICAL SYMBOL DOUBLE SHARP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D12A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄫",
+      "code": "U+1D12B",
+      "name": "MUSICAL SYMBOL DOUBLE FLAT",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D12B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄬",
+      "code": "U+1D12C",
+      "name": "MUSICAL SYMBOL FLAT UP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D12C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄭",
+      "code": "U+1D12D",
+      "name": "MUSICAL SYMBOL FLAT DOWN",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D12D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄮",
+      "code": "U+1D12E",
+      "name": "MUSICAL SYMBOL NATURAL UP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D12E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄯",
+      "code": "U+1D12F",
+      "name": "MUSICAL SYMBOL NATURAL DOWN",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D12F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄰",
+      "code": "U+1D130",
+      "name": "MUSICAL SYMBOL SHARP UP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D130.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄱",
+      "code": "U+1D131",
+      "name": "MUSICAL SYMBOL SHARP DOWN",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D131.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄲",
+      "code": "U+1D132",
+      "name": "MUSICAL SYMBOL QUARTER TONE SHARP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D132.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄳",
+      "code": "U+1D133",
+      "name": "MUSICAL SYMBOL QUARTER TONE FLAT",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D133.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄴",
+      "code": "U+1D134",
+      "name": "MUSICAL SYMBOL COMMON TIME",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D134.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄵",
+      "code": "U+1D135",
+      "name": "MUSICAL SYMBOL CUT TIME",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D135.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄶",
+      "code": "U+1D136",
+      "name": "MUSICAL SYMBOL OTTAVA ALTA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D136.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄷",
+      "code": "U+1D137",
+      "name": "MUSICAL SYMBOL OTTAVA BASSA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D137.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄸",
+      "code": "U+1D138",
+      "name": "MUSICAL SYMBOL QUINDICESIMA ALTA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D138.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄹",
+      "code": "U+1D139",
+      "name": "MUSICAL SYMBOL QUINDICESIMA BASSA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D139.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄺",
+      "code": "U+1D13A",
+      "name": "MUSICAL SYMBOL MULTI REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D13A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄻",
+      "code": "U+1D13B",
+      "name": "MUSICAL SYMBOL WHOLE REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D13B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄼",
+      "code": "U+1D13C",
+      "name": "MUSICAL SYMBOL HALF REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D13C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄽",
+      "code": "U+1D13D",
+      "name": "MUSICAL SYMBOL QUARTER REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D13D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄾",
+      "code": "U+1D13E",
+      "name": "MUSICAL SYMBOL EIGHTH REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D13E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝄿",
+      "code": "U+1D13F",
+      "name": "MUSICAL SYMBOL SIXTEENTH REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D13F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅀",
+      "code": "U+1D140",
+      "name": "MUSICAL SYMBOL THIRTY-SECOND REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D140.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅁",
+      "code": "U+1D141",
+      "name": "MUSICAL SYMBOL SIXTY-FOURTH REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D141.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅂",
+      "code": "U+1D142",
+      "name": "MUSICAL SYMBOL ONE HUNDRED TWENTY-EIGHTH REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D142.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅃",
+      "code": "U+1D143",
+      "name": "MUSICAL SYMBOL X NOTEHEAD",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D143.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅄",
+      "code": "U+1D144",
+      "name": "MUSICAL SYMBOL PLUS NOTEHEAD",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D144.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅅",
+      "code": "U+1D145",
+      "name": "MUSICAL SYMBOL CIRCLE X NOTEHEAD",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D145.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅆",
+      "code": "U+1D146",
+      "name": "MUSICAL SYMBOL SQUARE NOTEHEAD WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D146.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅇",
+      "code": "U+1D147",
+      "name": "MUSICAL SYMBOL SQUARE NOTEHEAD BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D147.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅈",
+      "code": "U+1D148",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD UP WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D148.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅉",
+      "code": "U+1D149",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD UP BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D149.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅊",
+      "code": "U+1D14A",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD LEFT WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D14A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅋",
+      "code": "U+1D14B",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD LEFT BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D14B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅌",
+      "code": "U+1D14C",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD RIGHT WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D14C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅍",
+      "code": "U+1D14D",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD RIGHT BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D14D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅎",
+      "code": "U+1D14E",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD DOWN WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D14E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅏",
+      "code": "U+1D14F",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD DOWN BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D14F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅐",
+      "code": "U+1D150",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD UP RIGHT WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D150.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅑",
+      "code": "U+1D151",
+      "name": "MUSICAL SYMBOL TRIANGLE NOTEHEAD UP RIGHT BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D151.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅒",
+      "code": "U+1D152",
+      "name": "MUSICAL SYMBOL MOON NOTEHEAD WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D152.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅓",
+      "code": "U+1D153",
+      "name": "MUSICAL SYMBOL MOON NOTEHEAD BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D153.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅔",
+      "code": "U+1D154",
+      "name": "MUSICAL SYMBOL TRIANGLE-ROUND NOTEHEAD DOWN WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D154.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅕",
+      "code": "U+1D155",
+      "name": "MUSICAL SYMBOL TRIANGLE-ROUND NOTEHEAD DOWN BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D155.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅖",
+      "code": "U+1D156",
+      "name": "MUSICAL SYMBOL PARENTHESIS NOTEHEAD",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D156.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅗",
+      "code": "U+1D157",
+      "name": "MUSICAL SYMBOL VOID NOTEHEAD",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D157.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅘",
+      "code": "U+1D158",
+      "name": "MUSICAL SYMBOL NOTEHEAD BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D158.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅙",
+      "code": "U+1D159",
+      "name": "MUSICAL SYMBOL NULL NOTEHEAD",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D159.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅚",
+      "code": "U+1D15A",
+      "name": "MUSICAL SYMBOL CLUSTER NOTEHEAD WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D15A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅛",
+      "code": "U+1D15B",
+      "name": "MUSICAL SYMBOL CLUSTER NOTEHEAD BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D15B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅜",
+      "code": "U+1D15C",
+      "name": "MUSICAL SYMBOL BREVE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D15C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅝",
+      "code": "U+1D15D",
+      "name": "MUSICAL SYMBOL WHOLE NOTE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D15D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅗𝅥",
+      "code": "U+1D15E",
+      "name": "MUSICAL SYMBOL HALF NOTE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D15E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅘𝅥",
+      "code": "U+1D15F",
+      "name": "MUSICAL SYMBOL QUARTER NOTE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D15F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅘𝅥𝅮",
+      "code": "U+1D160",
+      "name": "MUSICAL SYMBOL EIGHTH NOTE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D160.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅘𝅥𝅯",
+      "code": "U+1D161",
+      "name": "MUSICAL SYMBOL SIXTEENTH NOTE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D161.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅘𝅥𝅰",
+      "code": "U+1D162",
+      "name": "MUSICAL SYMBOL THIRTY-SECOND NOTE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D162.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅘𝅥𝅱",
+      "code": "U+1D163",
+      "name": "MUSICAL SYMBOL SIXTY-FOURTH NOTE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D163.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅘𝅥𝅲",
+      "code": "U+1D164",
+      "name": "MUSICAL SYMBOL ONE HUNDRED TWENTY-EIGHTH NOTE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D164.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅥",
+      "code": "U+1D165",
+      "name": "MUSICAL SYMBOL COMBINING STEM",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D165.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅦",
+      "code": "U+1D166",
+      "name": "MUSICAL SYMBOL COMBINING SPRECHGESANG STEM",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D166.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅧",
+      "code": "U+1D167",
+      "name": "MUSICAL SYMBOL COMBINING TREMOLO-1",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D167.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅨",
+      "code": "U+1D168",
+      "name": "MUSICAL SYMBOL COMBINING TREMOLO-2",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D168.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅩",
+      "code": "U+1D169",
+      "name": "MUSICAL SYMBOL COMBINING TREMOLO-3",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D169.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅪",
+      "code": "U+1D16A",
+      "name": "MUSICAL SYMBOL FINGERED TREMOLO-1",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D16A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅫",
+      "code": "U+1D16B",
+      "name": "MUSICAL SYMBOL FINGERED TREMOLO-2",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D16B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅬",
+      "code": "U+1D16C",
+      "name": "MUSICAL SYMBOL FINGERED TREMOLO-3",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D16C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅭",
+      "code": "U+1D16D",
+      "name": "MUSICAL SYMBOL COMBINING AUGMENTATION DOT",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D16D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅮",
+      "code": "U+1D16E",
+      "name": "MUSICAL SYMBOL COMBINING FLAG-1",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D16E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅯",
+      "code": "U+1D16F",
+      "name": "MUSICAL SYMBOL COMBINING FLAG-2",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D16F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅰",
+      "code": "U+1D170",
+      "name": "MUSICAL SYMBOL COMBINING FLAG-3",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D170.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅱",
+      "code": "U+1D171",
+      "name": "MUSICAL SYMBOL COMBINING FLAG-4",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D171.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅲",
+      "code": "U+1D172",
+      "name": "MUSICAL SYMBOL COMBINING FLAG-5",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mc",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D172.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅳",
+      "code": "U+1D173",
+      "name": "MUSICAL SYMBOL BEGIN BEAM",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1D173.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅴",
+      "code": "U+1D174",
+      "name": "MUSICAL SYMBOL END BEAM",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1D174.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅵",
+      "code": "U+1D175",
+      "name": "MUSICAL SYMBOL BEGIN TIE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1D175.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅶",
+      "code": "U+1D176",
+      "name": "MUSICAL SYMBOL END TIE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1D176.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅷",
+      "code": "U+1D177",
+      "name": "MUSICAL SYMBOL BEGIN SLUR",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1D177.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅸",
+      "code": "U+1D178",
+      "name": "MUSICAL SYMBOL END SLUR",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1D178.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅹",
+      "code": "U+1D179",
+      "name": "MUSICAL SYMBOL BEGIN PHRASE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1D179.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅺",
+      "code": "U+1D17A",
+      "name": "MUSICAL SYMBOL END PHRASE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Cf",
+        "browsing": "Format Characters"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Format character; affects text processing but has no visible glyph.",
+      "image": "images/historic/1D17A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅻",
+      "code": "U+1D17B",
+      "name": "MUSICAL SYMBOL COMBINING ACCENT",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D17B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅼",
+      "code": "U+1D17C",
+      "name": "MUSICAL SYMBOL COMBINING STACCATO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D17C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅽",
+      "code": "U+1D17D",
+      "name": "MUSICAL SYMBOL COMBINING TENUTO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D17D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅾",
+      "code": "U+1D17E",
+      "name": "MUSICAL SYMBOL COMBINING STACCATISSIMO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D17E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝅿",
+      "code": "U+1D17F",
+      "name": "MUSICAL SYMBOL COMBINING MARCATO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D17F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆀",
+      "code": "U+1D180",
+      "name": "MUSICAL SYMBOL COMBINING MARCATO-STACCATO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D180.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆁",
+      "code": "U+1D181",
+      "name": "MUSICAL SYMBOL COMBINING ACCENT-STACCATO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D181.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆂",
+      "code": "U+1D182",
+      "name": "MUSICAL SYMBOL COMBINING LOURE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D182.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆃",
+      "code": "U+1D183",
+      "name": "MUSICAL SYMBOL ARPEGGIATO UP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D183.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆄",
+      "code": "U+1D184",
+      "name": "MUSICAL SYMBOL ARPEGGIATO DOWN",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D184.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆅",
+      "code": "U+1D185",
+      "name": "MUSICAL SYMBOL COMBINING DOIT",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D185.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆆",
+      "code": "U+1D186",
+      "name": "MUSICAL SYMBOL COMBINING RIP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D186.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆇",
+      "code": "U+1D187",
+      "name": "MUSICAL SYMBOL COMBINING FLIP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D187.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆈",
+      "code": "U+1D188",
+      "name": "MUSICAL SYMBOL COMBINING SMEAR",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D188.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆉",
+      "code": "U+1D189",
+      "name": "MUSICAL SYMBOL COMBINING BEND",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D189.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆊",
+      "code": "U+1D18A",
+      "name": "MUSICAL SYMBOL COMBINING DOUBLE TONGUE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D18A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆋",
+      "code": "U+1D18B",
+      "name": "MUSICAL SYMBOL COMBINING TRIPLE TONGUE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D18B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆌",
+      "code": "U+1D18C",
+      "name": "MUSICAL SYMBOL RINFORZANDO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D18C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆍",
+      "code": "U+1D18D",
+      "name": "MUSICAL SYMBOL SUBITO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D18D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆎",
+      "code": "U+1D18E",
+      "name": "MUSICAL SYMBOL Z",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D18E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆏",
+      "code": "U+1D18F",
+      "name": "MUSICAL SYMBOL PIANO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D18F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆐",
+      "code": "U+1D190",
+      "name": "MUSICAL SYMBOL MEZZO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D190.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆑",
+      "code": "U+1D191",
+      "name": "MUSICAL SYMBOL FORTE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D191.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆒",
+      "code": "U+1D192",
+      "name": "MUSICAL SYMBOL CRESCENDO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D192.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆓",
+      "code": "U+1D193",
+      "name": "MUSICAL SYMBOL DECRESCENDO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D193.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆔",
+      "code": "U+1D194",
+      "name": "MUSICAL SYMBOL GRACE NOTE SLASH",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D194.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆕",
+      "code": "U+1D195",
+      "name": "MUSICAL SYMBOL GRACE NOTE NO SLASH",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D195.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆖",
+      "code": "U+1D196",
+      "name": "MUSICAL SYMBOL TR",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D196.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆗",
+      "code": "U+1D197",
+      "name": "MUSICAL SYMBOL TURN",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D197.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆘",
+      "code": "U+1D198",
+      "name": "MUSICAL SYMBOL INVERTED TURN",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D198.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆙",
+      "code": "U+1D199",
+      "name": "MUSICAL SYMBOL TURN SLASH",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D199.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆚",
+      "code": "U+1D19A",
+      "name": "MUSICAL SYMBOL TURN UP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D19A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆛",
+      "code": "U+1D19B",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-1",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D19B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆜",
+      "code": "U+1D19C",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-2",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D19C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆝",
+      "code": "U+1D19D",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-3",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D19D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆞",
+      "code": "U+1D19E",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-4",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D19E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆟",
+      "code": "U+1D19F",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-5",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D19F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆠",
+      "code": "U+1D1A0",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-6",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆡",
+      "code": "U+1D1A1",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-7",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆢",
+      "code": "U+1D1A2",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-8",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆣",
+      "code": "U+1D1A3",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-9",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆤",
+      "code": "U+1D1A4",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-10",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆥",
+      "code": "U+1D1A5",
+      "name": "MUSICAL SYMBOL ORNAMENT STROKE-11",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆦",
+      "code": "U+1D1A6",
+      "name": "MUSICAL SYMBOL HAUPTSTIMME",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆧",
+      "code": "U+1D1A7",
+      "name": "MUSICAL SYMBOL NEBENSTIMME",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆨",
+      "code": "U+1D1A8",
+      "name": "MUSICAL SYMBOL END OF STIMME",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆩",
+      "code": "U+1D1A9",
+      "name": "MUSICAL SYMBOL DEGREE SLASH",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1A9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆪",
+      "code": "U+1D1AA",
+      "name": "MUSICAL SYMBOL COMBINING DOWN BOW",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D1AA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆫",
+      "code": "U+1D1AB",
+      "name": "MUSICAL SYMBOL COMBINING UP BOW",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D1AB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆬",
+      "code": "U+1D1AC",
+      "name": "MUSICAL SYMBOL COMBINING HARMONIC",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D1AC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆭",
+      "code": "U+1D1AD",
+      "name": "MUSICAL SYMBOL COMBINING SNAP PIZZICATO",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "Mn",
+        "browsing": "Combining Marks"
+      },
+      "scripts": [
+        "Inherited"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Combining mark; combines with a preceding base character.",
+      "image": "images/historic/1D1AD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆮",
+      "code": "U+1D1AE",
+      "name": "MUSICAL SYMBOL PEDAL MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1AE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆯",
+      "code": "U+1D1AF",
+      "name": "MUSICAL SYMBOL PEDAL UP MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1AF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆰",
+      "code": "U+1D1B0",
+      "name": "MUSICAL SYMBOL HALF PEDAL MARK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆱",
+      "code": "U+1D1B1",
+      "name": "MUSICAL SYMBOL GLISSANDO UP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆲",
+      "code": "U+1D1B2",
+      "name": "MUSICAL SYMBOL GLISSANDO DOWN",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆳",
+      "code": "U+1D1B3",
+      "name": "MUSICAL SYMBOL WITH FINGERNAILS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆴",
+      "code": "U+1D1B4",
+      "name": "MUSICAL SYMBOL DAMP",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆵",
+      "code": "U+1D1B5",
+      "name": "MUSICAL SYMBOL DAMP ALL",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆶",
+      "code": "U+1D1B6",
+      "name": "MUSICAL SYMBOL MAXIMA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆷",
+      "code": "U+1D1B7",
+      "name": "MUSICAL SYMBOL LONGA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆸",
+      "code": "U+1D1B8",
+      "name": "MUSICAL SYMBOL BREVIS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆹",
+      "code": "U+1D1B9",
+      "name": "MUSICAL SYMBOL SEMIBREVIS WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1B9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆺",
+      "code": "U+1D1BA",
+      "name": "MUSICAL SYMBOL SEMIBREVIS BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1BA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆹𝅥",
+      "code": "U+1D1BB",
+      "name": "MUSICAL SYMBOL MINIMA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1BB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆺𝅥",
+      "code": "U+1D1BC",
+      "name": "MUSICAL SYMBOL MINIMA BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1BC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆹𝅥𝅮",
+      "code": "U+1D1BD",
+      "name": "MUSICAL SYMBOL SEMIMINIMA WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1BD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆺𝅥𝅮",
+      "code": "U+1D1BE",
+      "name": "MUSICAL SYMBOL SEMIMINIMA BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1BE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆹𝅥𝅯",
+      "code": "U+1D1BF",
+      "name": "MUSICAL SYMBOL FUSA WHITE",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1BF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝆺𝅥𝅯",
+      "code": "U+1D1C0",
+      "name": "MUSICAL SYMBOL FUSA BLACK",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇁",
+      "code": "U+1D1C1",
+      "name": "MUSICAL SYMBOL LONGA PERFECTA REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇂",
+      "code": "U+1D1C2",
+      "name": "MUSICAL SYMBOL LONGA IMPERFECTA REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇃",
+      "code": "U+1D1C3",
+      "name": "MUSICAL SYMBOL BREVIS REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇄",
+      "code": "U+1D1C4",
+      "name": "MUSICAL SYMBOL SEMIBREVIS REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇅",
+      "code": "U+1D1C5",
+      "name": "MUSICAL SYMBOL MINIMA REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇆",
+      "code": "U+1D1C6",
+      "name": "MUSICAL SYMBOL SEMIMINIMA REST",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇇",
+      "code": "U+1D1C7",
+      "name": "MUSICAL SYMBOL TEMPUS PERFECTUM CUM PROLATIONE PERFECTA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇈",
+      "code": "U+1D1C8",
+      "name": "MUSICAL SYMBOL TEMPUS PERFECTUM CUM PROLATIONE IMPERFECTA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇉",
+      "code": "U+1D1C9",
+      "name": "MUSICAL SYMBOL TEMPUS PERFECTUM CUM PROLATIONE PERFECTA DIMINUTION-1",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1C9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇊",
+      "code": "U+1D1CA",
+      "name": "MUSICAL SYMBOL TEMPUS IMPERFECTUM CUM PROLATIONE PERFECTA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1CA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇋",
+      "code": "U+1D1CB",
+      "name": "MUSICAL SYMBOL TEMPUS IMPERFECTUM CUM PROLATIONE IMPERFECTA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1CB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇌",
+      "code": "U+1D1CC",
+      "name": "MUSICAL SYMBOL TEMPUS IMPERFECTUM CUM PROLATIONE IMPERFECTA DIMINUTION-1",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1CC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇍",
+      "code": "U+1D1CD",
+      "name": "MUSICAL SYMBOL TEMPUS IMPERFECTUM CUM PROLATIONE IMPERFECTA DIMINUTION-2",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1CD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇎",
+      "code": "U+1D1CE",
+      "name": "MUSICAL SYMBOL TEMPUS IMPERFECTUM CUM PROLATIONE IMPERFECTA DIMINUTION-3",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1CE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇏",
+      "code": "U+1D1CF",
+      "name": "MUSICAL SYMBOL CROIX",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1CF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇐",
+      "code": "U+1D1D0",
+      "name": "MUSICAL SYMBOL GREGORIAN C CLEF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇑",
+      "code": "U+1D1D1",
+      "name": "MUSICAL SYMBOL GREGORIAN F CLEF",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇒",
+      "code": "U+1D1D2",
+      "name": "MUSICAL SYMBOL SQUARE B",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇓",
+      "code": "U+1D1D3",
+      "name": "MUSICAL SYMBOL VIRGA",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇔",
+      "code": "U+1D1D4",
+      "name": "MUSICAL SYMBOL PODATUS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇕",
+      "code": "U+1D1D5",
+      "name": "MUSICAL SYMBOL CLIVIS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇖",
+      "code": "U+1D1D6",
+      "name": "MUSICAL SYMBOL SCANDICUS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇗",
+      "code": "U+1D1D7",
+      "name": "MUSICAL SYMBOL CLIMACUS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇘",
+      "code": "U+1D1D8",
+      "name": "MUSICAL SYMBOL TORCULUS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇙",
+      "code": "U+1D1D9",
+      "name": "MUSICAL SYMBOL PORRECTUS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1D9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇚",
+      "code": "U+1D1DA",
+      "name": "MUSICAL SYMBOL PORRECTUS FLEXUS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1DA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇛",
+      "code": "U+1D1DB",
+      "name": "MUSICAL SYMBOL SCANDICUS FLEXUS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1DB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇜",
+      "code": "U+1D1DC",
+      "name": "MUSICAL SYMBOL TORCULUS RESUPINUS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1DC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇝",
+      "code": "U+1D1DD",
+      "name": "MUSICAL SYMBOL PES SUBPUNCTIS",
+      "aliases": [],
+      "added_on": "Unicode 3.1",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1DD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇞",
+      "code": "U+1D1DE",
+      "name": "MUSICAL SYMBOL KIEVAN C CLEF",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1DE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇟",
+      "code": "U+1D1DF",
+      "name": "MUSICAL SYMBOL KIEVAN END OF PIECE",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1DF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇠",
+      "code": "U+1D1E0",
+      "name": "MUSICAL SYMBOL KIEVAN FINAL NOTE",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇡",
+      "code": "U+1D1E1",
+      "name": "MUSICAL SYMBOL KIEVAN RECITATIVE MARK",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇢",
+      "code": "U+1D1E2",
+      "name": "MUSICAL SYMBOL KIEVAN WHOLE NOTE",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇣",
+      "code": "U+1D1E3",
+      "name": "MUSICAL SYMBOL KIEVAN HALF NOTE",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇤",
+      "code": "U+1D1E4",
+      "name": "MUSICAL SYMBOL KIEVAN QUARTER NOTE STEM DOWN",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇥",
+      "code": "U+1D1E5",
+      "name": "MUSICAL SYMBOL KIEVAN QUARTER NOTE STEM UP",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇦",
+      "code": "U+1D1E6",
+      "name": "MUSICAL SYMBOL KIEVAN EIGHTH NOTE STEM DOWN",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇧",
+      "code": "U+1D1E7",
+      "name": "MUSICAL SYMBOL KIEVAN EIGHTH NOTE STEM UP",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇨",
+      "code": "U+1D1E8",
+      "name": "MUSICAL SYMBOL KIEVAN FLAT SIGN",
+      "aliases": [],
+      "added_on": "Unicode 8.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇩",
+      "code": "U+1D1E9",
+      "name": "MUSICAL SYMBOL SORI",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1E9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇪",
+      "code": "U+1D1EA",
+      "name": "MUSICAL SYMBOL KORON",
+      "aliases": [],
+      "added_on": "Unicode 14.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1EA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇫",
+      "code": "U+1D1EB",
+      "name": "MUSICAL SYMBOL HALF SHARP",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1EB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇬",
+      "code": "U+1D1EC",
+      "name": "MUSICAL SYMBOL ONE AND A HALF SHARP",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1EC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇭",
+      "code": "U+1D1ED",
+      "name": "MUSICAL SYMBOL REVERSED FLAT",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1ED.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇮",
+      "code": "U+1D1EE",
+      "name": "MUSICAL SYMBOL REVERSED FLAT AND FLAT",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1EE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇯",
+      "code": "U+1D1EF",
+      "name": "MUSICAL SYMBOL HALF SHARP UP",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1EF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇰",
+      "code": "U+1D1F0",
+      "name": "MUSICAL SYMBOL HALF SHARP DOWN",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇱",
+      "code": "U+1D1F1",
+      "name": "MUSICAL SYMBOL ONE AND A HALF SHARP UP",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇲",
+      "code": "U+1D1F2",
+      "name": "MUSICAL SYMBOL ONE AND A HALF SHARP DOWN",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇳",
+      "code": "U+1D1F3",
+      "name": "MUSICAL SYMBOL REVERSED FLAT UP",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇴",
+      "code": "U+1D1F4",
+      "name": "MUSICAL SYMBOL REVERSED FLAT DOWN",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇵",
+      "code": "U+1D1F5",
+      "name": "MUSICAL SYMBOL REVERSED FLAT AND FLAT UP",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇶",
+      "code": "U+1D1F6",
+      "name": "MUSICAL SYMBOL REVERSED FLAT AND FLAT DOWN",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇷",
+      "code": "U+1D1F7",
+      "name": "MUSICAL SYMBOL DIGIT TWO WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇸",
+      "code": "U+1D1F8",
+      "name": "MUSICAL SYMBOL DIGIT FOUR WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇹",
+      "code": "U+1D1F9",
+      "name": "MUSICAL SYMBOL DIGIT FIVE WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1F9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇺",
+      "code": "U+1D1FA",
+      "name": "MUSICAL SYMBOL DIGIT SIX WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1FA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇻",
+      "code": "U+1D1FB",
+      "name": "MUSICAL SYMBOL DIGIT SEVEN WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1FB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇼",
+      "code": "U+1D1FC",
+      "name": "MUSICAL SYMBOL DIGIT NINE WITH STROKE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1FC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇽",
+      "code": "U+1D1FD",
+      "name": "MUSICAL SYMBOL DIGIT FIVE WITH LOW STROKE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1FD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇾",
+      "code": "U+1D1FE",
+      "name": "MUSICAL SYMBOL DIGIT SEVEN WITH LOW STROKE",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1FE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𝇿",
+      "code": "U+1D1FF",
+      "name": "MUSICAL SYMBOL LONGA REST",
+      "aliases": [],
+      "added_on": "Unicode 18.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Musical Symbols",
+      "detail": "Other symbol.",
+      "image": "images/historic/1D1FF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

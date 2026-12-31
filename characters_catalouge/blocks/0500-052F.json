@@ -1,0 +1,1263 @@
+{
+  "block": "Cyrillic Supplement",
+  "start": "U+0500",
+  "end": "U+052F",
+  "version": "18.0.0",
+  "record_count": 48,
+  "assigned_count": 48,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "Ԁ",
+      "code": "U+0500",
+      "name": "CYRILLIC CAPITAL LETTER KOMI DE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԁ",
+      "code": "U+0501",
+      "name": "CYRILLIC SMALL LETTER KOMI DE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԃ",
+      "code": "U+0502",
+      "name": "CYRILLIC CAPITAL LETTER KOMI DJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԃ",
+      "code": "U+0503",
+      "name": "CYRILLIC SMALL LETTER KOMI DJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԅ",
+      "code": "U+0504",
+      "name": "CYRILLIC CAPITAL LETTER KOMI ZJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԅ",
+      "code": "U+0505",
+      "name": "CYRILLIC SMALL LETTER KOMI ZJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԇ",
+      "code": "U+0506",
+      "name": "CYRILLIC CAPITAL LETTER KOMI DZJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԇ",
+      "code": "U+0507",
+      "name": "CYRILLIC SMALL LETTER KOMI DZJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԉ",
+      "code": "U+0508",
+      "name": "CYRILLIC CAPITAL LETTER KOMI LJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԉ",
+      "code": "U+0509",
+      "name": "CYRILLIC SMALL LETTER KOMI LJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԋ",
+      "code": "U+050A",
+      "name": "CYRILLIC CAPITAL LETTER KOMI NJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԋ",
+      "code": "U+050B",
+      "name": "CYRILLIC SMALL LETTER KOMI NJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԍ",
+      "code": "U+050C",
+      "name": "CYRILLIC CAPITAL LETTER KOMI SJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԍ",
+      "code": "U+050D",
+      "name": "CYRILLIC SMALL LETTER KOMI SJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԏ",
+      "code": "U+050E",
+      "name": "CYRILLIC CAPITAL LETTER KOMI TJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԏ",
+      "code": "U+050F",
+      "name": "CYRILLIC SMALL LETTER KOMI TJE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԑ",
+      "code": "U+0510",
+      "name": "CYRILLIC CAPITAL LETTER REVERSED ZE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԑ",
+      "code": "U+0511",
+      "name": "CYRILLIC SMALL LETTER REVERSED ZE",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԓ",
+      "code": "U+0512",
+      "name": "CYRILLIC CAPITAL LETTER EL WITH HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԓ",
+      "code": "U+0513",
+      "name": "CYRILLIC SMALL LETTER EL WITH HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԕ",
+      "code": "U+0514",
+      "name": "CYRILLIC CAPITAL LETTER LHA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԕ",
+      "code": "U+0515",
+      "name": "CYRILLIC SMALL LETTER LHA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԗ",
+      "code": "U+0516",
+      "name": "CYRILLIC CAPITAL LETTER RHA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԗ",
+      "code": "U+0517",
+      "name": "CYRILLIC SMALL LETTER RHA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԙ",
+      "code": "U+0518",
+      "name": "CYRILLIC CAPITAL LETTER YAE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԙ",
+      "code": "U+0519",
+      "name": "CYRILLIC SMALL LETTER YAE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԛ",
+      "code": "U+051A",
+      "name": "CYRILLIC CAPITAL LETTER QA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԛ",
+      "code": "U+051B",
+      "name": "CYRILLIC SMALL LETTER QA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԝ",
+      "code": "U+051C",
+      "name": "CYRILLIC CAPITAL LETTER WE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԝ",
+      "code": "U+051D",
+      "name": "CYRILLIC SMALL LETTER WE",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԟ",
+      "code": "U+051E",
+      "name": "CYRILLIC CAPITAL LETTER ALEUT KA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԟ",
+      "code": "U+051F",
+      "name": "CYRILLIC SMALL LETTER ALEUT KA",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԡ",
+      "code": "U+0520",
+      "name": "CYRILLIC CAPITAL LETTER EL WITH MIDDLE HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԡ",
+      "code": "U+0521",
+      "name": "CYRILLIC SMALL LETTER EL WITH MIDDLE HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԣ",
+      "code": "U+0522",
+      "name": "CYRILLIC CAPITAL LETTER EN WITH MIDDLE HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԣ",
+      "code": "U+0523",
+      "name": "CYRILLIC SMALL LETTER EN WITH MIDDLE HOOK",
+      "aliases": [],
+      "added_on": "Unicode 5.1",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԥ",
+      "code": "U+0524",
+      "name": "CYRILLIC CAPITAL LETTER PE WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԥ",
+      "code": "U+0525",
+      "name": "CYRILLIC SMALL LETTER PE WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 5.2",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԧ",
+      "code": "U+0526",
+      "name": "CYRILLIC CAPITAL LETTER SHHA WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԧ",
+      "code": "U+0527",
+      "name": "CYRILLIC SMALL LETTER SHHA WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 6.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԩ",
+      "code": "U+0528",
+      "name": "CYRILLIC CAPITAL LETTER EN WITH LEFT HOOK",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԩ",
+      "code": "U+0529",
+      "name": "CYRILLIC SMALL LETTER EN WITH LEFT HOOK",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԫ",
+      "code": "U+052A",
+      "name": "CYRILLIC CAPITAL LETTER DZZHE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԫ",
+      "code": "U+052B",
+      "name": "CYRILLIC SMALL LETTER DZZHE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԭ",
+      "code": "U+052C",
+      "name": "CYRILLIC CAPITAL LETTER DCHE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԭ",
+      "code": "U+052D",
+      "name": "CYRILLIC SMALL LETTER DCHE",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "Ԯ",
+      "code": "U+052E",
+      "name": "CYRILLIC CAPITAL LETTER EL WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Lu",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Uppercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ԯ",
+      "code": "U+052F",
+      "name": "CYRILLIC SMALL LETTER EL WITH DESCENDER",
+      "aliases": [],
+      "added_on": "Unicode 7.0",
+      "category": {
+        "general": "Ll",
+        "browsing": "Cyrillic"
+      },
+      "scripts": [
+        "Cyrillic"
+      ],
+      "block": "Cyrillic Supplement",
+      "detail": "Lowercase letter.",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

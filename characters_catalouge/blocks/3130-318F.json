@@ -1,0 +1,2507 @@
+{
+  "block": "Hangul Compatibility Jamo",
+  "start": "U+3130",
+  "end": "U+318F",
+  "version": "18.0.0",
+  "record_count": 96,
+  "assigned_count": 94,
+  "private_use_count": 0,
+  "unassigned_count": 2,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": null,
+      "code": "U+3130",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄱ",
+      "code": "U+3131",
+      "name": "HANGUL LETTER KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3131.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄲ",
+      "code": "U+3132",
+      "name": "HANGUL LETTER SSANGKIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3132.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄳ",
+      "code": "U+3133",
+      "name": "HANGUL LETTER KIYEOK-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3133.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄴ",
+      "code": "U+3134",
+      "name": "HANGUL LETTER NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3134.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄵ",
+      "code": "U+3135",
+      "name": "HANGUL LETTER NIEUN-CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3135.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄶ",
+      "code": "U+3136",
+      "name": "HANGUL LETTER NIEUN-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3136.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄷ",
+      "code": "U+3137",
+      "name": "HANGUL LETTER TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3137.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄸ",
+      "code": "U+3138",
+      "name": "HANGUL LETTER SSANGTIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3138.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄹ",
+      "code": "U+3139",
+      "name": "HANGUL LETTER RIEUL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3139.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄺ",
+      "code": "U+313A",
+      "name": "HANGUL LETTER RIEUL-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/313A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄻ",
+      "code": "U+313B",
+      "name": "HANGUL LETTER RIEUL-MIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/313B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄼ",
+      "code": "U+313C",
+      "name": "HANGUL LETTER RIEUL-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/313C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄽ",
+      "code": "U+313D",
+      "name": "HANGUL LETTER RIEUL-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/313D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄾ",
+      "code": "U+313E",
+      "name": "HANGUL LETTER RIEUL-THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/313E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㄿ",
+      "code": "U+313F",
+      "name": "HANGUL LETTER RIEUL-PHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/313F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅀ",
+      "code": "U+3140",
+      "name": "HANGUL LETTER RIEUL-HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3140.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅁ",
+      "code": "U+3141",
+      "name": "HANGUL LETTER MIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3141.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅂ",
+      "code": "U+3142",
+      "name": "HANGUL LETTER PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3142.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅃ",
+      "code": "U+3143",
+      "name": "HANGUL LETTER SSANGPIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3143.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅄ",
+      "code": "U+3144",
+      "name": "HANGUL LETTER PIEUP-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3144.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅅ",
+      "code": "U+3145",
+      "name": "HANGUL LETTER SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3145.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅆ",
+      "code": "U+3146",
+      "name": "HANGUL LETTER SSANGSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3146.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅇ",
+      "code": "U+3147",
+      "name": "HANGUL LETTER IEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3147.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅈ",
+      "code": "U+3148",
+      "name": "HANGUL LETTER CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3148.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅉ",
+      "code": "U+3149",
+      "name": "HANGUL LETTER SSANGCIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3149.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅊ",
+      "code": "U+314A",
+      "name": "HANGUL LETTER CHIEUCH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/314A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅋ",
+      "code": "U+314B",
+      "name": "HANGUL LETTER KHIEUKH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/314B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅌ",
+      "code": "U+314C",
+      "name": "HANGUL LETTER THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/314C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅍ",
+      "code": "U+314D",
+      "name": "HANGUL LETTER PHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/314D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅎ",
+      "code": "U+314E",
+      "name": "HANGUL LETTER HIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/314E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅏ",
+      "code": "U+314F",
+      "name": "HANGUL LETTER A",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/314F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅐ",
+      "code": "U+3150",
+      "name": "HANGUL LETTER AE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3150.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅑ",
+      "code": "U+3151",
+      "name": "HANGUL LETTER YA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3151.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅒ",
+      "code": "U+3152",
+      "name": "HANGUL LETTER YAE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3152.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅓ",
+      "code": "U+3153",
+      "name": "HANGUL LETTER EO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3153.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅔ",
+      "code": "U+3154",
+      "name": "HANGUL LETTER E",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3154.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅕ",
+      "code": "U+3155",
+      "name": "HANGUL LETTER YEO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3155.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅖ",
+      "code": "U+3156",
+      "name": "HANGUL LETTER YE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3156.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅗ",
+      "code": "U+3157",
+      "name": "HANGUL LETTER O",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3157.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅘ",
+      "code": "U+3158",
+      "name": "HANGUL LETTER WA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3158.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅙ",
+      "code": "U+3159",
+      "name": "HANGUL LETTER WAE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3159.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅚ",
+      "code": "U+315A",
+      "name": "HANGUL LETTER OE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/315A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅛ",
+      "code": "U+315B",
+      "name": "HANGUL LETTER YO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/315B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅜ",
+      "code": "U+315C",
+      "name": "HANGUL LETTER U",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/315C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅝ",
+      "code": "U+315D",
+      "name": "HANGUL LETTER WEO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/315D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅞ",
+      "code": "U+315E",
+      "name": "HANGUL LETTER WE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/315E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅟ",
+      "code": "U+315F",
+      "name": "HANGUL LETTER WI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/315F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅠ",
+      "code": "U+3160",
+      "name": "HANGUL LETTER YU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3160.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅡ",
+      "code": "U+3161",
+      "name": "HANGUL LETTER EU",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3161.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅢ",
+      "code": "U+3162",
+      "name": "HANGUL LETTER YI",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3162.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅣ",
+      "code": "U+3163",
+      "name": "HANGUL LETTER I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3163.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅤ",
+      "code": "U+3164",
+      "name": "HANGUL FILLER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3164.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅥ",
+      "code": "U+3165",
+      "name": "HANGUL LETTER SSANGNIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3165.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅦ",
+      "code": "U+3166",
+      "name": "HANGUL LETTER NIEUN-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3166.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅧ",
+      "code": "U+3167",
+      "name": "HANGUL LETTER NIEUN-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3167.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅨ",
+      "code": "U+3168",
+      "name": "HANGUL LETTER NIEUN-PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3168.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅩ",
+      "code": "U+3169",
+      "name": "HANGUL LETTER RIEUL-KIYEOK-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3169.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅪ",
+      "code": "U+316A",
+      "name": "HANGUL LETTER RIEUL-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/316A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅫ",
+      "code": "U+316B",
+      "name": "HANGUL LETTER RIEUL-PIEUP-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/316B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅬ",
+      "code": "U+316C",
+      "name": "HANGUL LETTER RIEUL-PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/316C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅭ",
+      "code": "U+316D",
+      "name": "HANGUL LETTER RIEUL-YEORINHIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/316D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅮ",
+      "code": "U+316E",
+      "name": "HANGUL LETTER MIEUM-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/316E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅯ",
+      "code": "U+316F",
+      "name": "HANGUL LETTER MIEUM-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/316F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅰ",
+      "code": "U+3170",
+      "name": "HANGUL LETTER MIEUM-PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3170.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅱ",
+      "code": "U+3171",
+      "name": "HANGUL LETTER KAPYEOUNMIEUM",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3171.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅲ",
+      "code": "U+3172",
+      "name": "HANGUL LETTER PIEUP-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3172.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅳ",
+      "code": "U+3173",
+      "name": "HANGUL LETTER PIEUP-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3173.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅴ",
+      "code": "U+3174",
+      "name": "HANGUL LETTER PIEUP-SIOS-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3174.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅵ",
+      "code": "U+3175",
+      "name": "HANGUL LETTER PIEUP-SIOS-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3175.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅶ",
+      "code": "U+3176",
+      "name": "HANGUL LETTER PIEUP-CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3176.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅷ",
+      "code": "U+3177",
+      "name": "HANGUL LETTER PIEUP-THIEUTH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3177.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅸ",
+      "code": "U+3178",
+      "name": "HANGUL LETTER KAPYEOUNPIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3178.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅹ",
+      "code": "U+3179",
+      "name": "HANGUL LETTER KAPYEOUNSSANGPIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3179.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅺ",
+      "code": "U+317A",
+      "name": "HANGUL LETTER SIOS-KIYEOK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/317A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅻ",
+      "code": "U+317B",
+      "name": "HANGUL LETTER SIOS-NIEUN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/317B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅼ",
+      "code": "U+317C",
+      "name": "HANGUL LETTER SIOS-TIKEUT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/317C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅽ",
+      "code": "U+317D",
+      "name": "HANGUL LETTER SIOS-PIEUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/317D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅾ",
+      "code": "U+317E",
+      "name": "HANGUL LETTER SIOS-CIEUC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/317E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㅿ",
+      "code": "U+317F",
+      "name": "HANGUL LETTER PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/317F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆀ",
+      "code": "U+3180",
+      "name": "HANGUL LETTER SSANGIEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3180.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆁ",
+      "code": "U+3181",
+      "name": "HANGUL LETTER YESIEUNG",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3181.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆂ",
+      "code": "U+3182",
+      "name": "HANGUL LETTER YESIEUNG-SIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3182.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆃ",
+      "code": "U+3183",
+      "name": "HANGUL LETTER YESIEUNG-PANSIOS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3183.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆄ",
+      "code": "U+3184",
+      "name": "HANGUL LETTER KAPYEOUNPHIEUPH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3184.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆅ",
+      "code": "U+3185",
+      "name": "HANGUL LETTER SSANGHIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3185.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆆ",
+      "code": "U+3186",
+      "name": "HANGUL LETTER YEORINHIEUH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3186.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆇ",
+      "code": "U+3187",
+      "name": "HANGUL LETTER YO-YA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3187.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆈ",
+      "code": "U+3188",
+      "name": "HANGUL LETTER YO-YAE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3188.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆉ",
+      "code": "U+3189",
+      "name": "HANGUL LETTER YO-I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/3189.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆊ",
+      "code": "U+318A",
+      "name": "HANGUL LETTER YU-YEO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/318A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆋ",
+      "code": "U+318B",
+      "name": "HANGUL LETTER YU-YE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/318B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆌ",
+      "code": "U+318C",
+      "name": "HANGUL LETTER YU-I",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/318C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆍ",
+      "code": "U+318D",
+      "name": "HANGUL LETTER ARAEA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/318D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "ㆎ",
+      "code": "U+318E",
+      "name": "HANGUL LETTER ARAEAE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Hangul"
+      },
+      "scripts": [
+        "Hangul"
+      ],
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": "images/symbols/318E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+318F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Hangul Compatibility Jamo",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6671 @@
+{
+  "block": "Braille Patterns",
+  "start": "U+2800",
+  "end": "U+28FF",
+  "version": "18.0.0",
+  "record_count": 256,
+  "assigned_count": 256,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "⠀",
+      "code": "U+2800",
+      "name": "BRAILLE PATTERN BLANK",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2800.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠁",
+      "code": "U+2801",
+      "name": "BRAILLE PATTERN DOTS-1",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2801.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠂",
+      "code": "U+2802",
+      "name": "BRAILLE PATTERN DOTS-2",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2802.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠃",
+      "code": "U+2803",
+      "name": "BRAILLE PATTERN DOTS-12",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2803.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠄",
+      "code": "U+2804",
+      "name": "BRAILLE PATTERN DOTS-3",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2804.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠅",
+      "code": "U+2805",
+      "name": "BRAILLE PATTERN DOTS-13",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2805.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠆",
+      "code": "U+2806",
+      "name": "BRAILLE PATTERN DOTS-23",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2806.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠇",
+      "code": "U+2807",
+      "name": "BRAILLE PATTERN DOTS-123",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2807.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠈",
+      "code": "U+2808",
+      "name": "BRAILLE PATTERN DOTS-4",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2808.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠉",
+      "code": "U+2809",
+      "name": "BRAILLE PATTERN DOTS-14",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2809.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠊",
+      "code": "U+280A",
+      "name": "BRAILLE PATTERN DOTS-24",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/280A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠋",
+      "code": "U+280B",
+      "name": "BRAILLE PATTERN DOTS-124",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/280B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠌",
+      "code": "U+280C",
+      "name": "BRAILLE PATTERN DOTS-34",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/280C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠍",
+      "code": "U+280D",
+      "name": "BRAILLE PATTERN DOTS-134",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/280D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠎",
+      "code": "U+280E",
+      "name": "BRAILLE PATTERN DOTS-234",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/280E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠏",
+      "code": "U+280F",
+      "name": "BRAILLE PATTERN DOTS-1234",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/280F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠐",
+      "code": "U+2810",
+      "name": "BRAILLE PATTERN DOTS-5",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2810.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠑",
+      "code": "U+2811",
+      "name": "BRAILLE PATTERN DOTS-15",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2811.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠒",
+      "code": "U+2812",
+      "name": "BRAILLE PATTERN DOTS-25",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2812.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠓",
+      "code": "U+2813",
+      "name": "BRAILLE PATTERN DOTS-125",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2813.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠔",
+      "code": "U+2814",
+      "name": "BRAILLE PATTERN DOTS-35",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2814.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠕",
+      "code": "U+2815",
+      "name": "BRAILLE PATTERN DOTS-135",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2815.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠖",
+      "code": "U+2816",
+      "name": "BRAILLE PATTERN DOTS-235",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2816.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠗",
+      "code": "U+2817",
+      "name": "BRAILLE PATTERN DOTS-1235",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2817.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠘",
+      "code": "U+2818",
+      "name": "BRAILLE PATTERN DOTS-45",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2818.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠙",
+      "code": "U+2819",
+      "name": "BRAILLE PATTERN DOTS-145",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2819.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠚",
+      "code": "U+281A",
+      "name": "BRAILLE PATTERN DOTS-245",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/281A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠛",
+      "code": "U+281B",
+      "name": "BRAILLE PATTERN DOTS-1245",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/281B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠜",
+      "code": "U+281C",
+      "name": "BRAILLE PATTERN DOTS-345",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/281C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠝",
+      "code": "U+281D",
+      "name": "BRAILLE PATTERN DOTS-1345",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/281D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠞",
+      "code": "U+281E",
+      "name": "BRAILLE PATTERN DOTS-2345",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/281E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠟",
+      "code": "U+281F",
+      "name": "BRAILLE PATTERN DOTS-12345",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/281F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠠",
+      "code": "U+2820",
+      "name": "BRAILLE PATTERN DOTS-6",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2820.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠡",
+      "code": "U+2821",
+      "name": "BRAILLE PATTERN DOTS-16",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2821.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠢",
+      "code": "U+2822",
+      "name": "BRAILLE PATTERN DOTS-26",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2822.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠣",
+      "code": "U+2823",
+      "name": "BRAILLE PATTERN DOTS-126",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2823.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠤",
+      "code": "U+2824",
+      "name": "BRAILLE PATTERN DOTS-36",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2824.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠥",
+      "code": "U+2825",
+      "name": "BRAILLE PATTERN DOTS-136",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2825.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠦",
+      "code": "U+2826",
+      "name": "BRAILLE PATTERN DOTS-236",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2826.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠧",
+      "code": "U+2827",
+      "name": "BRAILLE PATTERN DOTS-1236",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2827.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠨",
+      "code": "U+2828",
+      "name": "BRAILLE PATTERN DOTS-46",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2828.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠩",
+      "code": "U+2829",
+      "name": "BRAILLE PATTERN DOTS-146",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2829.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠪",
+      "code": "U+282A",
+      "name": "BRAILLE PATTERN DOTS-246",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/282A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠫",
+      "code": "U+282B",
+      "name": "BRAILLE PATTERN DOTS-1246",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/282B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠬",
+      "code": "U+282C",
+      "name": "BRAILLE PATTERN DOTS-346",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/282C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠭",
+      "code": "U+282D",
+      "name": "BRAILLE PATTERN DOTS-1346",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/282D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠮",
+      "code": "U+282E",
+      "name": "BRAILLE PATTERN DOTS-2346",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/282E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠯",
+      "code": "U+282F",
+      "name": "BRAILLE PATTERN DOTS-12346",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/282F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠰",
+      "code": "U+2830",
+      "name": "BRAILLE PATTERN DOTS-56",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2830.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠱",
+      "code": "U+2831",
+      "name": "BRAILLE PATTERN DOTS-156",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2831.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠲",
+      "code": "U+2832",
+      "name": "BRAILLE PATTERN DOTS-256",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2832.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠳",
+      "code": "U+2833",
+      "name": "BRAILLE PATTERN DOTS-1256",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2833.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠴",
+      "code": "U+2834",
+      "name": "BRAILLE PATTERN DOTS-356",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2834.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠵",
+      "code": "U+2835",
+      "name": "BRAILLE PATTERN DOTS-1356",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2835.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠶",
+      "code": "U+2836",
+      "name": "BRAILLE PATTERN DOTS-2356",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2836.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠷",
+      "code": "U+2837",
+      "name": "BRAILLE PATTERN DOTS-12356",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2837.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠸",
+      "code": "U+2838",
+      "name": "BRAILLE PATTERN DOTS-456",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2838.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠹",
+      "code": "U+2839",
+      "name": "BRAILLE PATTERN DOTS-1456",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2839.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠺",
+      "code": "U+283A",
+      "name": "BRAILLE PATTERN DOTS-2456",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/283A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠻",
+      "code": "U+283B",
+      "name": "BRAILLE PATTERN DOTS-12456",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/283B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠼",
+      "code": "U+283C",
+      "name": "BRAILLE PATTERN DOTS-3456",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/283C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠽",
+      "code": "U+283D",
+      "name": "BRAILLE PATTERN DOTS-13456",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/283D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠾",
+      "code": "U+283E",
+      "name": "BRAILLE PATTERN DOTS-23456",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/283E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⠿",
+      "code": "U+283F",
+      "name": "BRAILLE PATTERN DOTS-123456",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/283F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡀",
+      "code": "U+2840",
+      "name": "BRAILLE PATTERN DOTS-7",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2840.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡁",
+      "code": "U+2841",
+      "name": "BRAILLE PATTERN DOTS-17",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2841.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡂",
+      "code": "U+2842",
+      "name": "BRAILLE PATTERN DOTS-27",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2842.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡃",
+      "code": "U+2843",
+      "name": "BRAILLE PATTERN DOTS-127",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2843.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡄",
+      "code": "U+2844",
+      "name": "BRAILLE PATTERN DOTS-37",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2844.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡅",
+      "code": "U+2845",
+      "name": "BRAILLE PATTERN DOTS-137",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2845.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡆",
+      "code": "U+2846",
+      "name": "BRAILLE PATTERN DOTS-237",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2846.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡇",
+      "code": "U+2847",
+      "name": "BRAILLE PATTERN DOTS-1237",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2847.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡈",
+      "code": "U+2848",
+      "name": "BRAILLE PATTERN DOTS-47",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2848.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡉",
+      "code": "U+2849",
+      "name": "BRAILLE PATTERN DOTS-147",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2849.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡊",
+      "code": "U+284A",
+      "name": "BRAILLE PATTERN DOTS-247",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/284A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡋",
+      "code": "U+284B",
+      "name": "BRAILLE PATTERN DOTS-1247",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/284B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡌",
+      "code": "U+284C",
+      "name": "BRAILLE PATTERN DOTS-347",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/284C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡍",
+      "code": "U+284D",
+      "name": "BRAILLE PATTERN DOTS-1347",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/284D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡎",
+      "code": "U+284E",
+      "name": "BRAILLE PATTERN DOTS-2347",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/284E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡏",
+      "code": "U+284F",
+      "name": "BRAILLE PATTERN DOTS-12347",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/284F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡐",
+      "code": "U+2850",
+      "name": "BRAILLE PATTERN DOTS-57",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2850.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡑",
+      "code": "U+2851",
+      "name": "BRAILLE PATTERN DOTS-157",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2851.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡒",
+      "code": "U+2852",
+      "name": "BRAILLE PATTERN DOTS-257",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2852.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡓",
+      "code": "U+2853",
+      "name": "BRAILLE PATTERN DOTS-1257",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2853.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡔",
+      "code": "U+2854",
+      "name": "BRAILLE PATTERN DOTS-357",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2854.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡕",
+      "code": "U+2855",
+      "name": "BRAILLE PATTERN DOTS-1357",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2855.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡖",
+      "code": "U+2856",
+      "name": "BRAILLE PATTERN DOTS-2357",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2856.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡗",
+      "code": "U+2857",
+      "name": "BRAILLE PATTERN DOTS-12357",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2857.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡘",
+      "code": "U+2858",
+      "name": "BRAILLE PATTERN DOTS-457",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2858.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡙",
+      "code": "U+2859",
+      "name": "BRAILLE PATTERN DOTS-1457",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2859.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡚",
+      "code": "U+285A",
+      "name": "BRAILLE PATTERN DOTS-2457",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/285A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡛",
+      "code": "U+285B",
+      "name": "BRAILLE PATTERN DOTS-12457",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/285B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡜",
+      "code": "U+285C",
+      "name": "BRAILLE PATTERN DOTS-3457",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/285C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡝",
+      "code": "U+285D",
+      "name": "BRAILLE PATTERN DOTS-13457",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/285D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡞",
+      "code": "U+285E",
+      "name": "BRAILLE PATTERN DOTS-23457",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/285E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡟",
+      "code": "U+285F",
+      "name": "BRAILLE PATTERN DOTS-123457",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/285F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡠",
+      "code": "U+2860",
+      "name": "BRAILLE PATTERN DOTS-67",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2860.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡡",
+      "code": "U+2861",
+      "name": "BRAILLE PATTERN DOTS-167",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2861.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡢",
+      "code": "U+2862",
+      "name": "BRAILLE PATTERN DOTS-267",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2862.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡣",
+      "code": "U+2863",
+      "name": "BRAILLE PATTERN DOTS-1267",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2863.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡤",
+      "code": "U+2864",
+      "name": "BRAILLE PATTERN DOTS-367",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2864.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡥",
+      "code": "U+2865",
+      "name": "BRAILLE PATTERN DOTS-1367",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2865.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡦",
+      "code": "U+2866",
+      "name": "BRAILLE PATTERN DOTS-2367",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2866.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡧",
+      "code": "U+2867",
+      "name": "BRAILLE PATTERN DOTS-12367",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2867.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡨",
+      "code": "U+2868",
+      "name": "BRAILLE PATTERN DOTS-467",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2868.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡩",
+      "code": "U+2869",
+      "name": "BRAILLE PATTERN DOTS-1467",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2869.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡪",
+      "code": "U+286A",
+      "name": "BRAILLE PATTERN DOTS-2467",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/286A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡫",
+      "code": "U+286B",
+      "name": "BRAILLE PATTERN DOTS-12467",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/286B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡬",
+      "code": "U+286C",
+      "name": "BRAILLE PATTERN DOTS-3467",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/286C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡭",
+      "code": "U+286D",
+      "name": "BRAILLE PATTERN DOTS-13467",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/286D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡮",
+      "code": "U+286E",
+      "name": "BRAILLE PATTERN DOTS-23467",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/286E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡯",
+      "code": "U+286F",
+      "name": "BRAILLE PATTERN DOTS-123467",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/286F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡰",
+      "code": "U+2870",
+      "name": "BRAILLE PATTERN DOTS-567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2870.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡱",
+      "code": "U+2871",
+      "name": "BRAILLE PATTERN DOTS-1567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2871.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡲",
+      "code": "U+2872",
+      "name": "BRAILLE PATTERN DOTS-2567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2872.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡳",
+      "code": "U+2873",
+      "name": "BRAILLE PATTERN DOTS-12567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2873.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡴",
+      "code": "U+2874",
+      "name": "BRAILLE PATTERN DOTS-3567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2874.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡵",
+      "code": "U+2875",
+      "name": "BRAILLE PATTERN DOTS-13567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2875.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡶",
+      "code": "U+2876",
+      "name": "BRAILLE PATTERN DOTS-23567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2876.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡷",
+      "code": "U+2877",
+      "name": "BRAILLE PATTERN DOTS-123567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2877.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡸",
+      "code": "U+2878",
+      "name": "BRAILLE PATTERN DOTS-4567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2878.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡹",
+      "code": "U+2879",
+      "name": "BRAILLE PATTERN DOTS-14567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2879.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡺",
+      "code": "U+287A",
+      "name": "BRAILLE PATTERN DOTS-24567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/287A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡻",
+      "code": "U+287B",
+      "name": "BRAILLE PATTERN DOTS-124567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/287B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡼",
+      "code": "U+287C",
+      "name": "BRAILLE PATTERN DOTS-34567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/287C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡽",
+      "code": "U+287D",
+      "name": "BRAILLE PATTERN DOTS-134567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/287D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡾",
+      "code": "U+287E",
+      "name": "BRAILLE PATTERN DOTS-234567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/287E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⡿",
+      "code": "U+287F",
+      "name": "BRAILLE PATTERN DOTS-1234567",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/287F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢀",
+      "code": "U+2880",
+      "name": "BRAILLE PATTERN DOTS-8",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2880.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢁",
+      "code": "U+2881",
+      "name": "BRAILLE PATTERN DOTS-18",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2881.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢂",
+      "code": "U+2882",
+      "name": "BRAILLE PATTERN DOTS-28",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2882.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢃",
+      "code": "U+2883",
+      "name": "BRAILLE PATTERN DOTS-128",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2883.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢄",
+      "code": "U+2884",
+      "name": "BRAILLE PATTERN DOTS-38",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2884.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢅",
+      "code": "U+2885",
+      "name": "BRAILLE PATTERN DOTS-138",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2885.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢆",
+      "code": "U+2886",
+      "name": "BRAILLE PATTERN DOTS-238",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2886.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢇",
+      "code": "U+2887",
+      "name": "BRAILLE PATTERN DOTS-1238",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2887.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢈",
+      "code": "U+2888",
+      "name": "BRAILLE PATTERN DOTS-48",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2888.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢉",
+      "code": "U+2889",
+      "name": "BRAILLE PATTERN DOTS-148",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2889.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢊",
+      "code": "U+288A",
+      "name": "BRAILLE PATTERN DOTS-248",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/288A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢋",
+      "code": "U+288B",
+      "name": "BRAILLE PATTERN DOTS-1248",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/288B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢌",
+      "code": "U+288C",
+      "name": "BRAILLE PATTERN DOTS-348",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/288C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢍",
+      "code": "U+288D",
+      "name": "BRAILLE PATTERN DOTS-1348",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/288D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢎",
+      "code": "U+288E",
+      "name": "BRAILLE PATTERN DOTS-2348",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/288E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢏",
+      "code": "U+288F",
+      "name": "BRAILLE PATTERN DOTS-12348",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/288F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢐",
+      "code": "U+2890",
+      "name": "BRAILLE PATTERN DOTS-58",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2890.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢑",
+      "code": "U+2891",
+      "name": "BRAILLE PATTERN DOTS-158",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2891.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢒",
+      "code": "U+2892",
+      "name": "BRAILLE PATTERN DOTS-258",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2892.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢓",
+      "code": "U+2893",
+      "name": "BRAILLE PATTERN DOTS-1258",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2893.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢔",
+      "code": "U+2894",
+      "name": "BRAILLE PATTERN DOTS-358",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2894.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢕",
+      "code": "U+2895",
+      "name": "BRAILLE PATTERN DOTS-1358",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2895.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢖",
+      "code": "U+2896",
+      "name": "BRAILLE PATTERN DOTS-2358",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2896.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢗",
+      "code": "U+2897",
+      "name": "BRAILLE PATTERN DOTS-12358",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2897.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢘",
+      "code": "U+2898",
+      "name": "BRAILLE PATTERN DOTS-458",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2898.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢙",
+      "code": "U+2899",
+      "name": "BRAILLE PATTERN DOTS-1458",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/2899.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢚",
+      "code": "U+289A",
+      "name": "BRAILLE PATTERN DOTS-2458",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/289A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢛",
+      "code": "U+289B",
+      "name": "BRAILLE PATTERN DOTS-12458",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/289B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢜",
+      "code": "U+289C",
+      "name": "BRAILLE PATTERN DOTS-3458",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/289C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢝",
+      "code": "U+289D",
+      "name": "BRAILLE PATTERN DOTS-13458",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/289D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢞",
+      "code": "U+289E",
+      "name": "BRAILLE PATTERN DOTS-23458",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/289E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢟",
+      "code": "U+289F",
+      "name": "BRAILLE PATTERN DOTS-123458",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/289F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢠",
+      "code": "U+28A0",
+      "name": "BRAILLE PATTERN DOTS-68",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢡",
+      "code": "U+28A1",
+      "name": "BRAILLE PATTERN DOTS-168",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢢",
+      "code": "U+28A2",
+      "name": "BRAILLE PATTERN DOTS-268",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢣",
+      "code": "U+28A3",
+      "name": "BRAILLE PATTERN DOTS-1268",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢤",
+      "code": "U+28A4",
+      "name": "BRAILLE PATTERN DOTS-368",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢥",
+      "code": "U+28A5",
+      "name": "BRAILLE PATTERN DOTS-1368",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢦",
+      "code": "U+28A6",
+      "name": "BRAILLE PATTERN DOTS-2368",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢧",
+      "code": "U+28A7",
+      "name": "BRAILLE PATTERN DOTS-12368",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢨",
+      "code": "U+28A8",
+      "name": "BRAILLE PATTERN DOTS-468",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢩",
+      "code": "U+28A9",
+      "name": "BRAILLE PATTERN DOTS-1468",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28A9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢪",
+      "code": "U+28AA",
+      "name": "BRAILLE PATTERN DOTS-2468",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28AA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢫",
+      "code": "U+28AB",
+      "name": "BRAILLE PATTERN DOTS-12468",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28AB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢬",
+      "code": "U+28AC",
+      "name": "BRAILLE PATTERN DOTS-3468",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28AC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢭",
+      "code": "U+28AD",
+      "name": "BRAILLE PATTERN DOTS-13468",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28AD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢮",
+      "code": "U+28AE",
+      "name": "BRAILLE PATTERN DOTS-23468",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28AE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢯",
+      "code": "U+28AF",
+      "name": "BRAILLE PATTERN DOTS-123468",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28AF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢰",
+      "code": "U+28B0",
+      "name": "BRAILLE PATTERN DOTS-568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢱",
+      "code": "U+28B1",
+      "name": "BRAILLE PATTERN DOTS-1568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢲",
+      "code": "U+28B2",
+      "name": "BRAILLE PATTERN DOTS-2568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢳",
+      "code": "U+28B3",
+      "name": "BRAILLE PATTERN DOTS-12568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢴",
+      "code": "U+28B4",
+      "name": "BRAILLE PATTERN DOTS-3568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢵",
+      "code": "U+28B5",
+      "name": "BRAILLE PATTERN DOTS-13568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢶",
+      "code": "U+28B6",
+      "name": "BRAILLE PATTERN DOTS-23568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢷",
+      "code": "U+28B7",
+      "name": "BRAILLE PATTERN DOTS-123568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢸",
+      "code": "U+28B8",
+      "name": "BRAILLE PATTERN DOTS-4568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢹",
+      "code": "U+28B9",
+      "name": "BRAILLE PATTERN DOTS-14568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28B9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢺",
+      "code": "U+28BA",
+      "name": "BRAILLE PATTERN DOTS-24568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28BA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢻",
+      "code": "U+28BB",
+      "name": "BRAILLE PATTERN DOTS-124568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28BB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢼",
+      "code": "U+28BC",
+      "name": "BRAILLE PATTERN DOTS-34568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28BC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢽",
+      "code": "U+28BD",
+      "name": "BRAILLE PATTERN DOTS-134568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28BD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢾",
+      "code": "U+28BE",
+      "name": "BRAILLE PATTERN DOTS-234568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28BE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⢿",
+      "code": "U+28BF",
+      "name": "BRAILLE PATTERN DOTS-1234568",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28BF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣀",
+      "code": "U+28C0",
+      "name": "BRAILLE PATTERN DOTS-78",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣁",
+      "code": "U+28C1",
+      "name": "BRAILLE PATTERN DOTS-178",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣂",
+      "code": "U+28C2",
+      "name": "BRAILLE PATTERN DOTS-278",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣃",
+      "code": "U+28C3",
+      "name": "BRAILLE PATTERN DOTS-1278",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣄",
+      "code": "U+28C4",
+      "name": "BRAILLE PATTERN DOTS-378",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣅",
+      "code": "U+28C5",
+      "name": "BRAILLE PATTERN DOTS-1378",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣆",
+      "code": "U+28C6",
+      "name": "BRAILLE PATTERN DOTS-2378",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣇",
+      "code": "U+28C7",
+      "name": "BRAILLE PATTERN DOTS-12378",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣈",
+      "code": "U+28C8",
+      "name": "BRAILLE PATTERN DOTS-478",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣉",
+      "code": "U+28C9",
+      "name": "BRAILLE PATTERN DOTS-1478",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28C9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣊",
+      "code": "U+28CA",
+      "name": "BRAILLE PATTERN DOTS-2478",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28CA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣋",
+      "code": "U+28CB",
+      "name": "BRAILLE PATTERN DOTS-12478",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28CB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣌",
+      "code": "U+28CC",
+      "name": "BRAILLE PATTERN DOTS-3478",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28CC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣍",
+      "code": "U+28CD",
+      "name": "BRAILLE PATTERN DOTS-13478",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28CD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣎",
+      "code": "U+28CE",
+      "name": "BRAILLE PATTERN DOTS-23478",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28CE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣏",
+      "code": "U+28CF",
+      "name": "BRAILLE PATTERN DOTS-123478",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28CF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣐",
+      "code": "U+28D0",
+      "name": "BRAILLE PATTERN DOTS-578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣑",
+      "code": "U+28D1",
+      "name": "BRAILLE PATTERN DOTS-1578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣒",
+      "code": "U+28D2",
+      "name": "BRAILLE PATTERN DOTS-2578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣓",
+      "code": "U+28D3",
+      "name": "BRAILLE PATTERN DOTS-12578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣔",
+      "code": "U+28D4",
+      "name": "BRAILLE PATTERN DOTS-3578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣕",
+      "code": "U+28D5",
+      "name": "BRAILLE PATTERN DOTS-13578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣖",
+      "code": "U+28D6",
+      "name": "BRAILLE PATTERN DOTS-23578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣗",
+      "code": "U+28D7",
+      "name": "BRAILLE PATTERN DOTS-123578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣘",
+      "code": "U+28D8",
+      "name": "BRAILLE PATTERN DOTS-4578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣙",
+      "code": "U+28D9",
+      "name": "BRAILLE PATTERN DOTS-14578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28D9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣚",
+      "code": "U+28DA",
+      "name": "BRAILLE PATTERN DOTS-24578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28DA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣛",
+      "code": "U+28DB",
+      "name": "BRAILLE PATTERN DOTS-124578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28DB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣜",
+      "code": "U+28DC",
+      "name": "BRAILLE PATTERN DOTS-34578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28DC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣝",
+      "code": "U+28DD",
+      "name": "BRAILLE PATTERN DOTS-134578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28DD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣞",
+      "code": "U+28DE",
+      "name": "BRAILLE PATTERN DOTS-234578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28DE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣟",
+      "code": "U+28DF",
+      "name": "BRAILLE PATTERN DOTS-1234578",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28DF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣠",
+      "code": "U+28E0",
+      "name": "BRAILLE PATTERN DOTS-678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣡",
+      "code": "U+28E1",
+      "name": "BRAILLE PATTERN DOTS-1678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣢",
+      "code": "U+28E2",
+      "name": "BRAILLE PATTERN DOTS-2678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣣",
+      "code": "U+28E3",
+      "name": "BRAILLE PATTERN DOTS-12678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣤",
+      "code": "U+28E4",
+      "name": "BRAILLE PATTERN DOTS-3678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣥",
+      "code": "U+28E5",
+      "name": "BRAILLE PATTERN DOTS-13678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣦",
+      "code": "U+28E6",
+      "name": "BRAILLE PATTERN DOTS-23678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣧",
+      "code": "U+28E7",
+      "name": "BRAILLE PATTERN DOTS-123678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣨",
+      "code": "U+28E8",
+      "name": "BRAILLE PATTERN DOTS-4678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣩",
+      "code": "U+28E9",
+      "name": "BRAILLE PATTERN DOTS-14678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28E9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣪",
+      "code": "U+28EA",
+      "name": "BRAILLE PATTERN DOTS-24678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28EA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣫",
+      "code": "U+28EB",
+      "name": "BRAILLE PATTERN DOTS-124678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28EB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣬",
+      "code": "U+28EC",
+      "name": "BRAILLE PATTERN DOTS-34678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28EC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣭",
+      "code": "U+28ED",
+      "name": "BRAILLE PATTERN DOTS-134678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28ED.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣮",
+      "code": "U+28EE",
+      "name": "BRAILLE PATTERN DOTS-234678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28EE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣯",
+      "code": "U+28EF",
+      "name": "BRAILLE PATTERN DOTS-1234678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28EF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣰",
+      "code": "U+28F0",
+      "name": "BRAILLE PATTERN DOTS-5678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣱",
+      "code": "U+28F1",
+      "name": "BRAILLE PATTERN DOTS-15678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣲",
+      "code": "U+28F2",
+      "name": "BRAILLE PATTERN DOTS-25678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣳",
+      "code": "U+28F3",
+      "name": "BRAILLE PATTERN DOTS-125678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣴",
+      "code": "U+28F4",
+      "name": "BRAILLE PATTERN DOTS-35678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣵",
+      "code": "U+28F5",
+      "name": "BRAILLE PATTERN DOTS-135678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣶",
+      "code": "U+28F6",
+      "name": "BRAILLE PATTERN DOTS-235678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣷",
+      "code": "U+28F7",
+      "name": "BRAILLE PATTERN DOTS-1235678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣸",
+      "code": "U+28F8",
+      "name": "BRAILLE PATTERN DOTS-45678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣹",
+      "code": "U+28F9",
+      "name": "BRAILLE PATTERN DOTS-145678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28F9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣺",
+      "code": "U+28FA",
+      "name": "BRAILLE PATTERN DOTS-245678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28FA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣻",
+      "code": "U+28FB",
+      "name": "BRAILLE PATTERN DOTS-1245678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28FB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣼",
+      "code": "U+28FC",
+      "name": "BRAILLE PATTERN DOTS-345678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28FC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣽",
+      "code": "U+28FD",
+      "name": "BRAILLE PATTERN DOTS-1345678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28FD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣾",
+      "code": "U+28FE",
+      "name": "BRAILLE PATTERN DOTS-2345678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28FE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⣿",
+      "code": "U+28FF",
+      "name": "BRAILLE PATTERN DOTS-12345678",
+      "aliases": [],
+      "added_on": "Unicode 3.0",
+      "category": {
+        "general": "So",
+        "browsing": "Symbols"
+      },
+      "scripts": [
+        "Braille"
+      ],
+      "block": "Braille Patterns",
+      "detail": "Other symbol.",
+      "image": "images/symbols/28FF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

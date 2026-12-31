@@ -1,0 +1,6445 @@
+{
+  "block": "Arabic Mathematical Alphabetic Symbols",
+  "start": "U+1EE00",
+  "end": "U+1EEFF",
+  "version": "18.0.0",
+  "record_count": 256,
+  "assigned_count": 143,
+  "private_use_count": 0,
+  "unassigned_count": 113,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "𞸀",
+      "code": "U+1EE00",
+      "name": "ARABIC MATHEMATICAL ALEF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸁",
+      "code": "U+1EE01",
+      "name": "ARABIC MATHEMATICAL BEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸂",
+      "code": "U+1EE02",
+      "name": "ARABIC MATHEMATICAL JEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸃",
+      "code": "U+1EE03",
+      "name": "ARABIC MATHEMATICAL DAL",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE04",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸅",
+      "code": "U+1EE05",
+      "name": "ARABIC MATHEMATICAL WAW",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸆",
+      "code": "U+1EE06",
+      "name": "ARABIC MATHEMATICAL ZAIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸇",
+      "code": "U+1EE07",
+      "name": "ARABIC MATHEMATICAL HAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸈",
+      "code": "U+1EE08",
+      "name": "ARABIC MATHEMATICAL TAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸉",
+      "code": "U+1EE09",
+      "name": "ARABIC MATHEMATICAL YEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸊",
+      "code": "U+1EE0A",
+      "name": "ARABIC MATHEMATICAL KAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸋",
+      "code": "U+1EE0B",
+      "name": "ARABIC MATHEMATICAL LAM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸌",
+      "code": "U+1EE0C",
+      "name": "ARABIC MATHEMATICAL MEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸍",
+      "code": "U+1EE0D",
+      "name": "ARABIC MATHEMATICAL NOON",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸎",
+      "code": "U+1EE0E",
+      "name": "ARABIC MATHEMATICAL SEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸏",
+      "code": "U+1EE0F",
+      "name": "ARABIC MATHEMATICAL AIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸐",
+      "code": "U+1EE10",
+      "name": "ARABIC MATHEMATICAL FEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸑",
+      "code": "U+1EE11",
+      "name": "ARABIC MATHEMATICAL SAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸒",
+      "code": "U+1EE12",
+      "name": "ARABIC MATHEMATICAL QAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸓",
+      "code": "U+1EE13",
+      "name": "ARABIC MATHEMATICAL REH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸔",
+      "code": "U+1EE14",
+      "name": "ARABIC MATHEMATICAL SHEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸕",
+      "code": "U+1EE15",
+      "name": "ARABIC MATHEMATICAL TEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸖",
+      "code": "U+1EE16",
+      "name": "ARABIC MATHEMATICAL THEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸗",
+      "code": "U+1EE17",
+      "name": "ARABIC MATHEMATICAL KHAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸘",
+      "code": "U+1EE18",
+      "name": "ARABIC MATHEMATICAL THAL",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸙",
+      "code": "U+1EE19",
+      "name": "ARABIC MATHEMATICAL DAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸚",
+      "code": "U+1EE1A",
+      "name": "ARABIC MATHEMATICAL ZAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸛",
+      "code": "U+1EE1B",
+      "name": "ARABIC MATHEMATICAL GHAIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸜",
+      "code": "U+1EE1C",
+      "name": "ARABIC MATHEMATICAL DOTLESS BEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸝",
+      "code": "U+1EE1D",
+      "name": "ARABIC MATHEMATICAL DOTLESS NOON",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸞",
+      "code": "U+1EE1E",
+      "name": "ARABIC MATHEMATICAL DOTLESS FEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸟",
+      "code": "U+1EE1F",
+      "name": "ARABIC MATHEMATICAL DOTLESS QAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE20",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸡",
+      "code": "U+1EE21",
+      "name": "ARABIC MATHEMATICAL INITIAL BEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸢",
+      "code": "U+1EE22",
+      "name": "ARABIC MATHEMATICAL INITIAL JEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE23",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸤",
+      "code": "U+1EE24",
+      "name": "ARABIC MATHEMATICAL INITIAL HEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE25",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE26",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸧",
+      "code": "U+1EE27",
+      "name": "ARABIC MATHEMATICAL INITIAL HAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE28",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸩",
+      "code": "U+1EE29",
+      "name": "ARABIC MATHEMATICAL INITIAL YEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸪",
+      "code": "U+1EE2A",
+      "name": "ARABIC MATHEMATICAL INITIAL KAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸫",
+      "code": "U+1EE2B",
+      "name": "ARABIC MATHEMATICAL INITIAL LAM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸬",
+      "code": "U+1EE2C",
+      "name": "ARABIC MATHEMATICAL INITIAL MEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸭",
+      "code": "U+1EE2D",
+      "name": "ARABIC MATHEMATICAL INITIAL NOON",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸮",
+      "code": "U+1EE2E",
+      "name": "ARABIC MATHEMATICAL INITIAL SEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸯",
+      "code": "U+1EE2F",
+      "name": "ARABIC MATHEMATICAL INITIAL AIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸰",
+      "code": "U+1EE30",
+      "name": "ARABIC MATHEMATICAL INITIAL FEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸱",
+      "code": "U+1EE31",
+      "name": "ARABIC MATHEMATICAL INITIAL SAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸲",
+      "code": "U+1EE32",
+      "name": "ARABIC MATHEMATICAL INITIAL QAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE33",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸴",
+      "code": "U+1EE34",
+      "name": "ARABIC MATHEMATICAL INITIAL SHEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸵",
+      "code": "U+1EE35",
+      "name": "ARABIC MATHEMATICAL INITIAL TEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸶",
+      "code": "U+1EE36",
+      "name": "ARABIC MATHEMATICAL INITIAL THEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸷",
+      "code": "U+1EE37",
+      "name": "ARABIC MATHEMATICAL INITIAL KHAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE38",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸹",
+      "code": "U+1EE39",
+      "name": "ARABIC MATHEMATICAL INITIAL DAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE3A",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞸻",
+      "code": "U+1EE3B",
+      "name": "ARABIC MATHEMATICAL INITIAL GHAIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE3C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE3D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE3E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE3F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE40",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE41",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹂",
+      "code": "U+1EE42",
+      "name": "ARABIC MATHEMATICAL TAILED JEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE43",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE44",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE45",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE46",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹇",
+      "code": "U+1EE47",
+      "name": "ARABIC MATHEMATICAL TAILED HAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE48",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹉",
+      "code": "U+1EE49",
+      "name": "ARABIC MATHEMATICAL TAILED YEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE4A",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹋",
+      "code": "U+1EE4B",
+      "name": "ARABIC MATHEMATICAL TAILED LAM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE4C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹍",
+      "code": "U+1EE4D",
+      "name": "ARABIC MATHEMATICAL TAILED NOON",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹎",
+      "code": "U+1EE4E",
+      "name": "ARABIC MATHEMATICAL TAILED SEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹏",
+      "code": "U+1EE4F",
+      "name": "ARABIC MATHEMATICAL TAILED AIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE50",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹑",
+      "code": "U+1EE51",
+      "name": "ARABIC MATHEMATICAL TAILED SAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹒",
+      "code": "U+1EE52",
+      "name": "ARABIC MATHEMATICAL TAILED QAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE53",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹔",
+      "code": "U+1EE54",
+      "name": "ARABIC MATHEMATICAL TAILED SHEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE55",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE56",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹗",
+      "code": "U+1EE57",
+      "name": "ARABIC MATHEMATICAL TAILED KHAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE58",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹙",
+      "code": "U+1EE59",
+      "name": "ARABIC MATHEMATICAL TAILED DAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE5A",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹛",
+      "code": "U+1EE5B",
+      "name": "ARABIC MATHEMATICAL TAILED GHAIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE5C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹝",
+      "code": "U+1EE5D",
+      "name": "ARABIC MATHEMATICAL TAILED DOTLESS NOON",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE5E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹟",
+      "code": "U+1EE5F",
+      "name": "ARABIC MATHEMATICAL TAILED DOTLESS QAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE60",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹡",
+      "code": "U+1EE61",
+      "name": "ARABIC MATHEMATICAL STRETCHED BEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹢",
+      "code": "U+1EE62",
+      "name": "ARABIC MATHEMATICAL STRETCHED JEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE63",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹤",
+      "code": "U+1EE64",
+      "name": "ARABIC MATHEMATICAL STRETCHED HEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE65",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE66",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹧",
+      "code": "U+1EE67",
+      "name": "ARABIC MATHEMATICAL STRETCHED HAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹨",
+      "code": "U+1EE68",
+      "name": "ARABIC MATHEMATICAL STRETCHED TAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹩",
+      "code": "U+1EE69",
+      "name": "ARABIC MATHEMATICAL STRETCHED YEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹪",
+      "code": "U+1EE6A",
+      "name": "ARABIC MATHEMATICAL STRETCHED KAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE6B",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹬",
+      "code": "U+1EE6C",
+      "name": "ARABIC MATHEMATICAL STRETCHED MEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹭",
+      "code": "U+1EE6D",
+      "name": "ARABIC MATHEMATICAL STRETCHED NOON",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹮",
+      "code": "U+1EE6E",
+      "name": "ARABIC MATHEMATICAL STRETCHED SEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹯",
+      "code": "U+1EE6F",
+      "name": "ARABIC MATHEMATICAL STRETCHED AIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹰",
+      "code": "U+1EE70",
+      "name": "ARABIC MATHEMATICAL STRETCHED FEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹱",
+      "code": "U+1EE71",
+      "name": "ARABIC MATHEMATICAL STRETCHED SAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹲",
+      "code": "U+1EE72",
+      "name": "ARABIC MATHEMATICAL STRETCHED QAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE73",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹴",
+      "code": "U+1EE74",
+      "name": "ARABIC MATHEMATICAL STRETCHED SHEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹵",
+      "code": "U+1EE75",
+      "name": "ARABIC MATHEMATICAL STRETCHED TEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹶",
+      "code": "U+1EE76",
+      "name": "ARABIC MATHEMATICAL STRETCHED THEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹷",
+      "code": "U+1EE77",
+      "name": "ARABIC MATHEMATICAL STRETCHED KHAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE78",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹹",
+      "code": "U+1EE79",
+      "name": "ARABIC MATHEMATICAL STRETCHED DAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹺",
+      "code": "U+1EE7A",
+      "name": "ARABIC MATHEMATICAL STRETCHED ZAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹻",
+      "code": "U+1EE7B",
+      "name": "ARABIC MATHEMATICAL STRETCHED GHAIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹼",
+      "code": "U+1EE7C",
+      "name": "ARABIC MATHEMATICAL STRETCHED DOTLESS BEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE7D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞹾",
+      "code": "U+1EE7E",
+      "name": "ARABIC MATHEMATICAL STRETCHED DOTLESS FEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE7F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺀",
+      "code": "U+1EE80",
+      "name": "ARABIC MATHEMATICAL LOOPED ALEF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺁",
+      "code": "U+1EE81",
+      "name": "ARABIC MATHEMATICAL LOOPED BEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺂",
+      "code": "U+1EE82",
+      "name": "ARABIC MATHEMATICAL LOOPED JEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺃",
+      "code": "U+1EE83",
+      "name": "ARABIC MATHEMATICAL LOOPED DAL",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺄",
+      "code": "U+1EE84",
+      "name": "ARABIC MATHEMATICAL LOOPED HEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺅",
+      "code": "U+1EE85",
+      "name": "ARABIC MATHEMATICAL LOOPED WAW",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺆",
+      "code": "U+1EE86",
+      "name": "ARABIC MATHEMATICAL LOOPED ZAIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺇",
+      "code": "U+1EE87",
+      "name": "ARABIC MATHEMATICAL LOOPED HAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺈",
+      "code": "U+1EE88",
+      "name": "ARABIC MATHEMATICAL LOOPED TAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺉",
+      "code": "U+1EE89",
+      "name": "ARABIC MATHEMATICAL LOOPED YEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE8A",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺋",
+      "code": "U+1EE8B",
+      "name": "ARABIC MATHEMATICAL LOOPED LAM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺌",
+      "code": "U+1EE8C",
+      "name": "ARABIC MATHEMATICAL LOOPED MEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺍",
+      "code": "U+1EE8D",
+      "name": "ARABIC MATHEMATICAL LOOPED NOON",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺎",
+      "code": "U+1EE8E",
+      "name": "ARABIC MATHEMATICAL LOOPED SEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺏",
+      "code": "U+1EE8F",
+      "name": "ARABIC MATHEMATICAL LOOPED AIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺐",
+      "code": "U+1EE90",
+      "name": "ARABIC MATHEMATICAL LOOPED FEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺑",
+      "code": "U+1EE91",
+      "name": "ARABIC MATHEMATICAL LOOPED SAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺒",
+      "code": "U+1EE92",
+      "name": "ARABIC MATHEMATICAL LOOPED QAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺓",
+      "code": "U+1EE93",
+      "name": "ARABIC MATHEMATICAL LOOPED REH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺔",
+      "code": "U+1EE94",
+      "name": "ARABIC MATHEMATICAL LOOPED SHEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺕",
+      "code": "U+1EE95",
+      "name": "ARABIC MATHEMATICAL LOOPED TEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺖",
+      "code": "U+1EE96",
+      "name": "ARABIC MATHEMATICAL LOOPED THEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺗",
+      "code": "U+1EE97",
+      "name": "ARABIC MATHEMATICAL LOOPED KHAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺘",
+      "code": "U+1EE98",
+      "name": "ARABIC MATHEMATICAL LOOPED THAL",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺙",
+      "code": "U+1EE99",
+      "name": "ARABIC MATHEMATICAL LOOPED DAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺚",
+      "code": "U+1EE9A",
+      "name": "ARABIC MATHEMATICAL LOOPED ZAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺛",
+      "code": "U+1EE9B",
+      "name": "ARABIC MATHEMATICAL LOOPED GHAIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE9C",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE9D",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE9E",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EE9F",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEA0",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺡",
+      "code": "U+1EEA1",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK BEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺢",
+      "code": "U+1EEA2",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK JEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺣",
+      "code": "U+1EEA3",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK DAL",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEA4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺥",
+      "code": "U+1EEA5",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK WAW",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺦",
+      "code": "U+1EEA6",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK ZAIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺧",
+      "code": "U+1EEA7",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK HAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺨",
+      "code": "U+1EEA8",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK TAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺩",
+      "code": "U+1EEA9",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK YEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEAA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺫",
+      "code": "U+1EEAB",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK LAM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺬",
+      "code": "U+1EEAC",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK MEEM",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺭",
+      "code": "U+1EEAD",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK NOON",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺮",
+      "code": "U+1EEAE",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK SEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺯",
+      "code": "U+1EEAF",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK AIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺰",
+      "code": "U+1EEB0",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK FEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺱",
+      "code": "U+1EEB1",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK SAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺲",
+      "code": "U+1EEB2",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK QAF",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺳",
+      "code": "U+1EEB3",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK REH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺴",
+      "code": "U+1EEB4",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK SHEEN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺵",
+      "code": "U+1EEB5",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK TEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺶",
+      "code": "U+1EEB6",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK THEH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺷",
+      "code": "U+1EEB7",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK KHAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺸",
+      "code": "U+1EEB8",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK THAL",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺹",
+      "code": "U+1EEB9",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK DAD",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺺",
+      "code": "U+1EEBA",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK ZAH",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞺻",
+      "code": "U+1EEBB",
+      "name": "ARABIC MATHEMATICAL DOUBLE-STRUCK GHAIN",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Lo",
+        "browsing": "Arabic"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Other letter (ideograph or unclassified letter).",
+      "image": null,
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEBC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEBD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEBE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEBF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC0",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC1",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC2",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC3",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC7",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEC9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EECA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EECB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EECC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EECD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EECE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EECF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED0",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED1",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED2",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED3",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED7",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EED9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEDA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEDB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEDC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEDD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEDE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEDF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE0",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE1",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE2",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE3",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE7",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEE9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEEA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEEB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEEC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEED",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEEE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEEF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞻰",
+      "code": "U+1EEF0",
+      "name": "ARABIC MATHEMATICAL OPERATOR MEEM WITH HAH WITH TATWEEL",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Mathematical symbol.",
+      "image": "images/historic/1EEF0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "𞻱",
+      "code": "U+1EEF1",
+      "name": "ARABIC MATHEMATICAL OPERATOR HAH WITH DAL",
+      "aliases": [],
+      "added_on": "Unicode 6.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Arabic"
+      ],
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Mathematical symbol.",
+      "image": "images/historic/1EEF1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEF2",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEF3",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEF4",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEF5",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEF6",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEF7",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEF8",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEF9",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEFA",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEFB",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEFC",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEFD",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEFE",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": null,
+      "code": "U+1EEFF",
+      "name": null,
+      "aliases": [],
+      "added_on": null,
+      "category": {
+        "general": "Cn",
+        "browsing": "Unassigned"
+      },
+      "scripts": null,
+      "block": "Arabic Mathematical Alphabetic Symbols",
+      "detail": "Unassigned code point with no assigned character.",
+      "image": null,
+      "deprecated": false,
+      "type": "unassigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6671 @@
+{
+  "block": "Mathematical Operators",
+  "start": "U+2200",
+  "end": "U+22FF",
+  "version": "18.0.0",
+  "record_count": 256,
+  "assigned_count": 256,
+  "private_use_count": 0,
+  "unassigned_count": 0,
+  "noncharacter_count": 0,
+  "deprecated_count": 0,
+  "control_count": 0,
+  "characters": [
+    {
+      "character": "∀",
+      "code": "U+2200",
+      "name": "FOR ALL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2200.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∁",
+      "code": "U+2201",
+      "name": "COMPLEMENT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2201.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∂",
+      "code": "U+2202",
+      "name": "PARTIAL DIFFERENTIAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2202.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∃",
+      "code": "U+2203",
+      "name": "THERE EXISTS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2203.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∄",
+      "code": "U+2204",
+      "name": "THERE DOES NOT EXIST",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2204.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∅",
+      "code": "U+2205",
+      "name": "EMPTY SET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2205.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∆",
+      "code": "U+2206",
+      "name": "INCREMENT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2206.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∇",
+      "code": "U+2207",
+      "name": "NABLA",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2207.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∈",
+      "code": "U+2208",
+      "name": "ELEMENT OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2208.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∉",
+      "code": "U+2209",
+      "name": "NOT AN ELEMENT OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2209.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∊",
+      "code": "U+220A",
+      "name": "SMALL ELEMENT OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/220A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∋",
+      "code": "U+220B",
+      "name": "CONTAINS AS MEMBER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/220B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∌",
+      "code": "U+220C",
+      "name": "DOES NOT CONTAIN AS MEMBER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/220C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∍",
+      "code": "U+220D",
+      "name": "SMALL CONTAINS AS MEMBER",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/220D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∎",
+      "code": "U+220E",
+      "name": "END OF PROOF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/220E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∏",
+      "code": "U+220F",
+      "name": "N-ARY PRODUCT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/220F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∐",
+      "code": "U+2210",
+      "name": "N-ARY COPRODUCT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2210.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∑",
+      "code": "U+2211",
+      "name": "N-ARY SUMMATION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2211.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "−",
+      "code": "U+2212",
+      "name": "MINUS SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2212.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∓",
+      "code": "U+2213",
+      "name": "MINUS-OR-PLUS SIGN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2213.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∔",
+      "code": "U+2214",
+      "name": "DOT PLUS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2214.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∕",
+      "code": "U+2215",
+      "name": "DIVISION SLASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2215.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∖",
+      "code": "U+2216",
+      "name": "SET MINUS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2216.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∗",
+      "code": "U+2217",
+      "name": "ASTERISK OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2217.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∘",
+      "code": "U+2218",
+      "name": "RING OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2218.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∙",
+      "code": "U+2219",
+      "name": "BULLET OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2219.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "√",
+      "code": "U+221A",
+      "name": "SQUARE ROOT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/221A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∛",
+      "code": "U+221B",
+      "name": "CUBE ROOT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/221B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∜",
+      "code": "U+221C",
+      "name": "FOURTH ROOT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/221C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∝",
+      "code": "U+221D",
+      "name": "PROPORTIONAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/221D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∞",
+      "code": "U+221E",
+      "name": "INFINITY",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/221E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∟",
+      "code": "U+221F",
+      "name": "RIGHT ANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/221F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∠",
+      "code": "U+2220",
+      "name": "ANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2220.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∡",
+      "code": "U+2221",
+      "name": "MEASURED ANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2221.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∢",
+      "code": "U+2222",
+      "name": "SPHERICAL ANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2222.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∣",
+      "code": "U+2223",
+      "name": "DIVIDES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2223.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∤",
+      "code": "U+2224",
+      "name": "DOES NOT DIVIDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2224.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∥",
+      "code": "U+2225",
+      "name": "PARALLEL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2225.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∦",
+      "code": "U+2226",
+      "name": "NOT PARALLEL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2226.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∧",
+      "code": "U+2227",
+      "name": "LOGICAL AND",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2227.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∨",
+      "code": "U+2228",
+      "name": "LOGICAL OR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2228.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∩",
+      "code": "U+2229",
+      "name": "INTERSECTION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2229.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∪",
+      "code": "U+222A",
+      "name": "UNION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/222A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∫",
+      "code": "U+222B",
+      "name": "INTEGRAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/222B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∬",
+      "code": "U+222C",
+      "name": "DOUBLE INTEGRAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/222C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∭",
+      "code": "U+222D",
+      "name": "TRIPLE INTEGRAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/222D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∮",
+      "code": "U+222E",
+      "name": "CONTOUR INTEGRAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/222E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∯",
+      "code": "U+222F",
+      "name": "SURFACE INTEGRAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/222F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∰",
+      "code": "U+2230",
+      "name": "VOLUME INTEGRAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2230.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∱",
+      "code": "U+2231",
+      "name": "CLOCKWISE INTEGRAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2231.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∲",
+      "code": "U+2232",
+      "name": "CLOCKWISE CONTOUR INTEGRAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2232.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∳",
+      "code": "U+2233",
+      "name": "ANTICLOCKWISE CONTOUR INTEGRAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2233.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∴",
+      "code": "U+2234",
+      "name": "THEREFORE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2234.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∵",
+      "code": "U+2235",
+      "name": "BECAUSE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2235.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∶",
+      "code": "U+2236",
+      "name": "RATIO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2236.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∷",
+      "code": "U+2237",
+      "name": "PROPORTION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2237.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∸",
+      "code": "U+2238",
+      "name": "DOT MINUS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2238.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∹",
+      "code": "U+2239",
+      "name": "EXCESS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2239.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∺",
+      "code": "U+223A",
+      "name": "GEOMETRIC PROPORTION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/223A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∻",
+      "code": "U+223B",
+      "name": "HOMOTHETIC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/223B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∼",
+      "code": "U+223C",
+      "name": "TILDE OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/223C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∽",
+      "code": "U+223D",
+      "name": "REVERSED TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/223D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∾",
+      "code": "U+223E",
+      "name": "INVERTED LAZY S",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/223E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "∿",
+      "code": "U+223F",
+      "name": "SINE WAVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/223F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≀",
+      "code": "U+2240",
+      "name": "WREATH PRODUCT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2240.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≁",
+      "code": "U+2241",
+      "name": "NOT TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2241.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≂",
+      "code": "U+2242",
+      "name": "MINUS TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2242.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≃",
+      "code": "U+2243",
+      "name": "ASYMPTOTICALLY EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2243.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≄",
+      "code": "U+2244",
+      "name": "NOT ASYMPTOTICALLY EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2244.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≅",
+      "code": "U+2245",
+      "name": "APPROXIMATELY EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2245.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≆",
+      "code": "U+2246",
+      "name": "APPROXIMATELY BUT NOT ACTUALLY EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2246.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≇",
+      "code": "U+2247",
+      "name": "NEITHER APPROXIMATELY NOR ACTUALLY EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2247.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≈",
+      "code": "U+2248",
+      "name": "ALMOST EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2248.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≉",
+      "code": "U+2249",
+      "name": "NOT ALMOST EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2249.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≊",
+      "code": "U+224A",
+      "name": "ALMOST EQUAL OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/224A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≋",
+      "code": "U+224B",
+      "name": "TRIPLE TILDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/224B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≌",
+      "code": "U+224C",
+      "name": "ALL EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/224C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≍",
+      "code": "U+224D",
+      "name": "EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/224D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≎",
+      "code": "U+224E",
+      "name": "GEOMETRICALLY EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/224E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≏",
+      "code": "U+224F",
+      "name": "DIFFERENCE BETWEEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/224F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≐",
+      "code": "U+2250",
+      "name": "APPROACHES THE LIMIT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2250.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≑",
+      "code": "U+2251",
+      "name": "GEOMETRICALLY EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2251.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≒",
+      "code": "U+2252",
+      "name": "APPROXIMATELY EQUAL TO OR THE IMAGE OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2252.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≓",
+      "code": "U+2253",
+      "name": "IMAGE OF OR APPROXIMATELY EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2253.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≔",
+      "code": "U+2254",
+      "name": "COLON EQUALS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2254.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≕",
+      "code": "U+2255",
+      "name": "EQUALS COLON",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2255.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≖",
+      "code": "U+2256",
+      "name": "RING IN EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2256.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≗",
+      "code": "U+2257",
+      "name": "RING EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2257.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≘",
+      "code": "U+2258",
+      "name": "CORRESPONDS TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2258.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≙",
+      "code": "U+2259",
+      "name": "ESTIMATES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2259.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≚",
+      "code": "U+225A",
+      "name": "EQUIANGULAR TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/225A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≛",
+      "code": "U+225B",
+      "name": "STAR EQUALS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/225B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≜",
+      "code": "U+225C",
+      "name": "DELTA EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/225C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≝",
+      "code": "U+225D",
+      "name": "EQUAL TO BY DEFINITION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/225D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≞",
+      "code": "U+225E",
+      "name": "MEASURED BY",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/225E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≟",
+      "code": "U+225F",
+      "name": "QUESTIONED EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/225F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≠",
+      "code": "U+2260",
+      "name": "NOT EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2260.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≡",
+      "code": "U+2261",
+      "name": "IDENTICAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2261.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≢",
+      "code": "U+2262",
+      "name": "NOT IDENTICAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2262.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≣",
+      "code": "U+2263",
+      "name": "STRICTLY EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2263.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≤",
+      "code": "U+2264",
+      "name": "LESS-THAN OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2264.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≥",
+      "code": "U+2265",
+      "name": "GREATER-THAN OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2265.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≦",
+      "code": "U+2266",
+      "name": "LESS-THAN OVER EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2266.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≧",
+      "code": "U+2267",
+      "name": "GREATER-THAN OVER EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2267.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≨",
+      "code": "U+2268",
+      "name": "LESS-THAN BUT NOT EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2268.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≩",
+      "code": "U+2269",
+      "name": "GREATER-THAN BUT NOT EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2269.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≪",
+      "code": "U+226A",
+      "name": "MUCH LESS-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/226A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≫",
+      "code": "U+226B",
+      "name": "MUCH GREATER-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/226B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≬",
+      "code": "U+226C",
+      "name": "BETWEEN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/226C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≭",
+      "code": "U+226D",
+      "name": "NOT EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/226D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≮",
+      "code": "U+226E",
+      "name": "NOT LESS-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/226E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≯",
+      "code": "U+226F",
+      "name": "NOT GREATER-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/226F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≰",
+      "code": "U+2270",
+      "name": "NEITHER LESS-THAN NOR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2270.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≱",
+      "code": "U+2271",
+      "name": "NEITHER GREATER-THAN NOR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2271.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≲",
+      "code": "U+2272",
+      "name": "LESS-THAN OR EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2272.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≳",
+      "code": "U+2273",
+      "name": "GREATER-THAN OR EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2273.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≴",
+      "code": "U+2274",
+      "name": "NEITHER LESS-THAN NOR EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2274.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≵",
+      "code": "U+2275",
+      "name": "NEITHER GREATER-THAN NOR EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2275.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≶",
+      "code": "U+2276",
+      "name": "LESS-THAN OR GREATER-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2276.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≷",
+      "code": "U+2277",
+      "name": "GREATER-THAN OR LESS-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2277.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≸",
+      "code": "U+2278",
+      "name": "NEITHER LESS-THAN NOR GREATER-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2278.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≹",
+      "code": "U+2279",
+      "name": "NEITHER GREATER-THAN NOR LESS-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2279.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≺",
+      "code": "U+227A",
+      "name": "PRECEDES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/227A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≻",
+      "code": "U+227B",
+      "name": "SUCCEEDS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/227B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≼",
+      "code": "U+227C",
+      "name": "PRECEDES OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/227C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≽",
+      "code": "U+227D",
+      "name": "SUCCEEDS OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/227D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≾",
+      "code": "U+227E",
+      "name": "PRECEDES OR EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/227E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "≿",
+      "code": "U+227F",
+      "name": "SUCCEEDS OR EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/227F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊀",
+      "code": "U+2280",
+      "name": "DOES NOT PRECEDE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2280.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊁",
+      "code": "U+2281",
+      "name": "DOES NOT SUCCEED",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2281.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊂",
+      "code": "U+2282",
+      "name": "SUBSET OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2282.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊃",
+      "code": "U+2283",
+      "name": "SUPERSET OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2283.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊄",
+      "code": "U+2284",
+      "name": "NOT A SUBSET OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2284.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊅",
+      "code": "U+2285",
+      "name": "NOT A SUPERSET OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2285.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊆",
+      "code": "U+2286",
+      "name": "SUBSET OF OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2286.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊇",
+      "code": "U+2287",
+      "name": "SUPERSET OF OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2287.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊈",
+      "code": "U+2288",
+      "name": "NEITHER A SUBSET OF NOR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2288.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊉",
+      "code": "U+2289",
+      "name": "NEITHER A SUPERSET OF NOR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2289.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊊",
+      "code": "U+228A",
+      "name": "SUBSET OF WITH NOT EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/228A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊋",
+      "code": "U+228B",
+      "name": "SUPERSET OF WITH NOT EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/228B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊌",
+      "code": "U+228C",
+      "name": "MULTISET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/228C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊍",
+      "code": "U+228D",
+      "name": "MULTISET MULTIPLICATION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/228D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊎",
+      "code": "U+228E",
+      "name": "MULTISET UNION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/228E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊏",
+      "code": "U+228F",
+      "name": "SQUARE IMAGE OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/228F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊐",
+      "code": "U+2290",
+      "name": "SQUARE ORIGINAL OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2290.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊑",
+      "code": "U+2291",
+      "name": "SQUARE IMAGE OF OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2291.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊒",
+      "code": "U+2292",
+      "name": "SQUARE ORIGINAL OF OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2292.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊓",
+      "code": "U+2293",
+      "name": "SQUARE CAP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2293.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊔",
+      "code": "U+2294",
+      "name": "SQUARE CUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2294.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊕",
+      "code": "U+2295",
+      "name": "CIRCLED PLUS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2295.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊖",
+      "code": "U+2296",
+      "name": "CIRCLED MINUS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2296.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊗",
+      "code": "U+2297",
+      "name": "CIRCLED TIMES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2297.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊘",
+      "code": "U+2298",
+      "name": "CIRCLED DIVISION SLASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2298.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊙",
+      "code": "U+2299",
+      "name": "CIRCLED DOT OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/2299.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊚",
+      "code": "U+229A",
+      "name": "CIRCLED RING OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/229A.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊛",
+      "code": "U+229B",
+      "name": "CIRCLED ASTERISK OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/229B.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊜",
+      "code": "U+229C",
+      "name": "CIRCLED EQUALS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/229C.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊝",
+      "code": "U+229D",
+      "name": "CIRCLED DASH",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/229D.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊞",
+      "code": "U+229E",
+      "name": "SQUARED PLUS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/229E.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊟",
+      "code": "U+229F",
+      "name": "SQUARED MINUS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/229F.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊠",
+      "code": "U+22A0",
+      "name": "SQUARED TIMES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊡",
+      "code": "U+22A1",
+      "name": "SQUARED DOT OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊢",
+      "code": "U+22A2",
+      "name": "RIGHT TACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊣",
+      "code": "U+22A3",
+      "name": "LEFT TACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊤",
+      "code": "U+22A4",
+      "name": "DOWN TACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊥",
+      "code": "U+22A5",
+      "name": "UP TACK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊦",
+      "code": "U+22A6",
+      "name": "ASSERTION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊧",
+      "code": "U+22A7",
+      "name": "MODELS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊨",
+      "code": "U+22A8",
+      "name": "TRUE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊩",
+      "code": "U+22A9",
+      "name": "FORCES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22A9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊪",
+      "code": "U+22AA",
+      "name": "TRIPLE VERTICAL BAR RIGHT TURNSTILE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22AA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊫",
+      "code": "U+22AB",
+      "name": "DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22AB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊬",
+      "code": "U+22AC",
+      "name": "DOES NOT PROVE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22AC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊭",
+      "code": "U+22AD",
+      "name": "NOT TRUE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22AD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊮",
+      "code": "U+22AE",
+      "name": "DOES NOT FORCE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22AE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊯",
+      "code": "U+22AF",
+      "name": "NEGATED DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22AF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊰",
+      "code": "U+22B0",
+      "name": "PRECEDES UNDER RELATION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊱",
+      "code": "U+22B1",
+      "name": "SUCCEEDS UNDER RELATION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊲",
+      "code": "U+22B2",
+      "name": "NORMAL SUBGROUP OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊳",
+      "code": "U+22B3",
+      "name": "CONTAINS AS NORMAL SUBGROUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊴",
+      "code": "U+22B4",
+      "name": "NORMAL SUBGROUP OF OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊵",
+      "code": "U+22B5",
+      "name": "CONTAINS AS NORMAL SUBGROUP OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊶",
+      "code": "U+22B6",
+      "name": "ORIGINAL OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊷",
+      "code": "U+22B7",
+      "name": "IMAGE OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊸",
+      "code": "U+22B8",
+      "name": "MULTIMAP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊹",
+      "code": "U+22B9",
+      "name": "HERMITIAN CONJUGATE MATRIX",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22B9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊺",
+      "code": "U+22BA",
+      "name": "INTERCALATE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22BA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊻",
+      "code": "U+22BB",
+      "name": "XOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22BB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊼",
+      "code": "U+22BC",
+      "name": "NAND",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22BC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊽",
+      "code": "U+22BD",
+      "name": "NOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22BD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊾",
+      "code": "U+22BE",
+      "name": "RIGHT ANGLE WITH ARC",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22BE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⊿",
+      "code": "U+22BF",
+      "name": "RIGHT TRIANGLE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22BF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋀",
+      "code": "U+22C0",
+      "name": "N-ARY LOGICAL AND",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋁",
+      "code": "U+22C1",
+      "name": "N-ARY LOGICAL OR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋂",
+      "code": "U+22C2",
+      "name": "N-ARY INTERSECTION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋃",
+      "code": "U+22C3",
+      "name": "N-ARY UNION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋄",
+      "code": "U+22C4",
+      "name": "DIAMOND OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋅",
+      "code": "U+22C5",
+      "name": "DOT OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋆",
+      "code": "U+22C6",
+      "name": "STAR OPERATOR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋇",
+      "code": "U+22C7",
+      "name": "DIVISION TIMES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋈",
+      "code": "U+22C8",
+      "name": "BOWTIE",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋉",
+      "code": "U+22C9",
+      "name": "LEFT NORMAL FACTOR SEMIDIRECT PRODUCT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22C9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋊",
+      "code": "U+22CA",
+      "name": "RIGHT NORMAL FACTOR SEMIDIRECT PRODUCT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22CA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋋",
+      "code": "U+22CB",
+      "name": "LEFT SEMIDIRECT PRODUCT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22CB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋌",
+      "code": "U+22CC",
+      "name": "RIGHT SEMIDIRECT PRODUCT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22CC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋍",
+      "code": "U+22CD",
+      "name": "REVERSED TILDE EQUALS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22CD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋎",
+      "code": "U+22CE",
+      "name": "CURLY LOGICAL OR",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22CE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋏",
+      "code": "U+22CF",
+      "name": "CURLY LOGICAL AND",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22CF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋐",
+      "code": "U+22D0",
+      "name": "DOUBLE SUBSET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋑",
+      "code": "U+22D1",
+      "name": "DOUBLE SUPERSET",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋒",
+      "code": "U+22D2",
+      "name": "DOUBLE INTERSECTION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋓",
+      "code": "U+22D3",
+      "name": "DOUBLE UNION",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋔",
+      "code": "U+22D4",
+      "name": "PITCHFORK",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋕",
+      "code": "U+22D5",
+      "name": "EQUAL AND PARALLEL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋖",
+      "code": "U+22D6",
+      "name": "LESS-THAN WITH DOT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋗",
+      "code": "U+22D7",
+      "name": "GREATER-THAN WITH DOT",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋘",
+      "code": "U+22D8",
+      "name": "VERY MUCH LESS-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋙",
+      "code": "U+22D9",
+      "name": "VERY MUCH GREATER-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22D9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋚",
+      "code": "U+22DA",
+      "name": "LESS-THAN EQUAL TO OR GREATER-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22DA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋛",
+      "code": "U+22DB",
+      "name": "GREATER-THAN EQUAL TO OR LESS-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22DB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋜",
+      "code": "U+22DC",
+      "name": "EQUAL TO OR LESS-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22DC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋝",
+      "code": "U+22DD",
+      "name": "EQUAL TO OR GREATER-THAN",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22DD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋞",
+      "code": "U+22DE",
+      "name": "EQUAL TO OR PRECEDES",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22DE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋟",
+      "code": "U+22DF",
+      "name": "EQUAL TO OR SUCCEEDS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22DF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋠",
+      "code": "U+22E0",
+      "name": "DOES NOT PRECEDE OR EQUAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋡",
+      "code": "U+22E1",
+      "name": "DOES NOT SUCCEED OR EQUAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋢",
+      "code": "U+22E2",
+      "name": "NOT SQUARE IMAGE OF OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋣",
+      "code": "U+22E3",
+      "name": "NOT SQUARE ORIGINAL OF OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋤",
+      "code": "U+22E4",
+      "name": "SQUARE IMAGE OF OR NOT EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋥",
+      "code": "U+22E5",
+      "name": "SQUARE ORIGINAL OF OR NOT EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋦",
+      "code": "U+22E6",
+      "name": "LESS-THAN BUT NOT EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋧",
+      "code": "U+22E7",
+      "name": "GREATER-THAN BUT NOT EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋨",
+      "code": "U+22E8",
+      "name": "PRECEDES BUT NOT EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋩",
+      "code": "U+22E9",
+      "name": "SUCCEEDS BUT NOT EQUIVALENT TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22E9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋪",
+      "code": "U+22EA",
+      "name": "NOT NORMAL SUBGROUP OF",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22EA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋫",
+      "code": "U+22EB",
+      "name": "DOES NOT CONTAIN AS NORMAL SUBGROUP",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22EB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋬",
+      "code": "U+22EC",
+      "name": "NOT NORMAL SUBGROUP OF OR EQUAL TO",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22EC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋭",
+      "code": "U+22ED",
+      "name": "DOES NOT CONTAIN AS NORMAL SUBGROUP OR EQUAL",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22ED.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋮",
+      "code": "U+22EE",
+      "name": "VERTICAL ELLIPSIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22EE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋯",
+      "code": "U+22EF",
+      "name": "MIDLINE HORIZONTAL ELLIPSIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22EF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋰",
+      "code": "U+22F0",
+      "name": "UP RIGHT DIAGONAL ELLIPSIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F0.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋱",
+      "code": "U+22F1",
+      "name": "DOWN RIGHT DIAGONAL ELLIPSIS",
+      "aliases": [],
+      "added_on": "Unicode 1.1",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F1.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋲",
+      "code": "U+22F2",
+      "name": "ELEMENT OF WITH LONG HORIZONTAL STROKE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F2.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋳",
+      "code": "U+22F3",
+      "name": "ELEMENT OF WITH VERTICAL BAR AT END OF HORIZONTAL STROKE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F3.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋴",
+      "code": "U+22F4",
+      "name": "SMALL ELEMENT OF WITH VERTICAL BAR AT END OF HORIZONTAL STROKE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F4.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋵",
+      "code": "U+22F5",
+      "name": "ELEMENT OF WITH DOT ABOVE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F5.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋶",
+      "code": "U+22F6",
+      "name": "ELEMENT OF WITH OVERBAR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F6.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋷",
+      "code": "U+22F7",
+      "name": "SMALL ELEMENT OF WITH OVERBAR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F7.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋸",
+      "code": "U+22F8",
+      "name": "ELEMENT OF WITH UNDERBAR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F8.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋹",
+      "code": "U+22F9",
+      "name": "ELEMENT OF WITH TWO HORIZONTAL STROKES",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22F9.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋺",
+      "code": "U+22FA",
+      "name": "CONTAINS WITH LONG HORIZONTAL STROKE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22FA.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋻",
+      "code": "U+22FB",
+      "name": "CONTAINS WITH VERTICAL BAR AT END OF HORIZONTAL STROKE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22FB.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋼",
+      "code": "U+22FC",
+      "name": "SMALL CONTAINS WITH VERTICAL BAR AT END OF HORIZONTAL STROKE",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22FC.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋽",
+      "code": "U+22FD",
+      "name": "CONTAINS WITH OVERBAR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22FD.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋾",
+      "code": "U+22FE",
+      "name": "SMALL CONTAINS WITH OVERBAR",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22FE.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    },
+    {
+      "character": "⋿",
+      "code": "U+22FF",
+      "name": "Z NOTATION BAG MEMBERSHIP",
+      "aliases": [],
+      "added_on": "Unicode 3.2",
+      "category": {
+        "general": "Sm",
+        "browsing": "Mathematical Symbols"
+      },
+      "scripts": [
+        "Common"
+      ],
+      "block": "Mathematical Operators",
+      "detail": "Mathematical symbol.",
+      "image": "images/mathematical/22FF.png",
+      "deprecated": false,
+      "type": "assigned",
+      "sources": [
+        {
+          "name": "UCD UnicodeData.txt",
+          "version": "18.0.0",
+          "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+        }
+      ]
+    }
+  ]
+}
