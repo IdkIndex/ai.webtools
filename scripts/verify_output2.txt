@@ -1,0 +1,226 @@
+=== CJK Ideographs (4E00-9FFF) - First 5 ===
+{
+  "character": "一",
+  "code": "U+4E00",
+  "name": "<CJK Ideograph, First>",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Lo",
+    "browsing": "CJK Ideographs"
+  },
+  "scripts": [
+    "Han"
+  ],
+  "block": "CJK Unified Ideographs",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "丁",
+  "code": "U+4E01",
+  "name": "CJK UNIFIED IDEOGRAPH-4E01",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Lo",
+    "browsing": "CJK Ideographs"
+  },
+  "scripts": [
+    "Han"
+  ],
+  "block": "CJK Unified Ideographs",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "丂",
+  "code": "U+4E02",
+  "name": "CJK UNIFIED IDEOGRAPH-4E02",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Lo",
+    "browsing": "CJK Ideographs"
+  },
+  "scripts": [
+    "Han"
+  ],
+  "block": "CJK Unified Ideographs",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "七",
+  "code": "U+4E03",
+  "name": "CJK UNIFIED IDEOGRAPH-4E03",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Lo",
+    "browsing": "CJK Ideographs"
+  },
+  "scripts": [
+    "Han"
+  ],
+  "block": "CJK Unified Ideographs",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "丄",
+  "code": "U+4E04",
+  "name": "CJK UNIFIED IDEOGRAPH-4E04",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Lo",
+    "browsing": "CJK Ideographs"
+  },
+  "scripts": [
+    "Han"
+  ],
+  "block": "CJK Unified Ideographs",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+
+=== Combining Diacritical Marks - browsing category ===
+  U+0300: COMBINING GRAVE ACCENT browsing=Combining Marks general=Mn
+  U+0301: COMBINING ACUTE ACCENT browsing=Combining Marks general=Mn
+  U+0302: COMBINING CIRCUMFLEX ACCENT browsing=Combining Marks general=Mn
+
+=== Control characters - names ===
+  U+0000: name='NULL' added=Unicode 1.1
+  U+0001: name='START OF HEADING' added=Unicode 1.1
+  U+0002: name='START OF TEXT' added=Unicode 1.1
+  U+0003: name='END OF TEXT' added=Unicode 1.1
+  U+0004: name='END OF TRANSMISSION' added=Unicode 1.1
+
+=== Surrogates (D800-DB7F) ===
+Block: High Surrogates count=896
+{
+  "character": null,
+  "code": "U+D800",
+  "name": "<Non Private Use High Surrogate, First>",
+  "aliases": [],
+  "added_on": "Unicode 2.0",
+  "category": {
+    "general": "Cs",
+    "browsing": "Surrogates"
+  },
+  "scripts": null,
+  "block": "High Surrogates",
+  "detail": "Surrogate code point; used in pairs to encode supplementary-plane characters in UTF-16.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": null,
+  "code": "U+D801",
+  "name": null,
+  "aliases": [],
+  "added_on": "Unicode 2.0",
+  "category": {
+    "general": "Cs",
+    "browsing": "Surrogates"
+  },
+  "scripts": null,
+  "block": "High Surrogates",
+  "detail": "Surrogate code point; used in pairs to encode supplementary-plane characters in UTF-16.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": null,
+  "code": "U+D802",
+  "name": null,
+  "aliases": [],
+  "added_on": "Unicode 2.0",
+  "category": {
+    "general": "Cs",
+    "browsing": "Surrogates"
+  },
+  "scripts": null,
+  "block": "High Surrogates",
+  "detail": "Surrogate code point; used in pairs to encode supplementary-plane characters in UTF-16.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+
+=== Noncharacters sample ===
+
+=== Total noncharacter count across all blocks ===
+  Total noncharacters: 38
+
+=== Total assigned count ===
+  Total assigned (graphic+format): 174856

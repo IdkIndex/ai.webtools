@@ -73,6 +73,10 @@
 
         status.textContent = tools.length + " tool(s) available.";
       } catch (error) {
+        if (location.protocol === 'file:') {
+          status.textContent = "This site must be served over HTTP. Run start.bat in the project folder, or run: python -m http.server";
+          return;
+        }
         status.textContent = "Failed to load tools.";
         gallery.textContent = error.message;
         console.error(error);

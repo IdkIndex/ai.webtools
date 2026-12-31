@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Character Map — Unicode Reference</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="character-map.css">
+</head>
+<body>
+
+  <a class="repo-link" href="../index.html">IdkIndex/ai.webtools</a>
+
+  <div class="cm-app">
+
+    <!-- Header -->
+    <header class="cm-header">
+      <div class="cm-header-top">
+        <h1>Character Map</h1>
+        <p class="cm-subtitle">Unicode 18.0.0 character reference</p>
+      </div>
+      <div class="cm-header-actions">
+        <button id="cmRandom" class="cm-btn cm-btn-primary" type="button" title="Random character">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05"/><path d="M12 22.08V12"/></svg>
+          Random
+        </button>
+        <button id="cmClosePanel" class="cm-btn cm-btn-ghost cm-close-desktop" type="button" title="Close panel">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Search -->
+    <div class="cm-search-row">
+      <div class="cm-search-box">
+        <svg class="cm-search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="cmSearch" type="text" placeholder="Search by character, name, code point, category, or script…" autocomplete="off" spellcheck="false" aria-label="Search characters">
+        <button id="cmSearchClear" class="cm-search-clear" type="button" title="Clear search" hidden>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <span id="cmStatus" class="cm-status" role="status" aria-live="polite">Loading catalogue…</span>
+    </div>
+
+    <!-- Category navigation -->
+    <nav class="cm-nav" aria-label="Category navigation">
+      <div class="cm-nav-tabs" id="cmNavTabs">
+        <button class="cm-tab cm-tab-active" data-view="all" type="button">All</button>
+        <button class="cm-tab" data-view="blocks" type="button">Blocks</button>
+        <button class="cm-tab" data-view="browsing" type="button">Browsing</button>
+        <button class="cm-tab" data-view="general" type="button">General</button>
+        <button class="cm-tab" data-view="scripts" type="button">Scripts</button>
+      </div>
+      <div class="cm-nav-sub" id="cmNavSub"></div>
+    </nav>
+
+    <!-- Main content: grid + detail panel -->
+    <div class="cm-main" id="cmMain">
+
+      <!-- Character grid -->
+      <section class="cm-grid-section" id="cmGridSection">
+        <div class="cm-grid-header">
+          <span id="cmGridLabel" class="cm-grid-label">All characters</span>
+          <span id="cmGridCount" class="cm-grid-count"></span>
+        </div>
+        <div class="cm-grid-wrap" id="cmGridWrap">
+          <div class="cm-grid" id="cmGrid" role="grid" aria-label="Character grid"></div>
+          <div class="cm-grid-empty" id="cmGridEmpty" hidden>
+            <p>No characters match your search or filter.</p>
+            <button id="cmClearFilters" class="cm-btn cm-btn-secondary" type="button">Clear filters</button>
+          </div>
+        </div>
+        <div class="cm-pagination" id="cmPagination">
+          <button id="cmPagePrev" class="cm-btn cm-btn-secondary" type="button">← Prev</button>
+          <span id="cmPageInfo" class="cm-page-info"></span>
+          <button id="cmPageNext" class="cm-btn cm-btn-secondary" type="button">Next →</button>
+        </div>
+      </section>
+
+      <!-- Detail panel -->
+      <aside class="cm-panel" id="cmPanel" aria-label="Character details" aria-hidden="true">
+        <div class="cm-panel-inner">
+
+          <div class="cm-panel-topbar">
+            <span class="cm-panel-title">Character Details</span>
+            <button id="cmClosePanelMobile" class="cm-btn cm-btn-ghost cm-close-mobile" type="button" title="Close panel">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+          </div>
+
+          <div class="cm-panel-loading" id="cmPanelLoading" hidden>
+            <p>Loading character…</p>
+          </div>
+
+          <div class="cm-panel-content" id="cmPanelContent" hidden>
+
+            <!-- Frame 1: Character preview -->
+            <div class="cm-frame cm-frame-character">
+              <div class="cm-frame-label">Character</div>
+              <div class="cm-char-preview" id="cmCharPreview" title="Click to copy character">
+                <span id="cmCharGlyph"></span>
+              </div>
+              <div class="cm-char-hint">Click the character to copy it</div>
+            </div>
+
+            <!-- Frame 2: Reference image -->
+            <div class="cm-frame cm-frame-image">
+              <div class="cm-frame-label">Reference Image</div>
+              <div class="cm-img-frame" id="cmImgFrame">
+                <img id="cmCharImage" alt="" hidden>
+                <div class="cm-img-fallback" id="cmImgFallback" hidden>
+                  <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                  <span>No image available</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Metadata fields -->
+            <div class="cm-meta">
+              <div class="cm-meta-row">
+                <span class="cm-meta-label">Name</span>
+                <span class="cm-meta-value" id="cmName"></span>
+              </div>
+              <div class="cm-meta-row">
+                <span class="cm-meta-label">Added on</span>
+                <span class="cm-meta-value" id="cmAddedOn"></span>
+              </div>
+              <div class="cm-meta-row">
+                <span class="cm-meta-label">Category</span>
+                <span class="cm-meta-value" id="cmCategory"></span>
+              </div>
+              <div class="cm-meta-row">
+                <span class="cm-meta-label">Browsing</span>
+                <span class="cm-meta-value" id="cmBrowsing"></span>
+              </div>
+              <div class="cm-meta-row">
+                <span class="cm-meta-label">Script</span>
+                <span class="cm-meta-value" id="cmScript"></span>
+              </div>
+              <div class="cm-meta-row">
+                <span class="cm-meta-label">Code point</span>
+                <span class="cm-meta-value cm-mono" id="cmCode"></span>
+              </div>
+              <div class="cm-meta-row cm-meta-row-detail">
+                <span class="cm-meta-label">Description</span>
+                <span class="cm-meta-value" id="cmDetail"></span>
+              </div>
+            </div>
+
+            <!-- Copy actions -->
+            <div class="cm-copy-section">
+              <div class="cm-copy-grid">
+                <button class="cm-copy-btn" data-copy="char" type="button">Copy character</button>
+                <button class="cm-copy-btn" data-copy="name" type="button">Copy name</button>
+                <button class="cm-copy-btn" data-copy="code" type="button">Copy code point</button>
+                <button class="cm-copy-btn" data-copy="html" type="button">Copy HTML entity</button>
+                <button class="cm-copy-btn" data-copy="css" type="button">Copy CSS escape</button>
+                <button class="cm-copy-btn" data-copy="utf8" type="button">Copy UTF-8</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Recently selected / copied -->
+    <footer class="cm-footer">
+      <div class="cm-recent" id="cmRecent">
+        <span class="cm-recent-label">Recent:</span>
+        <div class="cm-recent-items" id="cmRecentItems"></div>
+      </div>
+    </footer>
+
+    <!-- Toast -->
+    <div class="cm-toast" id="cmToast" role="status" aria-live="polite"></div>
+
+    <!-- Loading overlay -->
+    <div class="cm-loading-overlay" id="cmLoadingOverlay">
+      <div class="cm-loading-spinner"></div>
+      <div class="cm-loading-text" id="cmLoadingText">Loading catalogue…</div>
+      <div class="cm-loading-progress"><div class="cm-loading-bar" id="cmLoadingBar"></div></div>
+    </div>
+
+  </div>
+
+  <script src="character-map.js"></script>
+</body>
+</html>

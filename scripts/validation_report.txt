@@ -1,0 +1,43 @@
+=== CJK U+4E00 (First entry) ===
+name: 'CJK UNIFIED IDEOGRAPH-4E00'
+
+=== Surrogate U+D800 (First entry) ===
+name: None
+character: None
+
+=== PUA U+E000 (First entry) ===
+name: None
+type: private-use
+
+=== CJK Extension B U+20000 ===
+name: 'CJK UNIFIED IDEOGRAPH-EXTENSION B-20000'
+character: '𠀀'
+
+=== Block type summary ===
+Total blocks: 353
+Total records: 316784
+  assigned: 174856
+  control: 65
+  deprecated: 0
+  noncharacter: 38
+  private-use: 137468
+  unassigned: 4357
+
+=== Manifest check ===
+Manifest blocks: 353
+Manifest total_records: 316784
+Manifest total_by_type: {'control': 65, 'assigned': 174856, 'unassigned': 4357, 'private-use': 137468, 'noncharacter': 38}
+Missing block files referenced by manifest: 0
+
+=== Duplicate code point check ===
+Total unique codes: 316784
+Duplicates: 0
+
+=== Required field check ===
+Field issues: 0
+
+=== Code point format check ===
+Bad code formats: 0
+
+=== Name/character consistency ===
+Records with name but no character: 0

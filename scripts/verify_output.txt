@@ -1,0 +1,494 @@
+=== Supplementary Plane ===
+Block: Linear B Syllabary
+{
+  "character": "𐀀",
+  "code": "U+10000",
+  "name": "LINEAR B SYLLABLE B008 A",
+  "aliases": [],
+  "added_on": "Unicode 4.0",
+  "category": {
+    "general": "Lo",
+    "browsing": "Letters"
+  },
+  "scripts": [
+    "Linear_B"
+  ],
+  "block": "Linear B Syllabary",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "𐀁",
+  "code": "U+10001",
+  "name": "LINEAR B SYLLABLE B038 E",
+  "aliases": [],
+  "added_on": "Unicode 4.0",
+  "category": {
+    "general": "Lo",
+    "browsing": "Letters"
+  },
+  "scripts": [
+    "Linear_B"
+  ],
+  "block": "Linear B Syllabary",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "𐀂",
+  "code": "U+10002",
+  "name": "LINEAR B SYLLABLE B028 I",
+  "aliases": [],
+  "added_on": "Unicode 4.0",
+  "category": {
+    "general": "Lo",
+    "browsing": "Letters"
+  },
+  "scripts": [
+    "Linear_B"
+  ],
+  "block": "Linear B Syllabary",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+
+=== CJK Ideographs (4E00-9FFF) ===
+Block: CJK Unified Ideographs
+Record count: 20992
+Assigned: 20992
+{
+  "character": "一",
+  "code": "U+4E00",
+  "name": "<CJK Ideograph, First>",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Lo",
+    "browsing": "CJK Ideographs"
+  },
+  "scripts": [
+    "Han"
+  ],
+  "block": "CJK Unified Ideographs",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "丁",
+  "code": "U+4E01",
+  "name": null,
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Lo",
+    "browsing": "CJK Ideographs"
+  },
+  "scripts": [
+    "Han"
+  ],
+  "block": "CJK Unified Ideographs",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "丂",
+  "code": "U+4E02",
+  "name": null,
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Lo",
+    "browsing": "CJK Ideographs"
+  },
+  "scripts": [
+    "Han"
+  ],
+  "block": "CJK Unified Ideographs",
+  "detail": "Other letter (ideograph or unclassified letter).",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+
+=== Combining Diacritical Marks (0300-036F) ===
+Block: Combining Diacritical Marks
+{
+  "character": "̀",
+  "code": "U+0300",
+  "name": "COMBINING GRAVE ACCENT",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Mn",
+    "browsing": "Other"
+  },
+  "scripts": [
+    "Inherited",
+    "Cher",
+    "Copt",
+    "Cyrl",
+    "Grek",
+    "Latn",
+    "Perm",
+    "Sunu",
+    "Tale"
+  ],
+  "block": "Combining Diacritical Marks",
+  "detail": "Combining mark; combines with a preceding base character.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "́",
+  "code": "U+0301",
+  "name": "COMBINING ACUTE ACCENT",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Mn",
+    "browsing": "Other"
+  },
+  "scripts": [
+    "Inherited",
+    "Cher",
+    "Cyrl",
+    "Grek",
+    "Latn",
+    "Osge",
+    "Sunu",
+    "Tale",
+    "Todr"
+  ],
+  "block": "Combining Diacritical Marks",
+  "detail": "Combining mark; combines with a preceding base character.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "̂",
+  "code": "U+0302",
+  "name": "COMBINING CIRCUMFLEX ACCENT",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Mn",
+    "browsing": "Other"
+  },
+  "scripts": [
+    "Inherited",
+    "Cher",
+    "Cyrl",
+    "Latn",
+    "Tfng"
+  ],
+  "block": "Combining Diacritical Marks",
+  "detail": "Combining mark; combines with a preceding base character.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "̃",
+  "code": "U+0303",
+  "name": "COMBINING TILDE",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Mn",
+    "browsing": "Other"
+  },
+  "scripts": [
+    "Inherited",
+    "Glag",
+    "Latn",
+    "Sunu",
+    "Syrc",
+    "Thai"
+  ],
+  "block": "Combining Diacritical Marks",
+  "detail": "Combining mark; combines with a preceding base character.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "̄",
+  "code": "U+0304",
+  "name": "COMBINING MACRON",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Mn",
+    "browsing": "Other"
+  },
+  "scripts": [
+    "Inherited",
+    "Aghb",
+    "Cher",
+    "Copt",
+    "Cyrl",
+    "Goth",
+    "Grek",
+    "Latn",
+    "Osge",
+    "Syrc",
+    "Tfng",
+    "Todr"
+  ],
+  "block": "Combining Diacritical Marks",
+  "detail": "Combining mark; combines with a preceding base character.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+
+=== Emoticons (1F600-1F64F) ===
+Block: Emoticons
+Record count: 80
+{
+  "character": "😀",
+  "code": "U+1F600",
+  "name": "GRINNING FACE",
+  "aliases": [],
+  "added_on": "Unicode 6.1",
+  "category": {
+    "general": "So",
+    "browsing": "Symbols & Pictographs"
+  },
+  "scripts": [
+    "Common"
+  ],
+  "block": "Emoticons",
+  "detail": "Other symbol.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "😁",
+  "code": "U+1F601",
+  "name": "GRINNING FACE WITH SMILING EYES",
+  "aliases": [],
+  "added_on": "Unicode 6.0",
+  "category": {
+    "general": "So",
+    "browsing": "Symbols & Pictographs"
+  },
+  "scripts": [
+    "Common"
+  ],
+  "block": "Emoticons",
+  "detail": "Other symbol.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "😂",
+  "code": "U+1F602",
+  "name": "FACE WITH TEARS OF JOY",
+  "aliases": [],
+  "added_on": "Unicode 6.0",
+  "category": {
+    "general": "So",
+    "browsing": "Symbols & Pictographs"
+  },
+  "scripts": [
+    "Common"
+  ],
+  "block": "Emoticons",
+  "detail": "Other symbol.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "😃",
+  "code": "U+1F603",
+  "name": "SMILING FACE WITH OPEN MOUTH",
+  "aliases": [],
+  "added_on": "Unicode 6.0",
+  "category": {
+    "general": "So",
+    "browsing": "Symbols & Pictographs"
+  },
+  "scripts": [
+    "Common"
+  ],
+  "block": "Emoticons",
+  "detail": "Other symbol.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+{
+  "character": "😄",
+  "code": "U+1F604",
+  "name": "SMILING FACE WITH OPEN MOUTH AND SMILING EYES",
+  "aliases": [],
+  "added_on": "Unicode 6.0",
+  "category": {
+    "general": "So",
+    "browsing": "Symbols & Pictographs"
+  },
+  "scripts": [
+    "Common"
+  ],
+  "block": "Emoticons",
+  "detail": "Other symbol.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
+
+=== Mathematical Operators (2200-22FF) - Infinity ===
+{
+  "character": "∞",
+  "code": "U+221E",
+  "name": "INFINITY",
+  "aliases": [],
+  "added_on": "Unicode 1.1",
+  "category": {
+    "general": "Sm",
+    "browsing": "Mathematical Symbols"
+  },
+  "scripts": [
+    "Common"
+  ],
+  "block": "Mathematical Operators",
+  "detail": "Mathematical symbol.",
+  "image": null,
+  "deprecated": false,
+  "type": "assigned",
+  "sources": [
+    {
+      "name": "UCD UnicodeData.txt",
+      "version": "18.0.0",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt"
+    }
+  ]
+}
