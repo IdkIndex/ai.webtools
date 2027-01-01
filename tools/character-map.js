@@ -668,6 +668,7 @@
     btn.setAttribute('role', 'gridcell');
     btn.setAttribute('aria-label', rec.code + ' ' + (rec.name || ''));
     btn.title = rec.code + ' — ' + (rec.name || '');
+    btn.dataset.code = rec.code;
 
     // Selected state
     if (state.currentRecord && state.currentRecord.code === rec.code) {
@@ -946,9 +947,12 @@
     var all = getVisibleRecords();
     for (var j = 0; j < all.length; j++) {
       if (all[j].code === code) {
-        state.page = Math.floor(j / PAGE_SIZE) + 1;
-        renderGrid();
-        setTimeout(function () { scrollCellIntoView(code); }, 50);
+        var targetPage = Math.floor(j / PAGE_SIZE) + 1;
+        if (targetPage !== state.page) {
+          state.page = targetPage;
+          renderGrid();
+          setTimeout(function () { scrollCellIntoView(code); }, 50);
+        }
         return;
       }
     }
